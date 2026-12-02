@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-01T08:38:07+08:00",
+  "updatedAt": "2026-12-02T08:38:20+08:00",
   "items": [
+    {
+      "date": "2026-12-02",
+      "category": "memory-pool",
+      "title": "Microchip 拆分数据中心芯片业务为 PMC Solutions，18 个月内谋求 IPO",
+      "url": "https://www.vlsi.kr/en/microchip-pmc-solutions-separation-flash-en/",
+      "source": "VLSI Korea",
+      "summary": "该部门产品含存储控制器、PCIe 与 CXL 内存控制器及 Switchtec 交换芯片，年收入约 5 亿美元，2027 年 4 月起独立运营。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "memory-pool",
+      "title": "ODCC 冬季全会：内存池通信与超节点组网列入网络工作组重点",
+      "url": "https://www.odcc.org.cn/news/p-2127235872202743810.html",
+      "source": "ODCC",
+      "summary": "会议聚焦框式设备、高速光互联、超节点组网、Scale-Up 互联与内存池通信，汇总行业落地进展。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "storage",
+      "title": "TrendForce：三星研发 400 层以上 V10 NAND，用于端侧 AI 的 zNAND-O",
+      "url": "https://www.trendforce.com/news/2026/12/01/news-samsung-reportedly-eyes-400-plus-layer-v10-nand-for-znand-o-as-cost-and-yield-hurdles-limit-v10-adoption/",
+      "source": "TrendForce",
+      "summary": "因成本与良率限制 V10 普及，三星转向 400 层以上堆叠的 zNAND-O，瞄准端侧 AI 存储方案。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "storage",
+      "title": "CounterPoint：NAND 产能过半被长协锁定，KV Cache 卸载成服务器 SSD 主驱动",
+      "url": "https://tech.ifeng.com/c/8yV4NKwLkF3",
+      "source": "凤凰科技",
+      "summary": "AI 带动 Q3 NAND 位元出货环比增 6%，SK 海力士与美光把 KV 缓存卸载列为服务器 SSD 订单核心驱动。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "storage",
+      "title": "KB 证券：2028–29 年存储过剩是伪命题，2027 年 32% DRAM 晶圆投向 HBM",
+      "url": "https://feng.ifeng.com/c/8yTx0UWsoJ2",
+      "source": "凤凰网",
+      "summary": "KB 证券预计 2027 年三大原厂把 32% 的 DRAM 晶圆用于 HBM，远高于今年 22%，供给长期偏紧。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "storage",
+      "title": "存储现货一月跌 24%，机房却在抢 2027 年 HBM 配额",
+      "url": "https://www.sohu.com/a/1106787536_123051639",
+      "source": "搜狐",
+      "summary": "NAND 现货短期回调，但 SK 海力士已与 14 家客户签长约锁定 2027–2028 年过半产能，两笔账需分开看。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "storage",
+      "title": "AI 需求分化存储两极：HBM 与企业级 SSD 缺货，通用 DRAM 进入调整",
+      "url": "https://finance.biggo.com.tw/news/97737d85-4fd3-4eaa-80eb-836bdc90b983",
+      "source": "BigGo 財經",
+      "summary": "美光称 2027 年逾 75% 产量已被预订并洽谈 2028 年订单，通用 DRAM 与 NAND 则进入供需调整期。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "美国数据中心建设支出 10 月首破 1000 亿美元年化，同比增 93.9%",
+      "url": "https://news.qq.com/rain/a/20261202A02NGG00",
+      "source": "腾讯新闻",
+      "summary": "10 月美国数据中心建设支出达 1052 亿美元年化、环比增 8%，AI 投资成为建筑业增长主引擎。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "英伟达连发 15 篇公告：加码 AI 推理、太空算力与美国本土制造",
+      "url": "https://m.sohu.com/a/1108958303_130887",
+      "source": "搜狐",
+      "summary": "英伟达把算力版图从地面延伸至轨道计算平台，并加快芯片、服务器与数据中心配套的美国本土布局。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "华为昇腾超节点普及，国内液冷设备缺口有多大",
+      "url": "https://cj.sina.com.cn/articles/view/4016045819/ef5ffefb07201cpsj",
+      "source": "新浪财经",
+      "summary": "昇腾 950 液冷超节点已达 1024 卡、960 提升至 4096 卡，风冷难以支撑，液冷设备供给缺口被放大。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "英伟达与谷歌敲定 800V 高压直流 CDU 全面切换电子屏蔽泵",
+      "url": "https://www.eet-china.com/mp/a543373.html",
+      "source": "EET-China",
+      "summary": "OCP 峰会确认下一代液冷 CDU 采用 800V 高压直流加电子屏蔽泵，2026 下半年海外液冷进入规模出货。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "科华数据亮相 CDCC 2026：预制电力模组、1.2MW 液冷 CDU 打底 AIDC",
+      "url": "http://www.dc-se.com/newsdetail.asp?id=60835",
+      "source": "数智元网",
+      "summary": "科华以云动力预制电力模组、高压直流、液冷 POD 与 1.2MW 液冷 CDU 展示算电冷协同底座。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "威图在 CDCC 2026 展出 CDU In-Row：占地不足 1㎡、可扩至 1MW",
+      "url": "https://www.gongkong.com/news/202611/455212.html",
+      "source": "工控网",
+      "summary": "威图推出模块化列间液冷 CDU，单体冷却能力最高扩至 1MW，面向高密度算力机柜的运维友好设计。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "华勤技术推 50 亿元定增，一半募资投向算力扩产",
+      "url": "https://i.ifeng.com/c/8yVggYzrEJL",
+      "source": "凤凰网",
+      "summary": "华勤拟发行不超过总股本 5% 的股份，约半数募集资金用于算力产能扩张，前三季度营收已达 1660 亿元。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "西安英伟芯获数亿元融资，光互连切入 AI 算力基础设施",
+      "url": "https://finance.eastmoney.com/a/202611263940901657.html",
+      "source": "东方财富",
+      "summary": "光互连从数据中心配套走向 AI 基础设施关键环节，这家光电集成企业获资本密集关注并完成数亿元融资。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "商汤在港发起国产智算中心生态联盟，Atlas 950 真机同场展出",
+      "url": "https://finance.ifeng.com/c/8yVKBUfaKhf",
+      "source": "凤凰财经",
+      "summary": "联盟联合政产学研推进国芯加国模落地，现场首次在港展出华为 Atlas 950 SuperPoD 液冷超节点真机。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "美国 BIS 新规或冲击 Nscale 涉华 AI 业务，涉腾讯字节 30 亿美元协议",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261201-%E7%BE%8E%E5%9B%BD%E6%96%B0%E8%A7%84%E6%88%96%E5%86%B2%E5%87%BBnscale%E6%B6%89%E5%8D%8Eai%E4%B8%9A%E5%8A%A1%EF%BC%8C%E4%B8%8E%E8%85%BE%E8%AE%AF-%E5%AD%97%E8%8A%82%E7%AD%89ai%E8%8A%AF%E7%89%87%E5%8D%8F%E8%AE%AE%E8%A7%84%E6%A8%A1%E8%BE%BE30%E4%BA%BF%E7%BE%8E%E5%85%83",
+      "source": "RFI",
+      "summary": "11 月 19 日生效的新规把向中国企业出租算力纳入监管，相关企业须在 90 天内申请出口许可。"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "ai-infra",
+      "title": "东元累计承建 1GW 数据中心，同步开发 800VDC 与固态变压器",
+      "url": "https://udn.com/news/story/7240/9909755",
+      "source": "經濟日報",
+      "summary": "面对高密度算力需求，东元已承建 1GW 数据中心工程，整合 CDU 泵浦、扁线动力模组与 800VDC 架构。"
+    },
     {
       "date": "2026-12-01",
       "category": "memory-pool",
@@ -1456,150 +1600,6 @@
       "url": "https://caifuhao.eastmoney.com/news/20261116183710498686170",
       "source": "东方财富",
       "summary": "SK 海力士计划五年投 10 亿美元扩产，三星明年 HBM4 产量至少翻两倍，美光 HBM 产能亦翻番。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "storage",
-      "title": "铠侠与闪迪联盟的 5 万亿日元投资陷两难",
-      "url": "https://cn.nikkei.com/columnviewpoint/column/64495-2026-11-13-05-00-22.html",
-      "source": "日经中文网",
-      "summary": "日经报道铠侠与闪迪联盟 5 万亿日元扩产投资陷入两难，涨价红利与需求不确定性并存。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "storage",
-      "title": "存储涨价潮延续但需求分化，10 月 DRAM 合约均价环比涨 5.77%",
-      "url": "https://i.ifeng.com/c/8xzwujh7hKe",
-      "source": "凤凰网",
-      "summary": "集邦咨询称 10 月通用 DRAM 合约均价环比涨 5.77%，涨价潮仍在延续，但不同产品需求明显分化。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "storage",
-      "title": "涨价潮蔓延至影像行业，大疆 11 月 18 日起上调部分产品售价",
-      "url": "https://news.qq.com/rain/a/20261113A09WN300",
-      "source": "腾讯新闻",
-      "summary": "受存储等关键零部件成本大涨影响，大疆宣布 11 月 18 日起上调部分产品建议零售价。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "ai-infra",
-      "title": "Aviemore 推出无轴封磁力泵平台，面向 800VDC 液冷 AI 数据中心",
-      "url": "https://www.streetinsider.com/PRNewswire/Aviemore+Launches+Seal-Less+Magnetic+Coupling+Pump+Platform+for+Liquid-Cooled+AI+Data+Centers/27351949.html",
-      "source": "StreetInsider",
-      "summary": "Aviemore 发布无轴封磁力耦合泵平台，集成驱动、面向 800VDC 液冷 AI 数据中心，在弗吉尼亚本土制造。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "ai-infra",
-      "title": "SC26 存储、内存与连接新品集中发布，指向下一代 AI 基础设施",
-      "url": "https://www.scientific-computing.com/article/sc26-storage-memory-connectivity-announcements",
-      "source": "Scientific Computing",
-      "summary": "SC26 上 HPC 与 AI 厂商集中发布存储、内存与连接新技术，多款产品面向未来基础设施部署。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "memory-pool",
-      "title": "山西证券给予澜起科技买入评级：DDR5 放量叠加 CXL 内存池化打开空间",
-      "url": "https://feng.ifeng.com/c/8xw7cR4TqkO",
-      "source": "凤凰网",
-      "summary": "山西证券给予澜起科技买入评级，看好 DDR5 高子代放量与 CXL 内存池化带来的长期成长空间。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "memory-pool",
-      "title": "AI 基础设施瓶颈从原始算力转向内存协调",
-      "url": "https://www.indexbox.io/zh-hans/blog/ai-infrastructure-moves-beyond-raw-compute-to-a-memory-coordination-challenge/",
-      "source": "IndexBox",
-      "summary": "AI 基础设施竞争已从原始算力转向内存协调，长上下文与多用户并发推高系统级设计难度。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "storage",
-      "title": "SK 海力士 HBM4 良率突破 70%，量产爬坡加速迎战三星与美光",
-      "url": "https://tech.ifeng.com/c/8xzgPGTnTln",
-      "source": "凤凰科技",
-      "summary": "SK 海力士 HBM4 良率已突破 70%，量产爬坡明显加速，与三星、美光的竞争进一步升温。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "storage",
-      "title": "美银：DRAM 涨价逻辑未破，NAND 现货端已悄然松动",
-      "url": "https://www.163.com/dy/article/LBPPROSJ05198NMR.html",
-      "source": "网易",
-      "summary": "美银称 DRAM 涨价逻辑尚未被打破，而 NAND 现货价已明显松动，存储行情由齐涨转向分化。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "storage",
-      "title": "存储芯片新一轮涨价来袭，NAND 均价环比涨幅收窄至约 20%",
-      "url": "https://feng.ifeng.com/c/8xyVx2vEJG6",
-      "source": "凤凰网",
-      "summary": "存储芯片开启新一轮涨价，但 NAND 均价环比涨幅已从约 70% 收窄至约 20%。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "ai-infra",
-      "title": "IDC：上半年中国 AI 加速器市场英伟达份额降至 34%，华为升至 28%",
-      "url": "https://wap.eastmoney.com/a/202611123929358323.html",
-      "source": "东方财富",
-      "summary": "IDC 数据显示上半年中国数据中心 AI 加速器市场英伟达份额降至 34%，华为接近翻倍至 28%。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "ai-infra",
-      "title": "家电三巨头的计算中心新对决：液冷温控成第二增长曲线",
-      "url": "https://www.chinaventure.com.cn/news/113-20261112-394016.html",
-      "source": "投中网",
-      "summary": "美的、格力、海尔以液冷与温控切入智算中心，中金预计今年全球液冷市场达 1147 亿元。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "ai-infra",
-      "title": "力致 2.5MW 冷却液分配装置进入英伟达白名单，兼容 800VDC",
-      "url": "https://today.line.me/tw/v3/article/ZapMq1L",
-      "source": "LINE TODAY",
-      "summary": "力致 2.5MW CDU 入列英伟达白名单，同步推出 800VDC 机型，数据中心最快 2027 年改用该架构。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "ai-infra",
-      "title": "英伟达推进液冷前置预装，Vera Rubin 支持 45℃ 冷却液进水",
-      "url": "http://www.chinaiol.com/News/Content/202611/21_69524.html",
-      "source": "中国空调制冷网",
-      "summary": "英伟达推进液冷前置预装，Vera Rubin 可支持 45℃ 进水，改变数据中心制冷用水与换热模式。"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "ai-infra",
-      "title": "AI 工厂时代：800VDC 与液冷重塑数据中心电力与散热",
-      "url": "https://inews.hket.com/article/4213083/AI%E6%87%89%E7%94%A8%EF%BD%9CAI%E5%B7%A5%E5%BB%A0%E6%99%82%E4%BB%A3%E4%BE%86%E8%87%A8%E3%80%80%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83%E8%BF%8E%E4%BE%86%E9%9B%BB%E5%8A%9B%E8%88%87%E6%95%A3%E7%86%B1%E9%9D%A9%E5%91%BD",
-      "source": "香港经济日报",
-      "summary": "800VDC 大幅降低转换损耗与铜用量，配合液冷与带电抽换，重塑 AI 工厂供配电与散热架构。"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "memory-pool",
-      "title": "Marvell 将在 SC26 集中展示 CXL 内存扩展与光互联方案",
-      "url": "https://caifuhao.eastmoney.com/news/20261114151628641471890",
-      "source": "东方财富",
-      "summary": "迈威尔将在 SC26 展出 CXL 内存扩展、光互联与高端交换芯片，把内存池化能力延伸至整机架集群。"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "memory-pool",
-      "title": "澜起科技三季度业绩加速，CXL 3.2 内存扩展控制器已试产",
-      "url": "https://www.163.com/dy/article/LBIFEIK905568W0A.html",
-      "source": "网易",
-      "summary": "澜起科技三季度业绩加速，CXL 3.2 内存扩展控制器已试产，可把存量 DDR4 接入服务器复用为扩展内存。"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "memory-pool",
-      "title": "英特尔与 SK 海力士让 8 台服务器共用一块 CXL 内存池，实测首 Token 延迟大降",
-      "url": "https://www.sohu.com/a/1100685407_122066679",
-      "source": "搜狐",
-      "summary": "SK 海力士方案让 8 台服务器共用一块大容量 CXL 内存池，由至强内置控制器统一寻址，Llama-3-70B 推理首 Token 延迟显著下降。"
     }
   ]
 }
