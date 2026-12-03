@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-02T08:38:20+08:00",
+  "updatedAt": "2026-12-03T08:38:15+08:00",
   "items": [
+    {
+      "date": "2026-12-03",
+      "category": "memory-pool",
+      "title": "三星 CXL 3.2 内存模块：单条 256GB、带宽 72GB/s，计划下半年量产",
+      "url": "https://www.chinastarmarket.cn/detail/2543882",
+      "source": "财联社星矿",
+      "summary": "三星 CXL 3.2 内存模块单条达 256GB、带宽 72GB/s，计划下半年量产，面向 AI 服务器内存池化。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "memory-pool",
+      "title": "311 Institute：CXL 内存池化预计 2032 年前后进入大规模普及",
+      "url": "https://www.311institute.com/starburst-centre/technology/cxl-memory-pooling/",
+      "source": "311 Institute",
+      "summary": "311 Institute 技术展望认为，CXL 内存池化预计在 2032 年前后进入大规模普及阶段。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "storage",
+      "title": "TrendForce：三季度全球 NAND 前五大厂营收环比增 25.2%",
+      "url": "https://m.sohu.com/a/1109372627_122066679",
+      "source": "搜狐",
+      "summary": "集邦称三季度全球前五大 NAND 厂营收环比增 25.2%，AI 需求推升均价，消费端则因高价承压。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "storage",
+      "title": "高盛援引集邦：2027 年底 NAND 均价较今年四季度跌 20%–25%",
+      "url": "https://news.qq.com/rain/a/20261201A0DHBO00",
+      "source": "腾讯新闻",
+      "summary": "集邦预计 2027 年四季度 NAND 均价较今年四季度累计跌 20%–25%，DRAM 涨势同步收窄。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "storage",
+      "title": "美光：存储紧缺将延续到 2028 年，AI 正在重塑行业结构",
+      "url": "https://www.investing.com/news/stock-market-news/micron-sees-memory-shortages-deepening-through-2028-as-ai-demand-reshapes-industry-5059182",
+      "source": "Investing.com",
+      "summary": "美光称 AI 硬件复杂度持续上升，存储供应紧张格局将延续至 2028 年，行业结构被 AI 重塑。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "storage",
+      "title": "TechInsights：2027 年存储市场将破 1.6 万亿美元、占芯片收入 62%",
+      "url": "https://cryptobriefing.com/techinsights-memory-market-1-6-trillion-2027/",
+      "source": "Crypto Briefing",
+      "summary": "TechInsights 预计 2027 年存储销售额超 1.6 万亿美元、占芯片收入 62%，HBM 与 NAND 同步吃紧。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "storage",
+      "title": "HBM5 竞赛开打：三星与 SK 海力士从堆叠转向逻辑与封装主导权",
+      "url": "https://finance.biggo.com/news/2aeb0bb8-db4d-40cd-b118-aa0aa05fc457",
+      "source": "BigGo 財經",
+      "summary": "三星与 SK 海力士在 HBM4/HBM4E 量产同时抢跑 HBM5，竞争焦点转向基底逻辑与先进封装。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "storage",
+      "title": "长鑫科技披露科创板招股书，募资投向 DRAM 产线升级与前瞻研发",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12457181&stockid=688825",
+      "source": "新浪财经",
+      "summary": "长鑫科技发布科创板招股说明书，募集资金主要用于 DRAM 晶圆产线技术升级与前瞻技术研发。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "三菱电机与大气社签约，共研 AI 数据中心两相液冷",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/1127_ld/",
+      "source": "Mitsubishi Electric",
+      "summary": "三菱电机与大气社签署合作备忘录，联合开发面向 AI 数据中心的两相液冷解决方案。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "申菱环境拟投至少 20 亿元建液冷算力基础设施智造基地",
+      "url": "https://www.sohu.com/a/1109407214_161795",
+      "source": "搜狐",
+      "summary": "申菱环境拟在佛山投至少 20 亿元、用地约 261 亩，建新一代液冷算力基础设施研发制造基地。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "联想海神液冷亮相英伟达 GTC，纳入企业级 AI 算力扩容方案",
+      "url": "https://www.163.com/dy/article/LD5FQEER05198ETO.html",
+      "source": "网易",
+      "summary": "联想在英伟达 GTC 展示海神液冷，为搭载 8 颗 GPU 的 AI 服务器与 4 个服务节点提供散热。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "中国广电 7.2 亿元超节点集采落地，烽火与长江计算联合体中标",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-11-27/doc-inkaewtz3092871.shtml",
+      "source": "新浪科技",
+      "summary": "中国广电 AI 基地超节点集采由烽火与长江计算联合体中标，金额约 7.2 亿元、算力不低于 435PFLOPS。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "国产算力多重催化：DeepSeek 开源昇腾推理代码，超节点集采持续落地",
+      "url": "https://www.cls.cn/detail/2550739",
+      "source": "财联社",
+      "summary": "DeepSeek 开源昇腾推理代码，叠加电信、移动、广电超节点集采落地，国产算力由试点转向放量。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "数据中心冷却市场 2034 年将达 544 亿美元，年复合增速 12.6%",
+      "url": "https://www.prnewswire.com/news-releases/data-center-cooling-market-size-to-reach-usd-54-4-billion-by-2034--growing-at-12-6-cagr-driven-by-ai-infrastructure-expansion-and-rising-demand-for-energy-efficient-cooling--fortune-business-insights-302955255.html",
+      "source": "PR Newswire",
+      "summary": "Fortune Business Insights 预计数据中心冷却市场 2034 年达 544 亿美元，AI 基建推动年复合增速 12.6%。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ai-infra",
+      "title": "AMD 与 HPE 首批 Helios 机架级 AI 方案出货",
+      "url": "https://m.sohu.com/a/1109501815_122066679",
+      "source": "搜狐",
+      "summary": "AMD 与 HPE 交付首批 Helios 机架级方案，以 CDNA 4 架构加统一内存池管理支撑大规模 AI 负载。"
+    },
     {
       "date": "2026-12-02",
       "category": "memory-pool",
@@ -1480,126 +1600,6 @@
       "url": "https://finance.sina.com.cn/tech/roll/2026-11-17/doc-iniyznqi2260273.shtml",
       "source": "新浪财经",
       "summary": "512Gb NAND 晶圆现货跌至 14.30 美元，单周跌 12%、较上季跌 32%，PC 与手机厂砍配置是主因。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "storage",
-      "title": "兆易创新回应涨价持续性：NAND 现货领先合约，2027Q1 或再跌 5%–10%",
-      "url": "https://m.sohu.com/a/1102889516_122014422",
-      "source": "搜狐",
-      "summary": "兆易创新称 NAND 现货价领先合约约一个季度，2027 年一季度合约谈判或推迟，价格可能先于 DRAM 见顶。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "storage",
-      "title": "花旗内存专家：传统 DRAM 紧缺延续至明年，HBM 短缺最严峻",
-      "url": "https://feng.ifeng.com/c/8y6FWxuclT2",
-      "source": "凤凰网",
-      "summary": "花旗称四季度 DRAM 合约价环比涨 10%–15%，HBM 价格由 600 美元升至 1300 美元，高点在 2027 年二三季度。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "storage",
-      "title": "市调：通用 NAND 走弱但 AI 数据中心企业级 SSD 需求仍强",
-      "url": "https://www.nstechnology.com/insights/commodity-nand-weakens-essd-demand-ai-data-center/",
-      "source": "NS Technology",
-      "summary": "Counterpoint 数据显示企业级 SSD 已占 NAND 需求的 48%，北美 AI 数据中心项目继续支撑 eSSD 出货。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "storage",
-      "title": "SK 海力士与美光 DRAM 限供案在美进入实体审理",
-      "url": "https://www.digitaltoday.co.kr/cn/view/126424/samsung-electronics-sk-hynix-dram-price-fixing-lawsuit-us-proceeds",
-      "source": "Digital Today",
-      "summary": "美国法院允许针对三星、SK 海力士与美光的 DRAM 价格操纵诉讼进入实体审理，涉及合约价连年暴涨。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "ai-infra",
-      "title": "FT：亚马逊 170 亿美元俄亥俄 AI 数据中心计划遭选民反噬",
-      "url": "https://www.ft.com/content/e95adad4-b428-477d-9716-92172bbd199f",
-      "source": "Financial Times",
-      "summary": "俄亥俄州选民通过限制开发的议案，亚马逊 170 亿美元 AI 数据中心枢纽计划面临延期或缩减风险。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "ai-infra",
-      "title": "中兴通讯建成巴基斯坦最大智算中心，冷板液冷加预制电力模块",
-      "url": "https://hk.finance.yahoo.com/news/aidc-%E8%83%BD%E6%95%88%E4%B9%8B%E6%88%B0-%E4%B8%AD%E8%88%88%E9%80%9A%E8%A8%8A%E5%A6%82%E4%BD%95%E9%87%8D%E6%A7%8B%E7%AE%97%E5%8A%9B-%E8%83%BD%E9%87%8F%E5%BA%95%E5%BA%A7-005700961.html",
-      "source": "Yahoo 財經",
-      "summary": "中兴通讯携手伙伴建成喀喇昆仑一号数据中心，用冷板液冷、预制电力模块与智能母线重构算力能量底座。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "ai-infra",
-      "title": "台达电推 800VDC 预制电源系统，德州 PCS 产线 2027 年底投产",
-      "url": "https://news.cnyes.com/news/id/6661771",
-      "source": "钜亨网",
-      "summary": "台达电将以固态变压器为核心的 800VDC 直流电源方案推向美国市场，并扩产德州电力转换系统产线。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "ai-infra",
-      "title": "维谛扩展 800VDC 电源产品线：60kW 模块化、200kW 电池柜效率 98%",
-      "url": "https://hk.investing.com/news/company-news/article-93CH-1763039",
-      "source": "英为财情",
-      "summary": "维谛 800VDC 系统以 60kW 为单位扩展、支持 27 个热插拔电源模块，配 200kW 电池柜备电。"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "ai-infra",
-      "title": "36 氪：老旧机房改造跟不上供电，AI 算力建设进入「垃圾时间」了吗",
-      "url": "https://www.36kr.com/p/4072322824705161",
-      "source": "36氪",
-      "summary": "报道称大量老旧数据中心只能小改上马，电路与供电跟不上机柜功率，算力扩张从拼规模转向拼电力。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "memory-pool",
-      "title": "Penguin 推出业界首款硅光 HBM 级内存设备，打破 GPU 内存墙",
-      "url": "https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Unveils-Industrys-First-Photonics-Based-HBM-Class-Memory-Appliance-to-Break-the-GPU-Memory-Wall-for-Agentic-AI/default.aspx",
-      "source": "Penguin Solutions",
-      "summary": "Penguin 在 SC26 发布首款硅光 HBM 级内存设备，单机最高 16TB DDR5 与 576GB HBM3E，可让 GPU 共享远端内存。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "memory-pool",
-      "title": "Marvell 联手 Penguin：CXL 内存扩展加光子池化破解 AI 内存瓶颈",
-      "url": "https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html",
-      "source": "Marvell",
-      "summary": "Marvell 与 Penguin 合作推出 CXL 内存扩展与光子池化方案，可把存量 DDR4 回收组成共享内存池支撑推理。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "memory-pool",
-      "title": "佰维推出 CXL 2.0 DRAM 模组与 245TB QLC SSD，进军 AMD EPYC 生态",
-      "url": "https://m.163.com/dy/article/LBS97EI60511CPVM.html",
-      "source": "网易",
-      "summary": "佰维发布 CXL 2.0 DRAM 模组，带宽 32GB/s 支持内存池化，并推出 245TB QLC SSD 接入 AMD EPYC 生态。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "memory-pool",
-      "title": "澜起科技率先试产 CXL 3.2 内存扩展控制器，三季度业绩加速",
-      "url": "https://news.futunn.com/hk/post/1004323942",
-      "source": "富途资讯",
-      "summary": "澜起科技率先试产 CXL 3.2 内存扩展控制器，可将存量 DDR4 接入服务器作扩展内存，三季度业绩加速。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "storage",
-      "title": "花旗：传统 DRAM 紧缺延续至明年，HBM 与 NAND 景气分化",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3669040",
-      "source": "英为财情",
-      "summary": "花旗专家称 AI 结构性紧缺主导存储市场，四季度 NAND 合约价环比涨 15-20%，企业级 SSD 涨幅超 20%。"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "storage",
-      "title": "SK 海力士五年投 10 亿美元扩产，三星 HBM4 产量拟增两倍",
-      "url": "https://caifuhao.eastmoney.com/news/20261116183710498686170",
-      "source": "东方财富",
-      "summary": "SK 海力士计划五年投 10 亿美元扩产，三星明年 HBM4 产量至少翻两倍，美光 HBM 产能亦翻番。"
     }
   ]
 }
