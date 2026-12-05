@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-04T08:38:05+08:00",
+  "updatedAt": "2026-12-05T08:38:03+08:00",
   "items": [
+    {
+      "date": "2026-12-05",
+      "category": "memory-pool",
+      "title": "三星下一代 CXL 内存模块完成监管认证，支持多服务器共享内存池",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282986",
+      "source": "BusinessKorea",
+      "summary": "三星下一代 CXL 内存模块通过监管认证，多服务器可按需共享内存池，缓解 AI 内存容量瓶颈。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "memory-pool",
+      "title": "Penguin Solutions 推出面向智能体的内存设备，直指 GPU 显存上限",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-penguin-solutions-stock-focus-232037656.html",
+      "source": "Yahoo Finance",
+      "summary": "Penguin 新内存设备面向智能体负载，与 KV Cache 服务器、SMART CXL 扩展卡同属 MemoryAI 架构。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "memory-pool",
+      "title": "佰维 CXL 2.0 内存扩展模组获年度 AI 存储产品金奖",
+      "url": "https://news.zol.com.cn/1279/12797590.html",
+      "source": "ZOL",
+      "summary": "佰维 CXL 2.0 内存拓展模组兼容主流服务器分层内存架构，以池化共享扩展智能体推理内存容量。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "storage",
+      "title": "伯恩斯坦：DRAM 涨价延续至 2027 年，NAND 或率先见顶",
+      "url": "https://feng.ifeng.com/c/8yYwyvktcXH",
+      "source": "凤凰网",
+      "summary": "伯恩斯坦认为云厂商服务器 DRAM 需求仍未满足、涨价延续至 2027 年，NAND 合约价已先转跌。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "storage",
+      "title": "NAND 合约价 23 个月来首次下跌，11 月通用型环比降 8%",
+      "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarsvy2934216.shtml",
+      "source": "新浪财经",
+      "summary": "11 月通用型 NAND 合约价降至 28.2 美元、环比跌 8%，为 23 个月来首跌，超级周期见顶之争升温。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "storage",
+      "title": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，启动先进封装量产",
+      "url": "https://www.163.com/dy/article/LDAQRAAS0511B8LM.html",
+      "source": "网易",
+      "summary": "英特尔完成三家 HBM 供应商认证并启动先进封装生产，9 倍光罩尺寸封装已量产且良率超预期。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "storage",
+      "title": "HBM 大厂转向台积电代工 base die，竞争重心移向逻辑与封装",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5658240",
+      "source": "自由財經",
+      "summary": "三星、SK 海力士与美光在新一代 HBM 改用台积电代工 base die，竞争从堆叠转向逻辑与先进封装。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "storage",
+      "title": "企业级 SSD 路线图：245TB 已出货，512TB 定档 2027 年",
+      "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
+      "source": "Tom's Hardware",
+      "summary": "245TB 企业级 SSD 已量产出货、512TB 型号定档 2027 年，百万级 IOPS 目标寄望 PCIe 7.0。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "storage",
+      "title": "SK 海力士放弃 450 亿美元美国 NAND 建厂计划，股价单日跌 8%",
+      "url": "https://www.xtb.com/int/market-analysis/news-and-research/sk-hynix-drops-8-the-korean-ai-giant-is-abandoning-a-planned-45-billion-project-in-the-us",
+      "source": "XTB",
+      "summary": "SK 海力士取消原计划 450 亿美元的美国 NAND 制造项目，市场担忧存储资本开支节奏生变。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ai-infra",
+      "title": "LG 电子拿下美国 5GW AI 数据中心冷却长协，将在弗吉尼亚建厂",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305033",
+      "source": "Financial Post",
+      "summary": "LG 电子与 Air Control Concept 签 5GW 级 AI 数据中心冷却长协，并计划在弗吉尼亚建首座冷水机组工厂。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ai-infra",
+      "title": "斯伦贝谢 34 亿美元收购德国冷却设备商 Kelvion",
+      "url": "http://news.cnpc.com.cn/system/2026/12/04/030209273.shtml",
+      "source": "中国石油报",
+      "summary": "斯伦贝谢以 34 亿美元收购 Kelvion，补强数据中心冷却与热管理能力，交易预计明年上半年完成。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ai-infra",
+      "title": "西门子与艺康联手，推一体化 AI 数据中心供电与液冷方案",
+      "url": "https://www.climatecontrolnews.com.au/dsparticlelisting/a1bae329-945c-4df2-bc767684b0488969/partnership-creates-ai-ecosystem",
+      "source": "Climate Control News",
+      "summary": "西门子整合配电自动化与艺康 CDU 液冷技术，面向高密度 AI 负载提供可部署的一体化供电制冷方案。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ai-infra",
+      "title": "天翼云联合无问芯穹设合资公司，共建国产推理工厂",
+      "url": "https://news.qq.com/rain/a/20261202A0F1SI00",
+      "source": "腾讯新闻",
+      "summary": "天翼云与无问芯穹成立合资公司，依托息壤平台推进异构算力调度与国产推理工厂落地。"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ai-infra",
+      "title": "SemiAnalysis 拆解亚马逊 AI 双线：自研训练芯片，推理用 CXL 内存托住会话状态",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3699723",
+      "source": "英为财情",
+      "summary": "亚马逊复用风冷机柜与交换背板，以 CXL 控制器连接 DDR5，把智能体会话状态留在低成本内存。"
+    },
     {
       "date": "2026-12-04",
       "category": "memory-pool",
@@ -1488,118 +1600,6 @@
       "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition/",
       "source": "SK hynix Newsroom",
       "summary": "SK 海力士展示内存中心 AI 服务器机架 MARS、CXL 池化与算力型内存，以及 KV Cache 与 Token 共享技术。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "memory-pool",
-      "title": "跨机柜内存池化浮出水面：Marvell 与 Penguin 合作背后的 AI 基建竞赛",
-      "url": "https://news.qq.com/rain/a/20261117A0ASSK00",
-      "source": "腾讯新闻",
-      "summary": "Marvell 控制器加 Penguin 扩展卡把退役 DDR4 变成跨机柜可调度内存池，缓解 AI 内存容量缺口。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "memory-pool",
-      "title": "Penguin 推 PCIe 5.0 CXL 扩展卡：8 条 DDR4 RDIMM、单卡扩容 1TB",
-      "url": "https://news.qq.com/rain/a/20261117A0DD2C00",
-      "source": "腾讯新闻",
-      "summary": "该卡基于 CXL 2.0 与 Marvell Structera X 控制器，最大支持 8 条 DDR4 RDIMM，单卡注入 1TB 内存。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "storage",
-      "title": "Supermicro 出货首批全闪存储服务器，PCIe Gen6 面向 AI 训推",
-      "url": "https://www.prnewswire.com/news-releases/supermicro-ships-first-all-flash-storage-servers-delivering-pcie-gen-6-performance-and-broad-software-defined-storage-support-for-ai-training-and-inference-302943275.html",
-      "source": "PR Newswire",
-      "summary": "Supermicro 首批全闪存储服务器以 PCIe Gen6 性能配软件定义存储，面向 AI 训练与推理的数据管道。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "storage",
-      "title": "Hammerspace 发布统一数据系统，把服务器本地 NVMe 汇成 Tier 0 共享层",
-      "url": "https://www.hpcwire.com/2026/11/17/hammerspace-debuts-unified-data-system-launches-storage-hardware/",
-      "source": "HPCwire",
-      "summary": "Hammerspace 以 DPU 驱动闪存把集群内本地 NVMe 汇成共享 Tier 0，直接承载推理 KV Cache。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "storage",
-      "title": "TRUSTA 在 SC26 升级 AI Scaler：vLLM 把 KV Cache 卸载到 SSD",
-      "url": "https://www.prnewswire.com/news-releases/trusta-debuts-at-supercomputing-2026-with-upgraded-ai-scaler-toolkit-302943335.html",
-      "source": "PR Newswire",
-      "summary": "TRUSTA 升级 AI Scaler 工具包，支持 vLLM 将 KV Cache 卸载到企业级 SSD，降低推理显存压力。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "storage",
-      "title": "TrendForce：HBM4 每 Gb 涨至 3–5.5 美元，明年涨幅超 100%",
-      "url": "https://caifuhao.eastmoney.com/news/20261118222757378866230",
-      "source": "东方财富",
-      "summary": "集邦预计 HBM4 每 Gb 价格从今年 2.05 美元升至明年 3–5.5 美元，HBM4E 报价已超 5 美元。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "storage",
-      "title": "集邦：全球闪存合约价累涨 350%–400%，企业级与消费级走势分化",
-      "url": "http://finance.eastmoney.com/a/202611213936561581.html",
-      "source": "东方财富",
-      "summary": "集邦分析师称闪存合约价自 2025 年 9 月起累涨约 350%–400%，厂商正把握结构性分化机会。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "storage",
-      "title": "存储在线：HBM 产能被锁死、PCIe 5.0 触顶，PCIe 6.0 成 AI 训推必然选择",
-      "url": "https://www.dostor.com/p/101625.html",
-      "source": "存储在线",
-      "summary": "HBM 供给已被产能锁死，PCIe 5.0 SSD 在并发拉满时触瓶颈，PCIe 6.0 成为 AI 训推的现实解。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "ai-infra",
-      "title": "2026 世界计算大会：2030 年智算占算力规模超九成",
-      "url": "https://app.xinhuanet.com/news/article.html?articleId=20261120d89aa9e291c54aeda0c01e198632fa7d",
-      "source": "新华网",
-      "summary": "大会预测 2030 年智算占总算力比重超 90%，算力交易额增至 1200–1300 亿元，用算成本降一半。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "ai-infra",
-      "title": "中国算力发展十大趋势发布：超节点走向舞台中央",
-      "url": "https://m.sohu.com/a/1104280571_123753/",
-      "source": "搜狐",
-      "summary": "中国电子信息产业发展研究院发布十大趋势，称超节点加速落地、单节点纵向规模持续扩张。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "ai-infra",
-      "title": "2026 算力互联网大会在武汉召开，国家算力互联互通行业节点名单发布",
-      "url": "https://hb.chinadaily.com.cn/a/202611/20/WS6affb27ce4b0e14252fcc544.html",
-      "source": "中国日报",
-      "summary": "大会发布国家算力互联互通行业节点培育名单，湖北区域节点同步启动，千余名代表参会。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "ai-infra",
-      "title": "SMM 大会：源储荷多方协同，才是智算中心供能的可持续路径",
-      "url": "https://wap.eastmoney.com/a/202611213936558255.html",
-      "source": "东方财富",
-      "summary": "与会嘉宾认为单一设备无法解决智算中心供能难题，源、储、荷协同才构成算电协同商业模式。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "ai-infra",
-      "title": "nVent 在 SC26 展出液冷与 800VDC 方案，累计部署超 4GW 液冷",
-      "url": "https://www.everythingpe.com/news/details/12387-nvent-showcases-liquid-cooling-and-800-v-dc-power-solutions-for-ai-data-centers-at-sc26",
-      "source": "Everything PE",
-      "summary": "nVent 称已部署超过 4GW 液冷容量，并在 SC26 展出面向下一代 AI 基础设施的 800VDC 供电方案。"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "ai-infra",
-      "title": "华创证券：超节点沿差异化路线推进产品化，互联域向多机柜延伸",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3673530",
-      "source": "英为财情",
-      "summary": "华创证券称超节点以高带宽低时延互联耦合并行芯片，高速互联域从单机扩至整机柜乃至多机柜。"
     }
   ]
 }
