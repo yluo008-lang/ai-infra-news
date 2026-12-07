@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-06T08:38:01+08:00",
+  "updatedAt": "2026-12-07T08:38:01+08:00",
   "items": [
+    {
+      "date": "2026-12-07",
+      "category": "memory-pool",
+      "title": "HPE 推出 CXL 内存扩展卡：DDR5 服务器可复用旧 DDR4，2027 年 7 月供货",
+      "url": "https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930",
+      "source": "The Register",
+      "summary": "HPE 在 Discover 发布 CXL 内存扩展卡，ProLiant Gen12/13 可复用既有 DDR4，对冲 DDR5 涨价。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "storage",
+      "title": "亚马逊洽谈三星与 SK 海力士，为 Trainium4 采购 HBM4/HBM4E",
+      "url": "https://www.163.com/dy/article/LDB3CH9A0519QIKK.html",
+      "source": "网易",
+      "summary": "亚马逊为自研 Trainium4 向两家韩厂洽购 HBM4 与 HBM4E，分析师称存储业迎来台积电时刻。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "storage",
+      "title": "SK 海力士押注 AI NAND：HBF 容量瞄准 HBM 十倍、速度超 SSD 十倍",
+      "url": "https://www.mk.co.kr/cn/business/12224226",
+      "source": "每日经济",
+      "summary": "SK 海力士开发垂直堆叠 NAND 的 HBF 高带宽闪存，容量目标为 HBM 十倍、速度超 SSD 十倍。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "storage",
+      "title": "华为两倍引脚密度自研 HBM4 将登 ISSCC，铠侠以 SSD 替代动摇韩国优势",
+      "url": "https://finance.biggo.com.tw/news/df937155-712e-4797-ab10-05ff08e64119",
+      "source": "BigGo 財經",
+      "summary": "华为明年 2 月在 ISSCC 公开两倍引脚密度 HBM 设计，铠侠则以 SSD 扩容挑战 HBM 垄断。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "storage",
+      "title": "存储超级周期 2027 年分化：NAND 率先回调，DRAM 靠 HBM 续强",
+      "url": "https://eu.36kr.com/en/p/4100463706281601",
+      "source": "36氪",
+      "summary": "机构判断 2027 年存储周期明显分化：NAND 因消费疲软与扩产先跌，DRAM 受服务器与 HBM 支撑。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "storage",
+      "title": "端侧 AI 新解法：SSD 开始分担显存，卡位 HBM 与容量层之间",
+      "url": "https://caifuhao.eastmoney.com/news/20261203180645224317590",
+      "source": "东方财富",
+      "summary": "显存缺口与端侧推理需求下，SSD 承担部分显存职责，成为 HBM 与普通大容量存储之间的新层级。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "storage",
+      "title": "集邦：11 月 NAND 晶圆合约价全线下跌，中容量 TLC 跌幅最大",
+      "url": "https://caifuhao.eastmoney.com/news/20261205084625369817350",
+      "source": "东方财富",
+      "summary": "集邦称 11 月 NAND 晶圆各产品线合约价齐跌、中容量 TLC 跌最重，2027 年供需格局或逆转。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "英伟达联合 SpaceX 推出 Vera Rubin NVL72 太空计算平台",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA Newsroom",
+      "summary": "英伟达与 SpaceX 共建轨道数据中心，基于 Kyber Galaxy 系统以太阳能供电、辐射散热。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "西门子、英伟达与 STULZ 发布 100MW AI 数据中心参考设计",
+      "url": "https://www.engineering.com/siemens-nvidia-and-stulz-unveil-ai-data-center-blueprint/",
+      "source": "engineering.com",
+      "summary": "三方联合推出 100MW 超大规模 AI 数据中心蓝图，打通配电、液冷、自动化与 IT 的协同设计。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "字节跳动披露数据中心风液同源制冷方案，支撑高密度 AI 算力",
+      "url": "https://bao.hvacr.cn/202612_2121004.html",
+      "source": "暖通空调在线",
+      "summary": "字节跳动以风液同源共用冷源应对 AIDC 五大挑战，按机柜功率灵活调节风液配比。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "百度智能云：从百舸到词元所，把每一度电变成有效智能",
+      "url": "https://caifuhao.eastmoney.com/news/20261204173149897039610",
+      "source": "东方财富",
+      "summary": "百度称 AI 基建竞争已从投入多少算力转向产出多少有效智能，以词元所打通算力到 Token。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "DeepSeek、MiniMax 推进国产算力适配：稀疏架构与异构优化成突围方向",
+      "url": "https://www.nbd.com.cn/articles/2026-12-04/4668856.html",
+      "source": "每日经济新闻",
+      "summary": "算力受限背景下，DeepSeek 与 MiniMax 转向稀疏架构与异构适配，infra 稳定性成核心变量。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "伟创力：800V 电源柜 2027 年底出货，机房整体切换仍需时日",
+      "url": "https://news.cnyes.com/news/id/6678655",
+      "source": "钜亨网",
+      "summary": "伟创力称旗下已有 800V 直流转换设备，但整机房改用高压直流还受配电架构与安全设计制约。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "中压直驱 800V：国产固态变压器省掉整流环节，单机 1.5MW",
+      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatmfe6933988.shtml",
+      "source": "新浪财经",
+      "summary": "国产固态变压器支持 10kV/13.8kV 中压交流直入、直出 800V 直流，容量 1.5MW 简化供电链路。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "北京大学与开文智冷共建高功率两相液冷联合实验室",
+      "url": "https://news.pku.edu.cn/info/7921/3345521.htm",
+      "source": "北京大学新闻网",
+      "summary": "双方签约共建两相液冷实验室，面向 AI 智算中心、光模块与功率器件的高功率热管理。"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "ai-infra",
+      "title": "算力基建投资密集加码，液冷从智算集群走向太空数据中心",
+      "url": "https://caifuhao.eastmoney.com/news/20261204144957490913740",
+      "source": "东方财富",
+      "summary": "液冷市场 2028 年有望破 470 亿元，中金测算 2026 年全球智算液冷规模约 1147 亿元。"
+    },
     {
       "date": "2026-12-06",
       "category": "memory-pool",
@@ -1472,134 +1600,6 @@
       "url": "https://feng.ifeng.com/c/8yAoIFxeCLQ",
       "source": "凤凰网",
       "summary": "花旗报告认为数据中心电力与热管理需求构成持久盈利顺风，电源与热管理一体化方案成为关注焦点。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "ai-infra",
-      "title": "富国银行：已宣布 450GW AI 数据中心，真正通电的仅约 10GW",
-      "url": "https://finance.biggo.com/news/03ce25a60aa3114e",
-      "source": "BigGo 財經",
-      "summary": "富国银行分析师称已宣布的 450GW AI 数据中心中仅约 10GW 实际通电，建设与供电落地明显滞后。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "ai-infra",
-      "title": "摩根士丹利：四家超大规模厂商 AI 基建支出将达 1.6 万亿美元，5GW 项目推迟至 2029 年",
-      "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-says-4-companies-234321356.html",
-      "source": "Yahoo Finance",
-      "summary": "摩根士丹利预计四家超大规模厂商 AI 基建支出达 1.6 万亿美元，约 5GW 美国项目因审批延至 2029 年。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "ai-infra",
-      "title": "芯德半导体卡位 800G/1.6T 硅光封装，承接国产算力系统级突围",
-      "url": "https://m.sohu.com/a/1105089110_104421",
-      "source": "搜狐",
-      "summary": "报道称智算中心正从堆卡转向国产芯片加超大规模集群与高速光互联，芯德卡位 800G/1.6T 硅光封装。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "memory-pool",
-      "title": "Astera Labs 与 Hyve 推出 Orion 机架：一套开放 PCIe 架构兼顾纵向扩展与内存池化",
-      "url": "https://www.sixfivemedia.com/content/astera-labs-hyve-on-orion-a-rack-built-to-outlast-the-gpu",
-      "source": "Six Five Media",
-      "summary": "Astera Labs 与 Hyve 推出 Orion 机架，开放 PCIe 一套架构同时承担纵向扩展与内存池化。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "storage",
-      "title": "第一财经：离 AI 越近缺得越狠，服务器与 PC DRAM 合约价将涨超 30%",
-      "url": "https://www.yicai.com/news/103127432.html",
-      "source": "第一财经",
-      "summary": "第一财经称服务器与 PC DRAM 合约价将涨超 30%，企业级与消费级 SSD 同步大涨。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "storage",
-      "title": "The Register：中国云厂削减企业级 SSD 订单，NAND 价格明年或转跌",
-      "url": "https://www.theregister.com/systems/2026/11/19/nand-prices-tipped-to-fall-as-chinese-cloud-giants-cut-ssd-orders/5311116",
-      "source": "The Register",
-      "summary": "中国云厂商削减企业级 SSD 订单，NAND 价格明年或转跌并逐步走向供给过剩。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "storage",
-      "title": "美银：消费级 NAND 现货一月跌约 20%，2027 一季度合约价再跌 5%–10%",
-      "url": "https://www.tomshardware.com/pc-components/ssds/ssds-laptops-and-phones-may-get-cheaper-as-consumer-nand-spot-pricing-drops-20-percent-bank-of-america-expects-contract-price-drops-report-cites-oversupply-in-consumer-market-amid-declining-demand-and-growing-chinese-competition",
-      "source": "Tom's Hardware",
-      "summary": "消费级 NAND 现货一月跌约 20%，美银预计 2027 一季度合约价再跌 5%–10%。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "storage",
-      "title": "长江存储 PE501 企业级 SSD：QLC 做到 122.88TB，单盘位容量再抬升",
-      "url": "https://www.huxiu.com/article/4906777.html",
-      "source": "虎嗅",
-      "summary": "长江存储 PE501 企业级 SSD 以 QLC 实现 122.88TB，同样数据占用更少盘位。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "storage",
-      "title": "存储芯片突发预警：HBM 与服务器 DRAM 吃紧，产能持续转向高附加值产品",
-      "url": "https://m.36kr.com/p/4074735085048962",
-      "source": "36氪",
-      "summary": "HBM 与服务器 DRAM 持续吃紧，原厂把更多晶圆产能转向高附加值产品，涨价风险抬头。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "storage",
-      "title": "苹果罕见签长期协议锁定 DRAM 供给，为存储超级周期再添一把火",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3672395",
-      "source": "英为财情",
-      "summary": "苹果罕见以长期协议锁定 DRAM 供给，消费级存储在高价位上开始明显分化。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "ai-infra",
-      "title": "阿里云真武 V900 明年一季度量产，超节点单集群可扩至 50 万卡",
-      "url": "https://original.ifeng.com/c/8yBSvewKmMc",
-      "source": "凤凰网",
-      "summary": "阿里云真武 V900 芯片明年一季度量产，配套超节点单集群最高可扩至 50 万卡。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "ai-infra",
-      "title": "江苏首批 5 个昇腾 AI 词元工厂发布，昇腾 950 超节点同步展出",
-      "url": "https://finance.sina.com.cn/roll/2026-11-21/doc-iniznthe3441427.shtml",
-      "source": "新浪财经",
-      "summary": "江苏首批 5 个昇腾 AI 词元工厂发布，华为同步展出昇腾 950 超节点与双生态方案。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "ai-infra",
-      "title": "算电协同从「电网到芯片」：UPS 与电网双向互动重构智算供电",
-      "url": "https://www.cpnn.com.cn/news/kjny/202611/t20261120_1927995.html",
-      "source": "中国电力报",
-      "summary": "业内提出算电协同从电网到芯片重构智算供电，以 UPS 与电网双向互动提升可复制性。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "ai-infra",
-      "title": "Dell'Oro：数据中心高密度供电市场 2030 年超 420 亿美元，机架转向 800VDC",
-      "url": "https://datacentre.solutions/news/24907-data-centre-high-density-power-market-to-top-42-billion-by-2030-as-ai-racks-move-to-800-vdc-according-to-delloro-group",
-      "source": "Datacentre Solutions",
-      "summary": "Dell'Oro 预计高密度供电市场 2030 年超 420 亿美元，机架由 50V 转向 400/800VDC。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "ai-infra",
-      "title": "施耐德电气：液冷已从降温工具变为算力推手",
-      "url": "https://news.qq.com/rain/a/20261119A0FVZ600",
-      "source": "腾讯新闻",
-      "summary": "施耐德电气在其液冷专栏中提出，液冷已从降温工具变为决定智算中心能效的算力推手。"
-    },
-    {
-      "date": "2026-11-23",
-      "category": "ai-infra",
-      "title": "AI 巨头转向抢发电机：Anthropic 斥 34 亿美元锁定 1.7GW 燃气电力",
-      "url": "https://m.36kr.com/p/4073687278294145",
-      "source": "36氪",
-      "summary": "算力竞争从抢 GPU 转向抢发电机，Anthropic 斥 34 亿美元买下 1.7GW 燃气电力。"
     }
   ]
 }
