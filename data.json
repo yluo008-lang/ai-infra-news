@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-07T08:38:01+08:00",
+  "updatedAt": "2026-12-08T08:38:11+08:00",
   "items": [
+    {
+      "date": "2026-12-08",
+      "category": "memory-pool",
+      "title": "澜起 CXL 内存扩展控制器加速商用，亚马逊以 CXL 管理 DDR5 内存池",
+      "url": "https://caifuhao.eastmoney.com/news/20261204181824760514960",
+      "source": "东方财富",
+      "summary": "澜起推进 CXL MXC 商业化并开展新一代产品验证，亚马逊以 CXL 管理 DDR5 内存池印证方向。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "memory-pool",
+      "title": "机构：CXL 内存池市场 2035 年达 107.5 亿美元，年复合增速 30%",
+      "url": "https://www.astuteanalytica.com/industry-report/cxl-memory-pooling-market",
+      "source": "Astute Analytica",
+      "summary": "报告称 CXL 内存池市场将从 2025 年 7.8 亿美元增至 2035 年 107.5 亿美元，复合增速 30%。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "memory-pool",
+      "title": "Astera Labs 推 Leo 2P 系列：双端口 PCIe 6 做机架级共享 CXL 内存池",
+      "url": "https://mashdigi.com/intl/en/astera-labs-ai-your-way-pcie-7-orion/",
+      "source": "Mashdigi",
+      "summary": "Astera Labs 以双端口 PCIe 6 x8 与动态容量管理构建解耦共享内存池，并推进 PCIe 7 互连。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "MiniMax 开源 MFlashKV：KV Cache 放 NVMe SSD，推理速度仍追平全 HBM",
+      "url": "https://wccftech.com/minimax-open-sources-mflashkv-nvme-ssd-kv-cache-engine-ai-inference/",
+      "source": "Wccftech",
+      "summary": "MiniMax 开源加速器驱动的 NVMe 引擎，把 KV Cache 存到每 GB 1.25 美元的 SSD，速度接近全 HBM。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "昇腾 950DT 在 MiniMax M4 上解码速度追平 GB300，KV Cache 卸载至 SSD",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "source": "Tom's Hardware",
+      "summary": "华为昇腾 950DT 在 MiniMax M4 上解码速度追平 GB300，模型把 KV Cache 卸载到 SSD 绕开 HBM 限制。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "美光基本退出手机 NAND，产能全面转向数据中心 SSD",
+      "url": "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/262337346-micron-mu-exits-mobile-nand-ai-ssds-narrow-samsung-sk-hynix-tradingkey",
+      "source": "TradingKey",
+      "summary": "美光撤出手机 NAND，把 3D NAND 产能转向利润更高的数据中心 SSD，押注 AI 推理存储需求。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "伯恩斯坦下调美光评级、目标价砍 42%，存储见顶争论升温",
+      "url": "https://news.cnyes.com/news/id/6682738",
+      "source": "钜亨网",
+      "summary": "伯恩斯坦把美光从跑赢大盘下调至中性、目标价由 1300 降至 760 美元，称超额现金红利已耗尽。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "美银：存储景气可延续至 2030 年，把 SK 海力士列为首选",
+      "url": "https://m.sohu.com/a/1111531885_222256",
+      "source": "搜狐",
+      "summary": "美银称存储景气延续至 2030 年并首选 SK 海力士，现货价或腰斩但六七成销售额由长约锁定。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "国产 PCIe 6.0 SSD 从性能领先走向生态领先，卡位 HBM 与容量层之间",
+      "url": "https://www.dostor.com/p/101826.html",
+      "source": "存储在线",
+      "summary": "国产 PCIe 6.0 SSD 转向生态建设，在 HBM、DRAM 与 SSD 分层推理架构中卡位高吞吐中间层。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "storage",
+      "title": "一季度存储合约价展望：传统 DRAM 涨 3%–8%，NAND 转跌 0%–5%",
+      "url": "https://www.seungjun.co.kr/en/insights/market/2026-12/",
+      "source": "Seungjun Research",
+      "summary": "12 月市场简报预计一季度传统 DRAM 合约价涨 3%–8%，NAND 下跌 0%–5%，涨势明显收窄。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "中国电信坚持「国芯训国模」，AIDC 引入 800V 高压直流与一体化冷源",
+      "url": "https://caifuhao.eastmoney.com/news/20261207150022567542550",
+      "source": "东方财富",
+      "summary": "中国电信称将适度超前建设算力，算力中心向多元异构、超大集群与 800V 高压直流、液冷演进。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "银河证券：AI 芯片与机柜功率升级推动 800VDC，2027–2028 年加速落地",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3701920",
+      "source": "英为财情",
+      "summary": "银河证券认为 AI 芯片迭代与单柜功率抬升倒逼 800VDC 供电，2027–2028 年有望加速推进。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "机构：AI 算力投资降温，新兴云厂商 2027–2030 年支出预期下修",
+      "url": "https://news.china.com/socialgd/10000169/20261208/50014308.html",
+      "source": "中华网",
+      "summary": "12 月 7 日机构报告显示，为微软、Meta、Anthropic 供算力的新兴云厂商支出预期被下调。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "牛津 Smith 学院：35%–50% 规划中的 AI 数据中心进度落后",
+      "url": "https://www.smithschool.ox.ac.uk/news/35-50-planned-ai-data-centres-are-behind-schedule",
+      "source": "Oxford Smith School",
+      "summary": "牛津 Smith 学院与 Marex 白皮书指出 AI 数据中心存在显著交付缺口，最多五成项目进度落后。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "256 卡超节点每平方米承重 3.5 吨，数据中心正在被重新设计",
+      "url": "https://businesstimescn.com/articles/634600.html",
+      "source": "商业时报",
+      "summary": "256 卡超节点功耗达 350 千瓦、楼板承重 3.5 吨每平方米，机房结构与供配电被迫重构。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "华为以系统工程对抗单点摩尔：昇腾 960 采用近封装光互连",
+      "url": "https://news.qq.com/rain/a/20261203A05TC100",
+      "source": "腾讯新闻",
+      "summary": "华为以灵衢加 Hi-ONE 做系统工程，昇腾 960 成为全球首个采用近封装光互连的超节点。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "台达 800V 电源与液冷双受益，首批 800V 产品下半年小批量",
+      "url": "https://www.cfi.net.cn/p20261207000383.html",
+      "source": "中财网",
+      "summary": "机构称台达是 800VDC 最明确受益者，400V 过渡方案已商用，首批 800V 产品下半年小批量生产。"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ai-infra",
+      "title": "美国电力许可改革或缓解 AI 瓶颈，需求外溢至服务器与存储",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282779",
+      "source": "BusinessKorea",
+      "summary": "美国许可流程改革有望缓解 AI 供电瓶颈，AI 需求正从 GPU、HBM 外溢到服务器与存储基础设施。"
+    },
     {
       "date": "2026-12-07",
       "category": "memory-pool",
@@ -1456,150 +1600,6 @@
       "url": "https://www.huxiu.com/article/4907691.html",
       "source": "虎嗅",
       "summary": "三星、SK 海力士与美光把产能压向 HBM 与服务器 DRAM，通用 DRAM 转紧而传统 NAND 已显疲态。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "storage",
-      "title": "国产 NAND 产能明年增约 24%，机构预计 SSD 价格结束 15 个月涨势",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-24/doc-inizvzia8941415.shtml",
-      "source": "新浪财经",
-      "summary": "国产 NAND 产能明年增约 24%，DRAM 或还有半年涨幅，但 SSD 价格预计自明年起逐季回落。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "storage",
-      "title": "美光新加坡与台湾双线扩产 HBM4，加码后段封装追赶三星与 SK 海力士",
-      "url": "https://www.163.com/dy/article/LCGFUAQC05527PMU.html",
-      "source": "网易",
-      "summary": "美光以新加坡与台湾为中心扩建 HBM4 产能，并提前投资后段封装，追赶三星与 SK 海力士。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "storage",
-      "title": "谷歌拟绕过博通直接采购 TPU 用 HBM，采购模式生变",
-      "url": "https://feng.ifeng.com/c/8yCsdwsH94S",
-      "source": "凤凰网",
-      "summary": "谷歌转向直接向原厂采购 TPU 用 HBM，绕开博通，或改变供应格局并压制内存厂利润。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "ai-infra",
-      "title": "中信证券：从算力到 Token，重构 AI 基础设施的投资价值",
-      "url": "https://finance.eastmoney.com/a/202611243938013032.html",
-      "source": "东方财富",
-      "summary": "中信证券称 Token 工厂以模型部署与推理优化为核心，是连接算力、模型与应用的关键基础设施。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "ai-infra",
-      "title": "中国移动第二批超节点集采 5.216 万卡、近 300 亿元，两批累计 7.26 万卡",
-      "url": "https://m.sohu.com/a/1104662203_128075",
-      "source": "搜狐",
-      "summary": "中国移动启动第二批超节点集采 5.216 万卡、近 300 亿元，两批累计 7.26 万卡，采购转向系统级。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "ai-infra",
-      "title": "上海浦东黎明智算中心试运行：首个万卡级集群叠加国家级算电协同试点",
-      "url": "https://finance.sina.com.cn/roll/2026-11-18/doc-inizcrpf4883980.shtml",
-      "source": "新浪财经",
-      "summary": "上海浦东黎明智算中心启动算电协同平台试运行，为浦东北首个万卡级集群与国家级试点项目。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "ai-infra",
-      "title": "CNBC：AI 数据中心与电力需求正把数千亿美元私人资本引入基础设施",
-      "url": "https://www.cnbc.com/2026/11/23/infrastructure-assets-inflation-investors-ai.html",
-      "source": "CNBC",
-      "summary": "CNBC 称 AI 数据中心、电力需求与能源安全正把巨额私人资本引入基础设施资产，热度延续至 2027 年。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "ai-infra",
-      "title": "券商：GPU 升级路径提速提振液冷赛道，液冷成 AI 基建确定性环节",
-      "url": "https://finance.eastmoney.com/a/202611243938303180.html",
-      "source": "东方财富",
-      "summary": "券商认为英伟达 GPU 迭代提速将带动液冷需求，液冷已成为 AI 基础设施建设中确定性最高的环节之一。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "ai-infra",
-      "title": "特朗普称将禁止美企在海外建 AI 数据中心，违规拟征高额税",
-      "url": "https://www.bbc.com/news/articles/cmde1lw9y54ko",
-      "source": "BBC",
-      "summary": "特朗普表示将禁止美国企业在海外建设 AI 数据中心，违规者面临高额征税，出海算力布局承压。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "memory-pool",
-      "title": "SK 海力士在 SC26 详解 MARS 内存机架与 HBM4E，用 CXL 池化跨服务器共享 Token",
-      "url": "https://www.hpcwire.com/off-the-wire/sk-hynix-highlights-mars-and-hbm4e-memory-at-sc26/",
-      "source": "HPCwire",
-      "summary": "SK 海力士称以 CXL 池化内存跨 CPU 服务器共享请求数据与 Token，减少重复计算，并展出 HBM4E。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "memory-pool",
-      "title": "澜起科技与 AMD 完成互操作验证，CXL 内存扩展与池化进入第六代 EPYC 平台",
-      "url": "https://www.businesswire.com/news/home/20261118097645/zh-CN",
-      "source": "BusinessWire",
-      "summary": "澜起在第六代 EPYC 峰会展示内存扩展控制器，把主机侧 CXL 请求实时转为 DDR 访问，支持 8000MT/s DDR5。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "storage",
-      "title": "36 氪：存储行业变天，比涨价更可怕的是拿不到货",
-      "url": "https://www.36kr.com/p/4080446684845959",
-      "source": "36氪",
-      "summary": "NAND 现货自 10 月中累计回调约 20%，但产能被长约锁死、缺货难解，才是存储产业链真正的难题。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "storage",
-      "title": "集邦：四季度 DRAM 合约价环比涨 10%–15%，NAND 涨幅下调至 8%–13%",
-      "url": "https://caifuhao.eastmoney.com/news/20261122064816510053170",
-      "source": "东方财富",
-      "summary": "集邦预估四季度 DRAM 合约价环比涨 10%–15%，NAND 涨幅下调至 8%–13%，AI 服务器是 DRAM 吃紧主因。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "storage",
-      "title": "韩国 KB 证券看多存储：明年 DRAM 涨 40%、NAND 涨 30%，供给满足率仅七成",
-      "url": "https://m.sohu.com/a/1103936014_121157270",
-      "source": "搜狐",
-      "summary": "KB 证券预计明年 DRAM 涨 40%、NAND 涨 30%，客户 DRAM 供给满足率仅约 70%，失衡程度进一步加剧。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "storage",
-      "title": "存储在线：AI 唤醒冷数据，磁带存储重回基础设施视野",
-      "url": "https://www.dostor.com/p/101672.html",
-      "source": "存储在线",
-      "summary": "存储在线指出 AI 时代海量低频数据激增，磁带以极低单位成本重新进入 AI 存储分层体系。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "ai-infra",
-      "title": "探展 2026 世界计算大会：8192 张 NPU 卡连成一台逻辑大电脑，卡间时延 3 微秒",
-      "url": "https://feng.ifeng.com/c/8yCbobHSXcO",
-      "source": "凤凰网",
-      "summary": "世界计算大会展出 8192 卡超节点，卡间通信时延压到 3 微秒，跨节点直读、故障恢复从 30 秒缩至 6 秒。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "ai-infra",
-      "title": "第八届中国超级算力大会召开，聚焦算力基础设施与词元经济",
-      "url": "https://www.163.com/dy/article/LBVIT9B205118UGF.html",
-      "source": "网易",
-      "summary": "第八届中国超级算力大会汇聚产学研代表，围绕关键技术攻关、算力基础设施建设与词元经济深入研讨。"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "ai-infra",
-      "title": "花旗：数据中心电力与热管理需求具持久韧性，集成方案成焦点",
-      "url": "https://feng.ifeng.com/c/8yAoIFxeCLQ",
-      "source": "凤凰网",
-      "summary": "花旗报告认为数据中心电力与热管理需求构成持久盈利顺风，电源与热管理一体化方案成为关注焦点。"
     }
   ]
 }
