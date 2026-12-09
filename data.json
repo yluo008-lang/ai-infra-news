@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-08T08:38:11+08:00",
+  "updatedAt": "2026-12-09T08:38:57+08:00",
   "items": [
+    {
+      "date": "2026-12-09",
+      "category": "memory-pool",
+      "title": "Penguin 推出 DDR4 CXL 扩展卡：单卡最多 8 条 DDR4 RDIMM 接入新服务器",
+      "url": "https://www.businesswire.com/news/home/20261207467540/zh-CN",
+      "source": "Business Wire",
+      "summary": "Penguin 发布 SMART CXL-8F2W-D4，以 Marvell 控制器把最多 8 条 DDR4 复用到新平台，对冲内存涨价。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "memory-pool",
+      "title": "三星 MD310 通过韩国认证：CXL 3.2 单模块 256GB、带宽 72GB/s",
+      "url": "https://ai.zol.com.cn/1281/12816550.html",
+      "source": "ZOL",
+      "summary": "三星 MD310 属 CMM-D 模块，支持 CXL 3.2 与 PCIe 6.0，单条 256GB、72GB/s，计划 2027 年量产。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "storage",
+      "title": "MiniMax 称 SSD 承接 KV Cache 可砍 99% 内存成本，直指 HBM 依赖",
+      "url": "https://www.ctee.com.tw/news/20261208701026-430804",
+      "source": "工商時報",
+      "summary": "MiniMax 让 SSD 分担智能体推理的 KV Cache，称内存成本可降 99%，绕开 HBM 容量与价格瓶颈。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "storage",
+      "title": "美光关停 Crucial 消费级内存与 SSD 业务，产能全面转向数据中心",
+      "url": "https://gadgetsnow.indiatimes.com/tech-news/micron-ends-crucial-ram-and-ssd-business-why-ai-data-centres-are-getting-priority-over-consumers/articleshow/136530093.cms",
+      "source": "Gadgets Now",
+      "summary": "美光终止 Crucial 消费品牌，把资源集中于 HBM、服务器内存与企业级 SSD，优先保障数据中心客户。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "storage",
+      "title": "AI 智能体带动企业级 SSD 超景气，三星与 SK 海力士双寡头加固",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305497",
+      "source": "Financial Post",
+      "summary": "AI 代理服务推高存储需求，三星与 SK 海力士在企业级 SSD 与 NAND 市场稳居全球前二。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "storage",
+      "title": "CES 2027 前瞻：三家存储厂较量，AI 内存战线延伸到 HBM 之外",
+      "url": "https://finance.biggo.com.tw/news/91036d4c-af02-4005-aeab-bd06ec36028d",
+      "source": "BigGo 財經",
+      "summary": "三星以 512GB DDR5、SOCAMM2 与 UFS 5.0 拿下创新奖，SK 海力士与美光同场比拼 HBM4 之后。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "storage",
+      "title": "韩国 HBM 与企业级 SSD 出口连续 11 个月三位数增长",
+      "url": "https://mktv.co.kr/news/view?news_no=MM1005977593",
+      "source": "MKT&V",
+      "summary": "对华追赶加剧，但 HBM 与企业级 SSD 仍是韩国半导体出口的支柱，连续 11 个月三位数增长。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai-infra",
+      "title": "Dell'Oro：数据中心液冷市场 2030 年近 300 亿美元，2026 年破 120 亿",
+      "url": "https://www.prnewswire.com/news-releases/data-center-liquid-cooling-market-to-approach-30-billion-by-2030-as-ai-infrastructure-scales-according-to-delloro-group-302958341.html",
+      "source": "PR Newswire",
+      "summary": "Dell'Oro 称液冷已成 AI 数据中心默认配置，2026 年收入超 120 亿美元、2030 年逼近 300 亿美元。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai-infra",
+      "title": "嘉实多：约九成存量数据中心未做好准备承接高密度液冷",
+      "url": "https://capacityglobal.com/news/castrol-peter-huang-interview/",
+      "source": "Capacity Global",
+      "summary": "嘉实多全球总裁称约 90% 现有数据中心未经改造无法承载更高密度液冷，改造成本被低估。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai-infra",
+      "title": "电气巨头竞逐 AI 供电：远景 5MW 800V 直流已商运，正泰联手英飞凌发 SST",
+      "url": "https://m.sohu.com/a/1110520289_114986",
+      "source": "第一财经",
+      "summary": "远景乌兰察布 5MW 800V 直流系统投运，正泰联合英飞凌发布固态变压器与固态断路器，规模化仍待验证。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai-infra",
+      "title": "台达：SST 带来 800V 直流输入，取消机柜级 AC-DC 环节",
+      "url": "https://www.163.com/dy/article/LDIB74P205568W0A.html",
+      "source": "网易",
+      "summary": "台达称固态变压器可简化供电链路、去掉机柜级变换，兼具储能与微网协同，将成 AIDC 主流路线。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai-infra",
+      "title": "瑶芯微全球首发碳化硅超级结器件，通过港交所上市聆讯",
+      "url": "https://www.aastocks.com/sc/mobile/news.aspx?newsid=GLH2798403L&newssource=GLH",
+      "source": "AASTOCKS",
+      "summary": "瑶芯微以 SiC 超级结器件切入 AI 数据中心全链路供电，方案全面适配 800V 高压直流架构。"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ai-infra",
+      "title": "固态变压器产业化：800VDC 从单机替换走向中压直连重构",
+      "url": "https://caifuhao.eastmoney.com/news/20261206190739251160450",
+      "source": "东方财富",
+      "summary": "英伟达推动 800VDC，SST 进入产品发布与样机测试期，供电链路向中压直连、直流侧演进。"
+    },
     {
       "date": "2026-12-08",
       "category": "memory-pool",
@@ -1496,110 +1600,6 @@
       "url": "https://www.eenewseurope.com/en/marvell-and-penguin-solutions-target-ai-memory-bottlenecks-with-cxl-and-photonics/",
       "source": "eeNews Europe",
       "summary": "双方规划从服务器内 CXL 扩展逐步走向光互连内存共享，把 DDR5 与 HBM3E 池化成机架级资源。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "memory-pool",
-      "title": "紫光国芯 CXL 内存扩展主控亮相中国数据与存储峰会，获年度创新奖",
-      "url": "https://www.163.com/dy/article/LCKD9OOF05381G5P.html",
-      "source": "网易",
-      "summary": "紫光国芯在 2026 中国数据与存储峰会展示 CXL 内存扩展主控芯片及池化应用方案，获年度 CXL 产品技术创新奖。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "storage",
-      "title": "三星加速西安厂 V9 NAND 升级，目标 2027 年底完成以应对 AI SSD 需求",
-      "url": "https://www.trendforce.com/news/2026/11/24/news-samsung-reportedly-to-complete-xian-fab-upgrade-for-v9-nand-by-late-2027-amid-rising-ai-ssd-demand/",
-      "source": "TrendForce",
-      "summary": "AI 数据中心拉动企业级存储，三星推动西安厂向 V9 NAND 过渡，升级预计 2027 年底完成。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "storage",
-      "title": "CXMT 与长江存储扩张迅猛，HBM 仍是国产存储最大短板",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
-      "source": "Tom's Hardware",
-      "summary": "长鑫与长存产能与份额快速提升，但受出口管制与工艺限制，HBM 短期内难以自给。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "storage",
-      "title": "芯展速量产国内首款 PCIe 6.0 SSD，卡位 HBM 与容量层之间",
-      "url": "https://www.moomoo.com/hans/news/post/1005155623",
-      "source": "moomoo",
-      "summary": "国内首款 Gen6 SSD 量产，厂方称其既非替代 HBM 也非单纯扩容，而是重算 AI 存储经济账的新层级。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "storage",
-      "title": "三星存储产能据称已排到 2029 年，客户谋求签至 2031 年长约",
-      "url": "https://wccftech.com/samsungs-memory-production-reportedly-almost-fully-booked-through-2029-as-customers-seek-supply-deals-until-2031/",
-      "source": "Wccftech",
-      "summary": "AI 需求推动下三星存储产能近乎排满至 2029 年，部分客户开始寻求 2031 年前的长期供货协议。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "storage",
-      "title": "高盛：2027 年 DRAM 与 HBM 仍严重缺货，但下调两家韩厂目标价",
-      "url": "https://feng.ifeng.com/c/8yHtTbV3867",
-      "source": "凤凰网",
-      "summary": "高盛认为 2027 年 DRAM、HBM 供给依然紧张，但对 2028 年转趋谨慎，下调三星与 SK 海力士目标价。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "ai-infra",
-      "title": "联想天津服务器产线落成，启动超节点项目并签约智算制造中心",
-      "url": "https://www.163.com/dy/article/LCJJN9G60519QIKK.html",
-      "source": "网易",
-      "summary": "联想天津高性能服务器产线落成、超节点项目启动，并与天津港保税区签约建智能算力研发制造中心。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "ai-infra",
-      "title": "高盛上修美国数据中心用电预测，2028 年新增容量可达 52 吉瓦",
-      "url": "https://m.sohu.com/a/1106131580_639898",
-      "source": "搜狐",
-      "summary": "高盛在最新研报中把美国数据中心新增最大用电容量预测由 18 吉瓦上修至 2028 年 52 吉瓦。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "ai-infra",
-      "title": "美出口管制从芯片延伸到算力，韩国迎来数据中心投资新机遇",
-      "url": "https://www.zaobao.com.sg/news/world/story20261125-10045358",
-      "source": "联合早报",
-      "summary": "美 BIS 新规自 11 月 19 日起把管制范围扩至芯片所提供的算力，部分数据中心投资转向韩国。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "memory-pool",
-      "title": "SC26 实测四台服务器共享同一 CXL 内存池：每把软件锁多耗 3–5 微秒",
-      "url": "https://www.tomshardware.com/pc-components/dram/shared-cxl-memory-pools-come-with-steep-software-tax-that-could-stall-multi-server-scaling-ut-arlington-shares-real-world-test-that-measured-four-servers-sharing-the-same-pool-at-sc26",
-      "source": "Tom's Hardware",
-      "summary": "得州大学团队实测四台服务器共享 CXL 内存池，每把软件锁增加 3–5 微秒，跨机扩展被软件开销拖住。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "memory-pool",
-      "title": "澜起科技 DDR5 第三至第五子代 RCD 出货大增，CXL 3.2 MXC 已试产",
-      "url": "https://caifuhao.eastmoney.com/news/20261119115441689699910",
-      "source": "东方财富",
-      "summary": "澜起 DDR5 多子代 RCD 出货大增，CXL 3.2 MXC 率先试产，内存扩展与池化叠加存量复用打开新空间。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "storage",
-      "title": "群联展示自带 NPU 的企业级 SSD：盘内跑 AI 框架，数据传输最多降百倍",
-      "url": "https://www.techpowerup.com/355089/phison-previews-an-ssd-that-runs-ai-frameworks-on-its-own-npu",
-      "source": "TechPowerUp",
-      "summary": "群联企业级 SSD 集成 NPU 与 64GB 内存，可在盘内运行 AI 框架，数据传输量最多降低 100 倍。"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "storage",
-      "title": "虎嗅：存储市场分化，AI 相关产品还在涨、传统存储撑不住了",
-      "url": "https://www.huxiu.com/article/4907691.html",
-      "source": "虎嗅",
-      "summary": "三星、SK 海力士与美光把产能压向 HBM 与服务器 DRAM，通用 DRAM 转紧而传统 NAND 已显疲态。"
     }
   ]
 }
