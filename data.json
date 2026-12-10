@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-09T08:38:57+08:00",
+  "updatedAt": "2026-12-10T08:38:10+08:00",
   "items": [
+    {
+      "date": "2026-12-10",
+      "category": "memory-pool",
+      "title": "澜起 CXL 3.2 MXC 控制器完成第六代 AMD EPYC 互操作验证",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpici6399828.shtml",
+      "source": "新浪财经",
+      "summary": "澜起多款互连芯片在 AMD 第六代 EPYC 上通过互操作测试，CXL 3.2 内存扩展控制器加速落地。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "memory-pool",
+      "title": "从千卡集群到超节点：统一编址大内存池支撑长上下文智能体推理",
+      "url": "https://caifuhao.eastmoney.com/news/20261205231116096304320",
+      "source": "东方财富",
+      "summary": "智能体推理需长上下文与海量 KV Cache，统一编址内存池与高速互联域可减少跨节点数据搬运。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "storage",
+      "title": "天数智芯发布 ixfile：NVMe SSD 直连显存，推理最高提速 21 倍",
+      "url": "https://businesstimescn.com/articles/634697.html",
+      "source": "商业时报",
+      "summary": "天数智芯以 ixfile 技术栈让 SSD 与 GPU 显存直接传输、绕过主机内存，缓解 HBM 容量约束。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "storage",
+      "title": "SK 海力士拟在 HBM 基底裸片内嵌简易推理计算，2030 年前降功耗与发热",
+      "url": "https://wccftech.com/sk-hynix-handle-ai-inference-math-inside-hbm-base-die-by-2030/",
+      "source": "Wccftech",
+      "summary": "SK 海力士评估在 HBM base die 内直接完成简单推理运算，减少数据往返 GPU 带来的功耗与热量。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "storage",
+      "title": "摩根士丹利：10 月企业级 SSD 出货维持高位，订单与预测未见放缓",
+      "url": "https://feng.ifeng.com/c/8yfA8CYcdY4",
+      "source": "格隆汇",
+      "summary": "大摩称数据中心企业级 SSD 出货量与近线 HDD 产量仍处高位，并上调企业级 SSD 出货容量预测。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "storage",
+      "title": "摩根大通上调 2027 年 HBM 均价增速假设，从 54% 提至 96%",
+      "url": "https://es.tradingview.com/news/gelonghui:fad60ca45e3f9:0/",
+      "source": "格隆汇",
+      "summary": "小摩称 HBM4 已开始出货、定价动能延续，服务器需求挤压消费端产能，上调明年均价涨幅预期。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "storage",
+      "title": "闪迪 CEO：数据中心已占 NAND 需求一半，现货跌价参考意义下降",
+      "url": "https://news.qq.com/rain/a/20261203A0CTHE00",
+      "source": "腾讯新闻",
+      "summary": "闪迪 CEO 称大客户不走现货市场，数据中心需求占 NAND 总需求约 50% 且明年继续抬升。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ai-infra",
+      "title": "中国电信 257.88 亿元智算超节点集采落地，六家厂商入围",
+      "url": "https://www.stcn.com/article/detail/4374454.html",
+      "source": "证券时报",
+      "summary": "中国电信 2026 年智算超节点集群设备完成评审，宝德、昆仑等六家入围，规模约 5248 台服务器。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ai-infra",
+      "title": "CDCE2026 现场：液冷从「可选项」变为智算中心「必选项」",
+      "url": "https://m.sohu.com/a/1110011588_120988533",
+      "source": "中国证券报",
+      "summary": "展会呈现算、电、冷、管全链条，液冷与高密度供配电成为智算底座标配，约束扩散至现场能源。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ai-infra",
+      "title": "联想问天 AI 服务器天津新产线投产，覆盖训练与高并发推理",
+      "url": "https://news.mydrivers.com/1/1172/1172068.htm",
+      "source": "快科技",
+      "summary": "联想问天 WA5685 G5 与 WA70165 G5 基于 AMD EPYC 平台，天津新产线投产扩充国内 AI 服务器供给。"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ai-infra",
+      "title": "2026 AI+ 大会：国产算力「易得而软件生态欠缺」，AI Infra 软硬协同成关键",
+      "url": "https://news.qq.com/rain/a/20261207A0BZRA00",
+      "source": "腾讯新闻",
+      "summary": "算力基础设施论坛指出国产芯片供给已相对充足，软件栈与软硬协同能力才是释放算力效能的瓶颈。"
+    },
     {
       "date": "2026-12-09",
       "category": "memory-pool",
@@ -1512,94 +1600,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-sees-450-billion-ai-211721263.html",
       "source": "Yahoo Finance",
       "summary": "摩根大通预计 2027–2031 年 AI 行业建成 151GW 数据中心、总投入 7 万亿美元，2027 年发债 4500 亿美元。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "ai-infra",
-      "title": "Apollo：2028 年底全球 AI 算力或达 100GW，需 2 万亿美元收入支撑",
-      "url": "https://www.apollo.com/insights-news/insights/2026/11/ais-path-to-2-trillion-in-revenue",
-      "source": "Apollo",
-      "summary": "Apollo 测算已部署 AI 算力 2028 年底或近 100GW，需约 2 万亿美元收入才能覆盖建造成本。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "memory-pool",
-      "title": "2026 中国数据与存储峰会：设高速互联论坛，内存池化与超节点成焦点",
-      "url": "https://www.36kr.com/p/4085002028690048",
-      "source": "36氪",
-      "summary": "峰会在京召开，灵衢、海光、新华三、Arm 等围绕高速互联、内存池化与超节点架构展开研讨。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "storage",
-      "title": "铠侠联手英伟达：144 块 SSD 把 GPU 有效内存扩至 PB 级",
-      "url": "https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html",
-      "source": "Kioxia",
-      "summary": "借英伟达 SCADA 软件配 144 块 XD8 SSD，在 GB200 NVL72 上把有效 GPU 内存扩至 PB 级，可处理 2 万亿向量库。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "storage",
-      "title": "HBF 深度解析：用 HBM 的形装 NAND 的芯，量产要等 2028–2029 年",
-      "url": "https://news.qq.com/rain/a/20261126A04QON00",
-      "source": "腾讯新闻",
-      "summary": "8 层 HBF 每 GB 成本约 0.64 美元、仅为 HBM4 十分之一，但晶圆消耗是 TLC 的 6.5 倍，量产窗口在 2028–2029 年。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "storage",
-      "title": "三星 HBM 基底裸片产能告急，2027 年 4nm 需求翻倍至每月 3 万片",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-25/doc-inizxiai9628131.shtml",
-      "source": "新浪科技",
-      "summary": "三星拟把器兴研发线与平泽 P5 部分产能转做 HBM 基底裸片，泰勒 P2 工厂规划生产 HBM5 基底裸片。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "ai-infra",
-      "title": "两大运营商超节点集采超 550 亿元，中国电信单笔限价 257.88 亿元",
-      "url": "https://finance.eastmoney.com/a/202611263940478598.html",
-      "source": "东方财富",
-      "summary": "中国移动第二批采购 5.216 万卡、累计 7.26 万卡，中国电信超节点集采限价 257.88 亿元，投入节奏未放缓。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "ai-infra",
-      "title": "6 家电网企业导入固态变压器，SiC 迎来落地潮",
-      "url": "https://www.eet-china.com/mp/a541320.html",
-      "source": "EET-China",
-      "summary": "南瑞继保 10kV 转 800V 直流 SST 示范项目投运、效率 98.6%，杰瑞、维谛等已推兆瓦级新品，单机最高 10MW。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "ai-infra",
-      "title": "丹佛斯亮相中国数据中心标准大会，展示从冷源到芯片侧液冷方案",
-      "url": "https://www.21ic.com/a/1016941.html",
-      "source": "21ic 电子工程专辑",
-      "summary": "丹佛斯展出覆盖冷源、CDU、二次侧流体网络与机柜连接的液冷产品，主打高功率密度机房的换热与精准控制。"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "ai-infra",
-      "title": "东方算芯 DF1000：国内首颗 DRAM-Logic 混合键合 3D 封装 AI 芯片",
-      "url": "https://tech.ifeng.com/c/8yMpQyxdEvb",
-      "source": "凤凰科技",
-      "summary": "14nm 下做到 520 TFLOPS@BF16、6.4TB/s 访存带宽，以 3D 近存堆叠绕开先进制程与 HBM 限制。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "memory-pool",
-      "title": "三星明年年初交付 CXL 3.2 样品，数十模块可拼 10–80TB 内存池",
-      "url": "https://www.thelec.net/news/articleView.html?idxno=15904",
-      "source": "The Elec",
-      "summary": "三星计划 2027 年初交付 CXL 3.2 内存模块样品、下半年量产，并把数十个模块组成 10–80TB 内存池按 GPU 需求分配。"
-    },
-    {
-      "date": "2026-11-26",
-      "category": "memory-pool",
-      "title": "Marvell 与 Penguin 联手：用 CXL 加光互连做机架级内存池",
-      "url": "https://www.eenewseurope.com/en/marvell-and-penguin-solutions-target-ai-memory-bottlenecks-with-cxl-and-photonics/",
-      "source": "eeNews Europe",
-      "summary": "双方规划从服务器内 CXL 扩展逐步走向光互连内存共享，把 DDR5 与 HBM3E 池化成机架级资源。"
     }
   ]
 }
