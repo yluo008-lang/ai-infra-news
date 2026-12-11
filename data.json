@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-10T08:38:10+08:00",
+  "updatedAt": "2026-12-11T08:38:15+08:00",
   "items": [
+    {
+      "date": "2026-12-11",
+      "category": "memory-pool",
+      "title": "Panmnesia 联手 One Stop Systems：CXL 交换机托盘把 DDR 内存池化到机架级",
+      "url": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
+      "source": "The Register",
+      "summary": "双方基于 PanSwitch 内存语义交换架构开发 CXL 交换机托盘，让多台服务器跨机架共享 DDR 内存池。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "memory-pool",
+      "title": "西门子：CXL 4.0 叠加 UCIe 3.0，把缓存一致性扩展到芯粒之间",
+      "url": "https://blogs.sw.siemens.com/verificationhorizons/2026/12/10/extending-cxl-4-0-coherency-across-chiplets-with-ucie-3-0/",
+      "source": "Siemens Verification Horizons",
+      "summary": "分析称 CXL 4.0 跑在 UCIe 3.0 之上可在 SiP 内芯粒间延续一致性与互操作语义，为近存与池化铺路。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "memory-pool",
+      "title": "OmniCXL：用 CXL 共享内存池承载流式语音生成，跨主机低延迟传输",
+      "url": "https://arxiv.org/abs/2612.13683v1",
+      "source": "arXiv",
+      "summary": "论文以 CXL 内存池同时承载初始化大对象与流式小块，按负载分布匹配缓冲区以降低预留内存。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "storage",
+      "title": "一年内见顶？存储超级周期现疲态，三星等三大厂市值蒸发近 9600 亿美元",
+      "url": "https://news.cnyes.com/news/id/6685468",
+      "source": "钜亨网",
+      "summary": "集邦预估一季度 NAND 合约价持平或季减 5%，三大厂 AI 内存库存仅约 10 天，市场提前交易见顶。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "storage",
+      "title": "存储价格预期分化：内存续涨，闪存看跌",
+      "url": "https://www.163.com/dy/article/LDQS6BTM05568W0A.html",
+      "source": "新浪财经",
+      "summary": "HBM 与企业级 SSD 仍受 AI 支撑，通用 DRAM 与消费级 NAND 价格承压，国产存储迎来替代窗口。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "storage",
+      "title": "跨越存储墙：AI 时代存储技术演进方向与我国突围路径",
+      "url": "http://finance.china.com.cn/roll/20261209/6329941.shtml",
+      "source": "中国网财经",
+      "summary": "文章梳理 HBM4 定制基底、近存计算、CXL 池化与 SSD 扩容等五个方向，讨论国产存储突围路径。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "storage",
+      "title": "2026 年的 AI 公司，开始关心硬盘、存储和机房",
+      "url": "https://www.eet-china.com/mp/a545316.html",
+      "source": "电子工程专辑",
+      "summary": "AI 服务器对大容量企业级 SSD 需求暴增，61.44TB 至 122.88TB 产品与国产主控厂商同步受益。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "storage",
+      "title": "美银美林：存储 2030 年前无下行周期，2027 年 DRAM 涨三成",
+      "url": "https://feng.ifeng.com/c/8yfBxCxYd13",
+      "source": "凤凰网",
+      "summary": "美银称 HBM 短缺率仍达 30%，2027 年 DRAM 涨约三成，企业级 SSD 需求强、压力集中在 PC 与手机。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "storage",
+      "title": "AI memory boom shows cracks as chip prices fall and demand faces new doubts",
+      "url": "https://www.latimes.com/business/story/2026-12-09/ai-memory-boom-shows-cracks-as-chip-prices-fall-demand-faces-new-doubts",
+      "source": "Los Angeles Times",
+      "summary": "彭博报道存储涨价动能减弱，DRAM 与 NAND 合约价走平或转跌，但 HBM4 需求仍超预期两倍。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "长江计算中标中国银行智算超节点采购，48 台超节点服务器采用液冷加风冷",
+      "url": "https://stcn.com/article/detail/4374750.html",
+      "source": "证券时报",
+      "summary": "中标方案为 G940K V2 组成的 AccelerPoD 520G 集群，液冷与风冷协同散热，面向金融大模型训练推理。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "银行竞逐超节点，智算底座加速成形：国产液冷超节点成采购标配",
+      "url": "https://m.cnfin.com/hb-lb//zixun/20261211/4507566_1.html",
+      "source": "中国证券报",
+      "summary": "银行亿元级超节点大单落地，统一内存编址加液冷与集中供电，使数十万亿参数训练成为可能。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "SpaceX 6 吉瓦、500 亿美元 Colossus 3 获关键许可，仍待多项审批",
+      "url": "https://stcn.com/article/detail/4375994.html",
+      "source": "证券时报",
+      "summary": "亚利桑那州规划委员会 7 比 2 通过 SpaceX 全球最大 AI 算力园区首道审批，装机规模达 6 吉瓦。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "中国电信首个境外自建大型智算中心在香港揭幕",
+      "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcnsew5694260.shtml",
+      "source": "新浪财经",
+      "summary": "中国电信同步发布香港 AI 智算中心、舂坎角海缆登陆站与星辰 TokenHub 国际版，完善算力出海布局。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "全直流供电协同创新实验室成立，围绕 800V HVDC 与 SST 建测试验证平台",
+      "url": "https://www.odcc.org.cn/news/p-2130193126564663298.html",
+      "source": "ODCC",
+      "summary": "中国信通院牵头联合产业链组建实验室，面向 AIDC 全直流供配电全链路开展测试并形成技术规范。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "VEIR 超导 800VDC 母线：单套可承载 10.4MW，替代两条 6500A 铜排",
+      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
+      "source": "Data Center Frontier",
+      "summary": "VEIR 以超导馈线做 800V 直流配电，减少变换级数并降低同等功率下的配电电流与占地。"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "ai-infra",
+      "title": "海外扰动加剧，国产算力走出独立行情：中国移动两批超节点累计超 7.26 万卡",
+      "url": "https://news.qq.com/rain/a/20261207A08KNE00",
+      "source": "腾讯新闻",
+      "summary": "移动首批 20480 卡、第二批 52160 卡超节点集采落地，机构看好国产芯片与超节点互联环节。"
+    },
     {
       "date": "2026-12-10",
       "category": "memory-pool",
@@ -1472,134 +1600,6 @@
       "url": "https://www.eenewseurope.com/en/solid-state-transformers-at-the-heart-of-800v-ai-datacentre-power/",
       "source": "eeNews Europe",
       "summary": "液冷集装箱式 SST 以 98% 交直流效率与故障管理能力，成为 800V 架构的关键设备。"
-    },
-    {
-      "date": "2026-11-29",
-      "category": "ai-infra",
-      "title": "从算力工厂到 Token 工厂，AIDC 如何跨越「协同鸿沟」",
-      "url": "https://www.163.com/dy/article/LCO9LQGQ0511C4M6.html",
-      "source": "网易",
-      "summary": "AIDC 从卖算力转向产 Token，施耐德以 800V 直流与冷板 CDU 打通供电与制冷协同。"
-    },
-    {
-      "date": "2026-11-29",
-      "category": "ai-infra",
-      "title": "AI 服务器供电散热五道关：从 10kV 电网到芯片侧电流控制",
-      "url": "https://www.163.com/dy/article/LCLK27H70556O1U0.html",
-      "source": "网易",
-      "summary": "AI 服务器供电需跨五道关口，台达 1MW 级 800VDC 列间电源与液冷 CDU 成为关键环节。"
-    },
-    {
-      "date": "2026-11-29",
-      "category": "ai-infra",
-      "title": "AI Infra 的 Infra：以仿星器为 AI 与人类供给终局能源",
-      "url": "https://news.qq.com/rain/a/20261128A09RZ400",
-      "source": "腾讯新闻",
-      "summary": "算力设施要求城区时延不高于 1 毫秒，长期电力供给开始指向仿星器聚变路线。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "memory-pool",
-      "title": "三星：数十块 CXL 模块拼成 10–80TB 内存池，每秒 Token 处理提升 5.6 倍",
-      "url": "https://news.qq.com/rain/a/20261125A08M3U00",
-      "source": "腾讯新闻",
-      "summary": "三星称数十块 CXL 内存模块可拼成 10–80TB 内存池并按 GPU 需求分配，Token 处理性能提升 5.6 倍。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "memory-pool",
-      "title": "三星 CXL 内存路线图：2028 年用 LPDDR5X 替代 DDR5 做高容量池化",
-      "url": "https://www.memorymarket.com/a/15001",
-      "source": "MemoryMarket",
-      "summary": "三星规划 2028 年在 CXL 内存模块中以 LPDDR5X 取代 DDR5，兼顾容量、能效与内存池化需求。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "memory-pool",
-      "title": "铠侠 Flash-for-DRAM：CXL 模块替换部分 DRAM，同成本容量翻倍、性能增三成",
-      "url": "https://www.eetimes.com/kioxias-flash-for-dram-initiative-eyes-ai-workloads/",
-      "source": "EE Times",
-      "summary": "铠侠称以 CXL 闪存模块替换部分 DRAM，可在同等成本下把内存容量翻倍、性能提升约 30%。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "memory-pool",
-      "title": "紫光国芯：CXL 进入成熟期，内存池化做「内存新基建」",
-      "url": "https://www.163.com/dy/article/LCJODE860511CPMT.html",
-      "source": "网易",
-      "summary": "紫光国芯称 CXL 技术已迈入成熟期，以内存池化方案统一调度分散内存，提升集群整体利用率。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "storage",
-      "title": "TrendForce：DRAM 仍供不应求，NAND 合约价最早 2027 年一季度转跌",
-      "url": "https://finance.eastmoney.com/a/202611263940472261.html",
-      "source": "东方财富",
-      "summary": "集邦称 DRAM 与 NAND 前景明显分化：DRAM 持续供不应求，NAND 合约价最早明年一季度下跌。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "storage",
-      "title": "韩媒：NAND 之后连 DRAM 也现见顶信号，存储价格见顶论抬头",
-      "url": "https://www.mk.co.kr/cn/business/12218453",
-      "source": "每日经济",
-      "summary": "机构预计 NAND 明年前两季各跌至多 5%，长江存储份额快速提升，DRAM 见顶论随之升温。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "storage",
-      "title": "DIGITIMES：年底结算承压，消费级 SSD 价格开始分化",
-      "url": "https://feng.ifeng.com/c/8yMZ9LectKa",
-      "source": "凤凰网",
-      "summary": "DIGITIMES 称 2026 年底存储市场上下游分化，上游原厂受益于涨价、下游消费电子承压明显。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "storage",
-      "title": "36 氪：HBM 单价逼近 560 美元，英伟达开始压缩单机用量",
-      "url": "https://m.36kr.com/p/4082044662715266",
-      "source": "36氪",
-      "summary": "HBM 单颗价格已近 560 美元，比同重黄金更贵，英伟达转而控制单机 HBM 用量以压整机成本。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "storage",
-      "title": "IDC：2027 年 HBM4 每 Gb 最高 5.5 美元，较今年基准涨约 170%",
-      "url": "https://m.sohu.com/a/1105567626_120111001",
-      "source": "搜狐",
-      "summary": "IDC 预测 2027 年 HBM4 每 Gb 达 3–5.5 美元，较 2026 年 2.05 美元基准最高涨约 170%。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "ai-infra",
-      "title": "英伟达财报后的 AI 基建：投资未降温，中国云从算力底座走向企业生产力",
-      "url": "https://news.qq.com/rain/a/20261123A08WU300",
-      "source": "腾讯新闻",
-      "summary": "英伟达三季度财报显示全球 AI 基建投资仍在加速，中国云厂商转向以算力支撑企业生产力。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "ai-infra",
-      "title": "九章云极开放 Physical AI Infra API，标准化接入异构算力",
-      "url": "https://finance.sina.com.cn/stock/t/2026-11-26/doc-inizyqvt9282136.shtml",
-      "source": "新浪财经",
-      "summary": "九章云极开放面向物理 AI 的智算基础设施与开发工具接口，提供异构算力接入、管理与调度。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "ai-infra",
-      "title": "尼得科加码液冷：将推 3.2MW 机组与 6.4MW 双撬装版本",
-      "url": "https://datacenternews.asia/story/nidec-expands-liquid-cooling-push-as-ai-demand-rises",
-      "source": "DataCenterNews Asia",
-      "summary": "尼得科扩大液冷布局，准备 3.2MW CDU 与 6.4MW 双撬装版本，冷却能力成 AI 机房竞争焦点。"
-    },
-    {
-      "date": "2026-11-28",
-      "category": "ai-infra",
-      "title": "摩根大通：2027–2031 年建成 151GW AI 数据中心，耗资 7 万亿美元",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-sees-450-billion-ai-211721263.html",
-      "source": "Yahoo Finance",
-      "summary": "摩根大通预计 2027–2031 年 AI 行业建成 151GW 数据中心、总投入 7 万亿美元，2027 年发债 4500 亿美元。"
     }
   ]
 }
