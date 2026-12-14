@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-13T08:38:03+08:00",
+  "updatedAt": "2026-12-14T08:37:48+08:00",
   "items": [
+    {
+      "date": "2026-12-14",
+      "category": "memory-pool",
+      "title": "Marvell 第二代 Structera X：业界首款六通道 CXL 3.2 内存扩展器，单控制器 9TB DDR4",
+      "url": "https://www.chinastarmarket.cn/detail/2502648",
+      "source": "财联社星矿",
+      "summary": "Marvell 推出 Structera X 3406/3506，六通道 CXL 3.2、单控制器最高 9TB DDR4、带宽 256GB/s，面向 AI 推理扩容。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "storage",
+      "title": "Counterpoint：HBM 份额差距缩至个位数，SK 海力士 44%、三星升至 35%",
+      "url": "https://news.qq.com/rain/a/20261213A088UO00",
+      "source": "腾讯新闻",
+      "summary": "三季度 HBM 收入份额 SK 海力士降至 44%、三星升至 35%，HBM4 放量让两家差距缩至 9 个百分点。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "storage",
+      "title": "三星同意内存基板涨价约 15%，SK 海力士同步协商，封装材料跟进吃紧",
+      "url": "https://feng.ifeng.com/c/8yfPdeZg7bU",
+      "source": "凤凰网",
+      "summary": "AI 需求重塑存储产业链，三星年内第二次接受小型基板涨价约 15%，SK 海力士也在谈，材料端同步吃紧。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "storage",
+      "title": "4Q26 存储价格高于预期：服务器 DRAM 环比涨 10%–15%，2027 年 NAND 转谨慎",
+      "url": "https://es.tradingview.com/news/gelonghui:8f207723fe3f9:0/",
+      "source": "格隆汇",
+      "summary": "机构称四季度服务器 DRAM 合约价环比涨 10%–15%，DDR5 模组溢价升至 15%，2027 年 NAND 展望转谨慎。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "storage",
+      "title": "瑞银：仅 1%–2% 的 NAND 转 SLC，就能拉低行业比特增长 5–7 个百分点",
+      "url": "https://www.tikr.com/zh/blog/moving-1-2-of-nand-to-slc-cuts-bit-growth-5-points-6-points-7-points-per-ubs-sandisk-likes-that",
+      "source": "TIKR",
+      "summary": "瑞银测算 AI 客户把 1%–2% NAND 跑在 SLC 模式即减少 5–7 个百分点比特供给，反而支撑闪存定价。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "Nscale 暂停西弗吉尼亚数据中心建设，AI 融资与信贷担忧升温",
+      "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+      "source": "CBS News",
+      "summary": "英国 AI 基础设施商 Nscale 叫停西弗吉尼亚关键项目，叠加利率与信贷紧缩担忧，AI 板块估值承压。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "FT：德州申请用电的数据中心多数尚未锁定客户，电网排队暗藏空转风险",
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "source": "Financial Times",
+      "summary": "德州电网运营商称多数申请用电的规划数据中心尚无客户，投机性排队让算力落地前景存疑。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "Enphase 验证 34.5kV 固态变压器架构，直供 800VDC AI 数据中心",
+      "url": "https://www.powerelectronicsnews.com/enphase-demonstrates-34-5-kv-sst-for-ai-data-centers/",
+      "source": "Power Electronics News",
+      "summary": "Enphase 以 342 个模块的 IQ SST 架构在 34.5kV 完成验证，中压直转 800VDC，省去工频变压器环节。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "同飞股份拟投 6.5 亿元，在三河建智算液冷温控项目扩产",
+      "url": "https://news.ifeng.com/c/8yilZmAaoX2",
+      "source": "凤凰网",
+      "summary": "同飞股份公告拟投资约 6.5 亿元建设智算液冷温控项目，扩充智算中心液冷产能，议案待股东会审议。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "盾安环境与申菱环境就数据中心液冷达成战略合作，零部件配套先行",
+      "url": "https://m.sohu.com/a/1113458286_121613636",
+      "source": "搜狐",
+      "summary": "盾安为申菱智算液冷项目提供阀件等零部件，其数据中心业务前三季度收入超 7 亿元、同比翻番。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "台湾推千亿美元算力建置：公私协力投资、2GW 设施与主权 AI 模型三支柱",
+      "url": "https://www.worldjournal.com/wj/story/121221/9936001",
+      "source": "世界日报",
+      "summary": "台湾提出智能国家行动方案，以公私协力、建置 2GW 算力设施和发展主权 AI 模型三支柱推进。"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "ai-infra",
+      "title": "液冷设备商 AI 订单占比超 80%，机构预计 2027 年国内冷板渗透率达 47.5%",
+      "url": "https://m.21jingji.com/article/20261209/herald/8e0e96e66fe76c9f291eaa8133818b0c_zaker.html",
+      "source": "21世纪经济报道",
+      "summary": "华鑫证券预计 2027 年国内冷板液冷渗透率 47.5%、市场规模破百亿元，头部液冷商 AI 订单占比逾八成。"
+    },
     {
       "date": "2026-12-13",
       "category": "memory-pool",
@@ -1504,102 +1600,6 @@
       "url": "https://www.sixfivemedia.com/content/can-photonics-break-ais-memory-wall",
       "source": "Six Five Media",
       "summary": "光子 HBM 级内存设备搭配 CXL 控制器，让 AI 集群跨机架共享 KV Cache，工作样机预计 2027 年到位。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "memory-pool",
-      "title": "Microchip：中继与重定时芯片让物理层撑起内存池化",
-      "url": "https://www.eletimes.ai/building-a-robust-platform-that-scales-with-ai-infrastructure-expansion-tam-do-microchip",
-      "source": "EE Times",
-      "summary": "Microchip 称其不实现 CXL 协议，但以重定时与信号调理把链路延伸到池化所需距离，亚 12 飞秒抖动保障多机共享。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "三星冲刺 500 层 NAND，AI 数据中心已占全球出货近半",
-      "url": "https://en.sedaily.com/business/2026/11/25/from-phones-to-ai-servers-samsung-races-to-stack-nand-higher",
-      "source": "Seoul Economic Daily",
-      "summary": "AI 数据中心已占全球 NAND 出货近一半，三星加速堆叠至 500 层以守住企业级 SSD 优势，中国厂商份额同步上升。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "三星：AI 用企业级 SSD 需求远超预期",
-      "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
-      "source": "DIGITIMES",
-      "summary": "三星称 AI 数据中心拉动的企业级 SSD 需求远超原先预期，高容量 PCIe 产品供应持续紧张。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "铠侠与英伟达启动 1.1PB SSD 显存扩展测试",
-      "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits/",
-      "source": "TrendForce",
-      "summary": "铠侠与英伟达用 SSD 把 GPU 有效内存扩展至 1.1PB，验证 HBM 之外的大容量扩展层以缓解容量瓶颈。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "SK 海力士 12 月启动美国印第安纳 DRAM 晶圆厂建设",
-      "url": "https://www.sohu.com/a/1108412216_121423427",
-      "source": "搜狐",
-      "summary": "SK 海力士计划 12 月在印第安纳州西拉斐特动工建其首个美国 DRAM 厂，项目总投资约 38.7 亿美元。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "机构下修存储产值：NAND 降至 4193 亿美元并进入下行循环",
-      "url": "https://caifuhao.eastmoney.com/news/20261128105145468399220",
-      "source": "东方财富",
-      "summary": "机构把 NAND 产值预估下调至约 4193 亿美元并判断进入价格下行循环，DRAM 产值预估亦下修至 1.15 万亿美元。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "Lightbits 预览内存缩减技术：256GB 内存支撑单机 1PB 存储",
-      "url": "https://www.storagenewsletter.com/2026/11/30/lightbits-labs-unveils-ram-reduction-tech-preview-targeting-1-pb-of-storage-per-server-with-just-256-gb-of-ram/",
-      "source": "StorageNewsletter",
-      "summary": "Lightbits 预览内存缩减技术，目标以 256GB 内存支撑单服务器 1PB 存储，缓解 DRAM 涨价带来的成本压力。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "storage",
-      "title": "400 层只是开始：NAND 技术大战开打，7 家台厂受关注",
-      "url": "https://tw.stock.yahoo.com/news/400%E5%B1%82%E5%8F%AA%E6%98%AF%E9%96%8B%E5%A7%8B-nand%E6%8A%80%E8%A1%93%E5%A4%A7%E6%88%B0%E9%96%8B%E6%89%93-7%E5%8F%B0%E5%BB%A0-%E5%8F%97%E7%9F%9A%E7%9B%AE-091000900.html",
-      "source": "Yahoo 股市",
-      "summary": "NAND 由供不应求转向供过于求、2027 年一季度合约价转跌，400 层堆叠竞赛带动 7 家台厂供应链受瞩目。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "ai-infra",
-      "title": "英伟达联合 Crusoe、Nebius 等共建以色列 AI 基础设施",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-      "source": "NVIDIA Newsroom",
-      "summary": "英伟达宣布与 Crusoe、Highrise AI、Nebius、SDS AI 等伙伴在以色列大规模建设 AI 算力基础设施。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "ai-infra",
-      "title": "华为 Atlas 950 SuperPoD 液冷超节点首次在港实物展出",
-      "url": "https://epaper.tkww.hk/a/202612/01/AP6b0ddcaee4b037d4c0527af3.html",
-      "source": "大公文汇",
-      "summary": "华为在国产智算中心生态峰会首次于香港展出 Atlas 950 SuperPoD 六机柜，集成 1024 颗 NPU、支持 256TB 统一内存编址。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "ai-infra",
-      "title": "国内首家全液冷 AI 智核岛在苏州启用，首期投入超 3000 万元",
-      "url": "https://www.js.chinanews.com.cn/news/2026/1130/236327.html",
-      "source": "中国新闻网江苏",
-      "summary": "苏州吴中全液冷 AI 智核岛启用，2600 平方米部署数百台全液冷超智系统，主打边端侧 AI 算力与场景落地。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "ai-infra",
-      "title": "英诺赛科推 All GaN 800VDC 方案，刷新 AI 供电功率密度",
-      "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaefwe7815301.shtml",
-      "source": "新浪财经",
-      "summary": "英诺赛科以全氮化镓器件做 800VDC 供电，提升单柜功率密度与转换效率，切入 AI 机房高压直流演进主线。"
     }
   ]
 }
