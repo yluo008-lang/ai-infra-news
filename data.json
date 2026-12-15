@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-14T08:37:48+08:00",
+  "updatedAt": "2026-12-15T08:37:56+08:00",
   "items": [
+    {
+      "date": "2026-12-15",
+      "category": "memory-pool",
+      "title": "DCD 观点：AI 内存短缺也是架构问题，多主机池化仍等 CXL 3.x 与交换芯片",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-memory-shortage-is-also-an-architecture-problem/",
+      "source": "Data Center Dynamics",
+      "summary": "DCD 指出 CXL 2.0 已支持池化，但跨主机共享内存池仍依赖 CXL 3.x CPU 与交换硬件成熟。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "memory-pool",
+      "title": "内存不够了，芯片该如何设计：直连内存与池化内存混用成主流思路",
+      "url": "https://news.qq.com/rain/a/20261211A0E8X800",
+      "source": "腾讯新闻",
+      "summary": "业界称超额配置内存造成浪费，设计上转向直连加池化的多层混用，同时权衡延迟与峰值带宽。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "storage",
+      "title": "机构预判 NAND 于 2027 年率先见顶，HBM 涨价潮延续至 2028 年",
+      "url": "https://hk.investing.com/news/stock-market-news/article-1803609",
+      "source": "Investing.com 香港",
+      "summary": "报告称服务器 DRAM 容量增速将从 2026 年 47% 放缓至 2027 年 24%，HBM 涨价延续到 2028 年。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "storage",
+      "title": "2025 年全球零售 SSD 出货量下滑 19%，前十品牌已有七家中国厂商",
+      "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+      "source": "Tom's Hardware",
+      "summary": "NAND 高价压制消费级需求，2025 年全球零售 SSD 出货降 19%，中小品牌出清、中国厂商占前十中七席。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "storage",
+      "title": "AI 算力挤占存储产能，全球多国电脑价格涨幅超 10%",
+      "url": "https://m.sohu.com/a/1114534035_313745",
+      "source": "搜狐",
+      "summary": "原厂把晶圆优先投向 HBM 与服务器存储，消费端供给收紧，多国整机与 DIY 价格普涨逾一成。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "storage",
+      "title": "瓶颈从算力转向存力：企业级 SSD 已成全球 NAND 需求增长核心引擎",
+      "url": "https://caifuhao.eastmoney.com/news/20261210170541859996200",
+      "source": "东方财富",
+      "summary": "大普微称 AI 存力建设仍处扩产上半程，企业级 SSD 是 NAND 需求增长主引擎，长期空间充足。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "ai-infra",
+      "title": "三星 145 亿美元全现金收购 Modexus，创其史上最大并购、直取 AI 数据中心冷却",
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "source": "Samsung Newsroom",
+      "summary": "三星以 145 亿美元收购热管理企业 Modexus 全部股权，与欧洲 FläktGroup 协同扩张 AI 机房冷却版图。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "ai-infra",
+      "title": "华为全面推进 800V 直流供电，AIDC 电源概念股集体涨停",
+      "url": "https://www.163.com/dy/article/LE4RTAPN0519B3D7.html",
+      "source": "网易",
+      "summary": "徐直军称 800V 高压直流将成下一代智算中心标准方案，中恒电气等 HVDC 厂商 12 月 14 日一字涨停。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "ai-infra",
+      "title": "液冷订单爆发叠加电信集采：台系厂商营收高增，5248 台服务器 2027 年集中交付",
+      "url": "https://www.cfi.net.cn/newspage.aspx?id=20261213000026",
+      "source": "中财网",
+      "summary": "中国电信 N 系列超节点要求冷板液冷加 800G RoCE，液冷供应链订单饱满，台系散热厂营收同步高增。"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "ai-infra",
+      "title": "商汤大装置：国产算力方案性价比最高可达海外主流的 3 倍，已做到万卡并行训练",
+      "url": "https://www.163.com/dy/article/LE1M35J00511DSSR.html",
+      "source": "网易",
+      "summary": "商汤称临港 AIDC 6.8 万 P 算力中 2 万 P 为国产卡，基于沐曦、摩尔等完成万卡级并行训练。"
+    },
     {
       "date": "2026-12-14",
       "category": "memory-pool",
@@ -1520,86 +1600,6 @@
       "url": "https://cj.sina.com.cn/articles/view/4016045819/ef5ffefb07201cpsj",
       "source": "新浪财经",
       "summary": "昇腾 950 液冷超节点已达 1024 卡、960 提升至 4096 卡，风冷难以支撑，液冷设备供给缺口被放大。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "英伟达与谷歌敲定 800V 高压直流 CDU 全面切换电子屏蔽泵",
-      "url": "https://www.eet-china.com/mp/a543373.html",
-      "source": "EET-China",
-      "summary": "OCP 峰会确认下一代液冷 CDU 采用 800V 高压直流加电子屏蔽泵，2026 下半年海外液冷进入规模出货。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "科华数据亮相 CDCC 2026：预制电力模组、1.2MW 液冷 CDU 打底 AIDC",
-      "url": "http://www.dc-se.com/newsdetail.asp?id=60835",
-      "source": "数智元网",
-      "summary": "科华以云动力预制电力模组、高压直流、液冷 POD 与 1.2MW 液冷 CDU 展示算电冷协同底座。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "威图在 CDCC 2026 展出 CDU In-Row：占地不足 1㎡、可扩至 1MW",
-      "url": "https://www.gongkong.com/news/202611/455212.html",
-      "source": "工控网",
-      "summary": "威图推出模块化列间液冷 CDU，单体冷却能力最高扩至 1MW，面向高密度算力机柜的运维友好设计。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "华勤技术推 50 亿元定增，一半募资投向算力扩产",
-      "url": "https://i.ifeng.com/c/8yVggYzrEJL",
-      "source": "凤凰网",
-      "summary": "华勤拟发行不超过总股本 5% 的股份，约半数募集资金用于算力产能扩张，前三季度营收已达 1660 亿元。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "西安英伟芯获数亿元融资，光互连切入 AI 算力基础设施",
-      "url": "https://finance.eastmoney.com/a/202611263940901657.html",
-      "source": "东方财富",
-      "summary": "光互连从数据中心配套走向 AI 基础设施关键环节，这家光电集成企业获资本密集关注并完成数亿元融资。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "商汤在港发起国产智算中心生态联盟，Atlas 950 真机同场展出",
-      "url": "https://finance.ifeng.com/c/8yVKBUfaKhf",
-      "source": "凤凰财经",
-      "summary": "联盟联合政产学研推进国芯加国模落地，现场首次在港展出华为 Atlas 950 SuperPoD 液冷超节点真机。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "美国 BIS 新规或冲击 Nscale 涉华 AI 业务，涉腾讯字节 30 亿美元协议",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261201-%E7%BE%8E%E5%9B%BD%E6%96%B0%E8%A7%84%E6%88%96%E5%86%B2%E5%87%BBnscale%E6%B6%89%E5%8D%8Eai%E4%B8%9A%E5%8A%A1%EF%BC%8C%E4%B8%8E%E8%85%BE%E8%AE%AF-%E5%AD%97%E8%8A%82%E7%AD%89ai%E8%8A%AF%E7%89%87%E5%8D%8F%E8%AE%AE%E8%A7%84%E6%A8%A1%E8%BE%BE30%E4%BA%BF%E7%BE%8E%E5%85%83",
-      "source": "RFI",
-      "summary": "11 月 19 日生效的新规把向中国企业出租算力纳入监管，相关企业须在 90 天内申请出口许可。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "东元累计承建 1GW 数据中心，同步开发 800VDC 与固态变压器",
-      "url": "https://udn.com/news/story/7240/9909755",
-      "source": "經濟日報",
-      "summary": "面对高密度算力需求，东元已承建 1GW 数据中心工程，整合 CDU 泵浦、扁线动力模组与 800VDC 架构。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "memory-pool",
-      "title": "KV Cache 专用服务器把首 Token 延迟缩短至 1/17",
-      "url": "https://www.eetasia.com/breaking-ais-memory-wall-kv-cache-server-cuts-time-to-first-token-by-up-to-17x/",
-      "source": "EE Times Asia",
-      "summary": "CXL 内存扩展服务器把首 Token 延迟最高降低 17 倍，CXL 池化市场预计到 2030 年保持 32% 以上年增速。"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "memory-pool",
-      "title": "光子互连能否破解内存墙：HBM 级内存将跨机架共享",
-      "url": "https://www.sixfivemedia.com/content/can-photonics-break-ais-memory-wall",
-      "source": "Six Five Media",
-      "summary": "光子 HBM 级内存设备搭配 CXL 控制器，让 AI 集群跨机架共享 KV Cache，工作样机预计 2027 年到位。"
     }
   ]
 }
