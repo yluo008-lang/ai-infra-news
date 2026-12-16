@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-15T08:37:56+08:00",
+  "updatedAt": "2026-12-16T08:38:46+08:00",
   "items": [
+    {
+      "date": "2026-12-16",
+      "category": "memory-pool",
+      "title": "Tom's Hardware：2026 年 CXL 现状——DDR4 回归服务器，认证交换机仍缺位，内存池化仅一例确认部署",
+      "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
+      "source": "Tom's Hardware",
+      "summary": "CXL 内存扩展已规模出货、DDR4 借扩展卡回归，但跨主机内存池化仍只有一例确认部署，认证交换机尚未出现。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "memory-pool",
+      "title": "新华三管志强：以 CXL 共享内存池加高性能存储做两级缓存，扩展 KV Cache 空间",
+      "url": "https://www.163.com/dy/article/LE7B796505199NPP.html",
+      "source": "网易",
+      "summary": "新华三称自研 XCache 把 CXL 共享内存池与 X20000 存储纳入两级缓存体系，缓解显存容量压力、提升推理效率。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "memory-pool",
+      "title": "Clearline：非一致性 CXL 共享内存上的多主机动态向量检索",
+      "url": "https://arxiv.org/abs/2612.20425",
+      "source": "arXiv",
+      "summary": "论文针对 CXL 共享内存缺少跨主机缓存一致性与原子操作的问题，用容忍临时不一致的遍历协议支撑多主机 ANNS 图索引。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "storage",
+      "title": "IDC：三季度企业级外部存储市场规模首破 110 亿美元，同比增近 40%",
+      "url": "https://www.blocksandfiles.com/flash/2026/12/11/idc-says-enterprise-storage-is-booming-atop-an-ai-surge/5316121",
+      "source": "Blocks & Files",
+      "summary": "IDC 称三季度企业存储系统采购额超 110 亿美元、同比增 39.8%，高端档营收近乎翻倍，预计 NAND 价格 2027 年见顶。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "storage",
+      "title": "三星 HBM4E 量产提前三个月至明年 3 月，抢全球首款",
+      "url": "https://i.ifeng.com/c/8yquhgkGF3e",
+      "source": "凤凰网",
+      "summary": "三星通知伙伴将 HBM4E 量产从 2027 上半年提前至 3 月，配合英伟达 Vera Rubin Ultra，单引脚速率已达 17Gbps。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "storage",
+      "title": "超大规模厂商抢购 SSD 与低容量机械盘，Backblaze 被迫全面转向 20TB+ 硬盘",
+      "url": "https://www.techzine.eu/news/devices/146595/hyperscale-demand-pushes-backblaze-to-high-capacity-hard-drives/",
+      "source": "Techzine",
+      "summary": "AI 数据中心大量吸走 SSD 与小容量 HDD 产能，Backblaze 称其采购已几乎全部转向 20TB 以上大容量硬盘。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "ai-infra",
+      "title": "中兴通讯 800V 高压直流方案获年度供配电创新奖：单模块 120kW、整柜近 2MW",
+      "url": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261214C1.html",
+      "source": "中兴通讯",
+      "summary": "中兴 800V HVDC 电源模块功率密度提升至 120kW/1OU，系统峰值效率 98%，可减少 50%–60% 线缆铜材用量。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "ai-infra",
+      "title": "HAIC 2026 在京举行：光合组织发布全栈 AI 计算方案，成立 AI Infra 专委会",
+      "url": "http://jjckb.xinhuanet.com/20261215/d09a04f926d74bdd8cdd29bc00acc22d/c.html",
+      "source": "经济参考网",
+      "summary": "光合组织在 HAIC 2026 展示芯片、超节点、存储、网络与超模块化数据中心全栈方案，并成立 AI Infra 专委会。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "ai-infra",
+      "title": "中科曙光发布 scaleX192 超节点：单柜 192 卡全互连、55.3TB 显存统一编址",
+      "url": "https://m.163.com/dy/article/LE792B640511DSSR.html",
+      "source": "网易",
+      "summary": "曙光 scaleX192 单柜 192 卡一级全互连、聚合显存带宽 1.38PB/s、FP4 算力 1.2 EFlops，并给出十万卡超集群方案。"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "ai-infra",
+      "title": "纽约时报：新兴云厂商融资担忧升温，AI 数据中心公司风险抬头",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "source": "The New York Times",
+      "summary": "NYT 称以 neocloud 为代表的 AI 基础设施公司因融资环境恶化而风险上升，算力扩张的兑现节奏受到质疑。"
+    },
     {
       "date": "2026-12-15",
       "category": "memory-pool",
@@ -1520,86 +1600,6 @@
       "url": "https://m.sohu.com/a/1109501815_122066679",
       "source": "搜狐",
       "summary": "AMD 与 HPE 交付首批 Helios 机架级方案，以 CDNA 4 架构加统一内存池管理支撑大规模 AI 负载。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "memory-pool",
-      "title": "Microchip 拆分数据中心芯片业务为 PMC Solutions，18 个月内谋求 IPO",
-      "url": "https://www.vlsi.kr/en/microchip-pmc-solutions-separation-flash-en/",
-      "source": "VLSI Korea",
-      "summary": "该部门产品含存储控制器、PCIe 与 CXL 内存控制器及 Switchtec 交换芯片，年收入约 5 亿美元，2027 年 4 月起独立运营。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "memory-pool",
-      "title": "ODCC 冬季全会：内存池通信与超节点组网列入网络工作组重点",
-      "url": "https://www.odcc.org.cn/news/p-2127235872202743810.html",
-      "source": "ODCC",
-      "summary": "会议聚焦框式设备、高速光互联、超节点组网、Scale-Up 互联与内存池通信，汇总行业落地进展。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "storage",
-      "title": "TrendForce：三星研发 400 层以上 V10 NAND，用于端侧 AI 的 zNAND-O",
-      "url": "https://www.trendforce.com/news/2026/12/01/news-samsung-reportedly-eyes-400-plus-layer-v10-nand-for-znand-o-as-cost-and-yield-hurdles-limit-v10-adoption/",
-      "source": "TrendForce",
-      "summary": "因成本与良率限制 V10 普及，三星转向 400 层以上堆叠的 zNAND-O，瞄准端侧 AI 存储方案。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "storage",
-      "title": "CounterPoint：NAND 产能过半被长协锁定，KV Cache 卸载成服务器 SSD 主驱动",
-      "url": "https://tech.ifeng.com/c/8yV4NKwLkF3",
-      "source": "凤凰科技",
-      "summary": "AI 带动 Q3 NAND 位元出货环比增 6%，SK 海力士与美光把 KV 缓存卸载列为服务器 SSD 订单核心驱动。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "storage",
-      "title": "KB 证券：2028–29 年存储过剩是伪命题，2027 年 32% DRAM 晶圆投向 HBM",
-      "url": "https://feng.ifeng.com/c/8yTx0UWsoJ2",
-      "source": "凤凰网",
-      "summary": "KB 证券预计 2027 年三大原厂把 32% 的 DRAM 晶圆用于 HBM，远高于今年 22%，供给长期偏紧。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "storage",
-      "title": "存储现货一月跌 24%，机房却在抢 2027 年 HBM 配额",
-      "url": "https://www.sohu.com/a/1106787536_123051639",
-      "source": "搜狐",
-      "summary": "NAND 现货短期回调，但 SK 海力士已与 14 家客户签长约锁定 2027–2028 年过半产能，两笔账需分开看。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "storage",
-      "title": "AI 需求分化存储两极：HBM 与企业级 SSD 缺货，通用 DRAM 进入调整",
-      "url": "https://finance.biggo.com.tw/news/97737d85-4fd3-4eaa-80eb-836bdc90b983",
-      "source": "BigGo 財經",
-      "summary": "美光称 2027 年逾 75% 产量已被预订并洽谈 2028 年订单，通用 DRAM 与 NAND 则进入供需调整期。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "美国数据中心建设支出 10 月首破 1000 亿美元年化，同比增 93.9%",
-      "url": "https://news.qq.com/rain/a/20261202A02NGG00",
-      "source": "腾讯新闻",
-      "summary": "10 月美国数据中心建设支出达 1052 亿美元年化、环比增 8%，AI 投资成为建筑业增长主引擎。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "英伟达连发 15 篇公告：加码 AI 推理、太空算力与美国本土制造",
-      "url": "https://m.sohu.com/a/1108958303_130887",
-      "source": "搜狐",
-      "summary": "英伟达把算力版图从地面延伸至轨道计算平台，并加快芯片、服务器与数据中心配套的美国本土布局。"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "ai-infra",
-      "title": "华为昇腾超节点普及，国内液冷设备缺口有多大",
-      "url": "https://cj.sina.com.cn/articles/view/4016045819/ef5ffefb07201cpsj",
-      "source": "新浪财经",
-      "summary": "昇腾 950 液冷超节点已达 1024 卡、960 提升至 4096 卡，风冷难以支撑，液冷设备供给缺口被放大。"
     }
   ]
 }
