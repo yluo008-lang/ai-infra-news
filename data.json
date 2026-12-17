@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-16T08:38:46+08:00",
+  "updatedAt": "2026-12-17T08:39:18+08:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "category": "memory-pool",
+      "title": "澜起科技互连芯片在手订单 25–27.9 亿元，PCIe 6.x/7.x Retimer 与 CXL 新品逐步放量",
+      "url": "https://finance.eastmoney.com/a/202612143954533835.html",
+      "source": "东方财富",
+      "summary": "东方证券称澜起互连芯片在手订单 25–27.9 亿元，Retimer 及 CXL 新品开始放量，AI 服务器需求支撑增长。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "storage",
+      "title": "Counterpoint：2027 年逾 5000 万部智能手机将搭载翻新存储芯片",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeirqq1207614.shtml",
+      "source": "新浪财经",
+      "summary": "存储涨价且产能优先给 AI 服务器，手机厂转向翻新 DRAM，2027 年出货料超 5000 万部、成本省四至六成。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "storage",
+      "title": "Omdia：DRAM 价格 2028 年起转跌，2028 年跌 12%、2029 年再跌 30%",
+      "url": "https://finance.yahoo.com/technology/articles/dram-prices-could-fall-2028-105410046.html",
+      "source": "Yahoo Finance",
+      "summary": "Omdia 称 AI 资本开支放缓叠加产能释放，DRAM 价格 2028 年跌 12%、2029 年再跌 30%，结束本轮涨势。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "storage",
+      "title": "集邦 MTS 2027：内存紧缺延续、闪存 Q2 起修正，HBM 单价翻倍至 4 美元以上",
+      "url": "https://feng.ifeng.com/c/8yliksZmxKU",
+      "source": "凤凰网",
+      "summary": "集邦称 2027 年 DRAM 与 HBM 仍紧缺、HBM 单价翻倍，闪存二季度起跌 15%–20%，服务器吃掉近 58% 产能。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "storage",
+      "title": "一天赚近 6 亿，长鑫科技拟拿 50 亿元稳股价",
+      "url": "https://www.36kr.com/p/4114594325747585",
+      "source": "36氪",
+      "summary": "长鑫科技单日盈利近 6 亿元，拟以 50 亿元规模稳定股价，同时继续推进 DRAM 产能与技术升级。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ai-infra",
+      "title": "海光信息发布深算四号 DCU：288GB 显存、7.2TB/s 带宽、2900 亿晶体管",
+      "url": "https://feng.ifeng.com/c/8ytomlI3NJD",
+      "source": "凤凰网",
+      "summary": "海光发布多芯粒架构深算四号，288GB 显存、7.2TB/s 带宽，新增 MXFP4/NVFP4 低精度算力并配套超节点。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ai-infra",
+      "title": "新华社：国芯国模密集「上新」，海光深算四号与曙光 scaleX 超节点同日发布",
+      "url": "https://app.xinhuanet.com/news/article.html?articleId=202612164b4d2a5700f4441e9f905560120b4227",
+      "source": "新华社",
+      "summary": "临近年末国产芯片与大模型密集上新，海光深算四号、曙光 scaleX 超节点领衔，国芯国模迎来关键一跃。"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ai-infra",
+      "title": "雷峰网：BIS 新规卡住东南亚智算中心，百兆瓦级 AIDC 难寻合规租户",
+      "url": "https://zhuanlan.zhihu.com/p/2116679057425314065",
+      "source": "雷峰网",
+      "summary": "BIS 11 月新规收紧先进芯片流转，东南亚抢建的百兆瓦级 AIDC 难寻合规租户，工期拖长、业主开始止损。"
+    },
     {
       "date": "2026-12-16",
       "category": "memory-pool",
@@ -1536,70 +1600,6 @@
       "url": "https://finance.biggo.com/news/2aeb0bb8-db4d-40cd-b118-aa0aa05fc457",
       "source": "BigGo 財經",
       "summary": "三星与 SK 海力士在 HBM4/HBM4E 量产同时抢跑 HBM5，竞争焦点转向基底逻辑与先进封装。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "storage",
-      "title": "长鑫科技披露科创板招股书，募资投向 DRAM 产线升级与前瞻研发",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12457181&stockid=688825",
-      "source": "新浪财经",
-      "summary": "长鑫科技发布科创板招股说明书，募集资金主要用于 DRAM 晶圆产线技术升级与前瞻技术研发。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "三菱电机与大气社签约，共研 AI 数据中心两相液冷",
-      "url": "https://www.mitsubishielectric.com/en/pr/2026/1127_ld/",
-      "source": "Mitsubishi Electric",
-      "summary": "三菱电机与大气社签署合作备忘录，联合开发面向 AI 数据中心的两相液冷解决方案。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "申菱环境拟投至少 20 亿元建液冷算力基础设施智造基地",
-      "url": "https://www.sohu.com/a/1109407214_161795",
-      "source": "搜狐",
-      "summary": "申菱环境拟在佛山投至少 20 亿元、用地约 261 亩，建新一代液冷算力基础设施研发制造基地。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "联想海神液冷亮相英伟达 GTC，纳入企业级 AI 算力扩容方案",
-      "url": "https://www.163.com/dy/article/LD5FQEER05198ETO.html",
-      "source": "网易",
-      "summary": "联想在英伟达 GTC 展示海神液冷，为搭载 8 颗 GPU 的 AI 服务器与 4 个服务节点提供散热。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "中国广电 7.2 亿元超节点集采落地，烽火与长江计算联合体中标",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-27/doc-inkaewtz3092871.shtml",
-      "source": "新浪科技",
-      "summary": "中国广电 AI 基地超节点集采由烽火与长江计算联合体中标，金额约 7.2 亿元、算力不低于 435PFLOPS。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "国产算力多重催化：DeepSeek 开源昇腾推理代码，超节点集采持续落地",
-      "url": "https://www.cls.cn/detail/2550739",
-      "source": "财联社",
-      "summary": "DeepSeek 开源昇腾推理代码，叠加电信、移动、广电超节点集采落地，国产算力由试点转向放量。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "数据中心冷却市场 2034 年将达 544 亿美元，年复合增速 12.6%",
-      "url": "https://www.prnewswire.com/news-releases/data-center-cooling-market-size-to-reach-usd-54-4-billion-by-2034--growing-at-12-6-cagr-driven-by-ai-infrastructure-expansion-and-rising-demand-for-energy-efficient-cooling--fortune-business-insights-302955255.html",
-      "source": "PR Newswire",
-      "summary": "Fortune Business Insights 预计数据中心冷却市场 2034 年达 544 亿美元，AI 基建推动年复合增速 12.6%。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "ai-infra",
-      "title": "AMD 与 HPE 首批 Helios 机架级 AI 方案出货",
-      "url": "https://m.sohu.com/a/1109501815_122066679",
-      "source": "搜狐",
-      "summary": "AMD 与 HPE 交付首批 Helios 机架级方案，以 CDNA 4 架构加统一内存池管理支撑大规模 AI 负载。"
     }
   ]
 }
