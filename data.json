@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-17T08:39:18+08:00",
+  "updatedAt": "2026-12-18T08:39:42+08:00",
   "items": [
+    {
+      "date": "2026-12-18",
+      "category": "memory-pool",
+      "title": "集微咨询：2030年CXL互连芯片市场将达17亿美元，年复合增速170.2%",
+      "url": "https://www.163.com/dy/article/LEC2KCBV0511RIVP.html",
+      "source": "集微咨询",
+      "summary": "集微咨询称2030年CXL互连芯片市场达17亿美元、年复合增速170.2%，AI推理成核心增量。"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "storage",
+      "title": "三星：AI推理KV Cache需求每年增2.5倍，2030年或超全球DRAM+NAND总产量",
+      "url": "https://c.m.163.com/news/a/LEC56KJ305198CJN.html",
+      "source": "科创板日报",
+      "summary": "三星预测AI推理KV Cache需求每年增2.5倍，2030年或超全球DRAM与NAND总产量。"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "storage",
+      "title": "谷歌、亚马逊要求增加2层/4层低堆叠HBM配置，并考虑LPDDR与CXL内存池降本",
+      "url": "https://c.m.163.com/news/a/LEBGA9N5051191D6.html",
+      "source": "CNMO",
+      "summary": "谷歌、亚马逊要求三星与SK海力士提供2层、4层低堆叠HBM，按需降本并考虑CXL内存池。"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ai-infra",
+      "title": "266亿元集采落地、四吨机柜亮相：国产AI超节点进入放量与迭代并行期",
+      "url": "https://news.qq.com/rain/a/20261217A094TV00",
+      "source": "腾讯新闻",
+      "summary": "中国移动第二批超节点集采7家入围、均价266亿元、5.2万卡，曙光192卡单柜重4吨、功耗超1兆瓦。"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ai-infra",
+      "title": "业内首个：瑞声科技3.2MW/4.5MW超高功率液冷CDU实现全球量产交付",
+      "url": "https://feng.ifeng.com/c/8yuM1yYMcHq",
+      "source": "凤凰网",
+      "summary": "瑞声科技旗下远地科技3.2MW/4.5MW集中式液冷CDU全球量产交付，为业内首个该功率档位产品。"
+    },
     {
       "date": "2026-12-17",
       "category": "memory-pool",
@@ -1560,46 +1600,6 @@
       "url": "https://www.311institute.com/starburst-centre/technology/cxl-memory-pooling/",
       "source": "311 Institute",
       "summary": "311 Institute 技术展望认为，CXL 内存池化预计在 2032 年前后进入大规模普及阶段。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "storage",
-      "title": "TrendForce：三季度全球 NAND 前五大厂营收环比增 25.2%",
-      "url": "https://m.sohu.com/a/1109372627_122066679",
-      "source": "搜狐",
-      "summary": "集邦称三季度全球前五大 NAND 厂营收环比增 25.2%，AI 需求推升均价，消费端则因高价承压。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "storage",
-      "title": "高盛援引集邦：2027 年底 NAND 均价较今年四季度跌 20%–25%",
-      "url": "https://news.qq.com/rain/a/20261201A0DHBO00",
-      "source": "腾讯新闻",
-      "summary": "集邦预计 2027 年四季度 NAND 均价较今年四季度累计跌 20%–25%，DRAM 涨势同步收窄。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "storage",
-      "title": "美光：存储紧缺将延续到 2028 年，AI 正在重塑行业结构",
-      "url": "https://www.investing.com/news/stock-market-news/micron-sees-memory-shortages-deepening-through-2028-as-ai-demand-reshapes-industry-5059182",
-      "source": "Investing.com",
-      "summary": "美光称 AI 硬件复杂度持续上升，存储供应紧张格局将延续至 2028 年，行业结构被 AI 重塑。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "storage",
-      "title": "TechInsights：2027 年存储市场将破 1.6 万亿美元、占芯片收入 62%",
-      "url": "https://cryptobriefing.com/techinsights-memory-market-1-6-trillion-2027/",
-      "source": "Crypto Briefing",
-      "summary": "TechInsights 预计 2027 年存储销售额超 1.6 万亿美元、占芯片收入 62%，HBM 与 NAND 同步吃紧。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "storage",
-      "title": "HBM5 竞赛开打：三星与 SK 海力士从堆叠转向逻辑与封装主导权",
-      "url": "https://finance.biggo.com/news/2aeb0bb8-db4d-40cd-b118-aa0aa05fc457",
-      "source": "BigGo 財經",
-      "summary": "三星与 SK 海力士在 HBM4/HBM4E 量产同时抢跑 HBM5，竞争焦点转向基底逻辑与先进封装。"
     }
   ]
 }
