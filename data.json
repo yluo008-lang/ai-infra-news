@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-18T08:39:42+08:00",
+  "updatedAt": "2026-12-19T08:40:36+08:00",
   "items": [
+    {
+      "date": "2026-12-19",
+      "category": "memory-pool",
+      "title": "国产 MXC 内存互联芯片亮相：4096 台主机共享 PB 级内存池",
+      "url": "https://news.qq.com/rain/a/20261218A0AS8Y00",
+      "source": "腾讯新闻",
+      "summary": "国产 MXC 芯片基于 PCIe 6.0/CXL 3.0，支持 4096 台主机共享 PB 级内存池，GPU 可绕过 CPU 直连。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "memory-pool",
+      "title": "集微咨询：澜起 CXL 3.2 MXC 已试产，SK 海力士 96GB CMM 完成客户验证",
+      "url": "https://m.sohu.com/a/1116134521_166680",
+      "source": "集微咨询",
+      "summary": "集微咨询称澜起 CXL 3.2 MXC 已试产、SK 海力士 96GB CMM 完成验证，CXL 正从标准验证走向规模部署。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "storage",
+      "title": "美光：2027 年 HBM 产能全部售罄，价格与供货量均已敲定",
+      "url": "https://www.aastocks.com/tc/usq/quote/stock-news-content.aspx?symbol=MU&id=GLH2817187L&source=GLH",
+      "source": "AASTOCKS",
+      "summary": "美光 Q1 营收 636 亿美元、同比增 366%，2027 年 HBM 产能全部售罄，HBM4 正加速上量。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "storage",
+      "title": "中国三大科技巨头被曝要求三星、SK 海力士削减内存采购量并降价",
+      "url": "https://www.163.com/dy/article/LEFJHAJG0511DT6P.html",
+      "source": "网易",
+      "summary": "传阿里、腾讯、字节要求三星、SK海力士削减DRAM/NAND长约量并降价，服务器DRAM现货较高峰跌约三成。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "storage",
+      "title": "晶存科技港交所上市首日涨 43.58%，市值 334 亿港元",
+      "url": "https://finance.ifeng.com/c/8yyGIskDi9q",
+      "source": "凤凰网",
+      "summary": "深圳存储芯片商晶存科技登陆港交所，首日涨 43.58%、市值 334 亿港元，募资投向 AI DRAM 与自研主控。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "storage",
+      "title": "铠侠联手英伟达：144 块 SSD 为 GB200 扩出 1.1PB 容量，GP2 新品明年送样",
+      "url": "https://www.c114.net.cn/industry/152276.html",
+      "source": "C114",
+      "summary": "铠侠与英伟达验证用 144 块 SSD 为 GB200 NVL72 扩出 1.1PB 容量，GP2 系列 2027 年底送样。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ai-infra",
+      "title": "路透：华为 2027 年 AI 芯片出货目标翻倍至 200 万颗，HBM 短缺成瓶颈",
+      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261218-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB-%E5%8D%8E%E4%B8%BA%E8%AE%A1%E5%88%922027%E5%B9%B4ai%E8%8A%AF%E7%89%87%E5%87%BA%E8%B4%A7%E9%87%8F%E7%BF%BB%E7%95%AA%EF%BC%8C%E4%BD%86%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E7%9F%AD%E7%BC%BA%E6%81%90%E6%88%90%E5%85%B3%E9%94%AE%E7%93%B6%E9%A2%88",
+      "source": "RFI",
+      "summary": "路透称华为拟 2027 年将 AI 芯片出货翻倍至 200 万颗，但 HBM 短缺或迫使其改用旧款 HBM 与 LPDDR5。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ai-infra",
+      "title": "TeraWulf 交付 168MW AI 数据中心 CB-4，四座机房全租给 Anthropic",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
+      "source": "TeraWulf",
+      "summary": "TeraWulf 交付纽约 168MW AI 数据中心 CB-4，四座机房全由 Fluidstack 承租，支撑 Anthropic 算力。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ai-infra",
+      "title": "UL Solutions 认证首款中压固态变压器：伊顿 NeoCore 面向 800VDC",
+      "url": "https://www.ul.com/news/ul-solutions-certifies-first-medium-voltage-solid-state-transformer-under-ai-data-center-0",
+      "source": "UL Solutions",
+      "summary": "UL 依 UL 2877 认证伊顿 NeoCore 中压固态变压器，为业界首款通过 AI 数据中心供电项目认证的 MV SST。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ai-infra",
+      "title": "奥特克开利今年获 264MW 数据中心冷却订单，含龟尾 200MW AI 项目",
+      "url": "https://www.mk.co.kr/cn/business/12236896",
+      "source": "MK",
+      "summary": "奥特克开利今年从韩国 5 座数据中心获 264MW 冷却设备订单、超 1000 亿韩元，含龟尾 200MW AI 项目。"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ai-infra",
+      "title": "百信近 38 亿元中标中国电信智算超节点集采，单节点 1024 卡",
+      "url": "https://www.sohu.com/a/1114861202_121186586",
+      "source": "搜狐",
+      "summary": "百信恒山 T950 超节点中标中国电信集采、金额近 38 亿元，单节点 1024 卡、256TB 统一内存编址。"
+    },
     {
       "date": "2026-12-18",
       "category": "memory-pool",
@@ -1512,94 +1600,6 @@
       "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-memory-chip-crunch.html",
       "source": "Deloitte",
       "summary": "德勤预测 AI 内存紧缺短期难解，高容量企业级 SSD 对沉积与刻蚀工艺要求远高于传统 NAND。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "三星 2027 年 HBM4 定价谈妥：价格最高涨 150%，上半年启动量产",
-      "url": "https://feng.ifeng.com/c/8yVMBsfLGhA",
-      "source": "凤凰网",
-      "summary": "三星已向客户交付 HBM4 样品，2027 上半年量产，价格最高涨 150%，HBM4E 定价更高。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "新基建工程需求旺盛，超大规模智算集群成为投资重点",
-      "url": "http://jjckb.xinhuanet.com/20261204/a79a2aecc98943e1904130d92d867724/c.html",
-      "source": "经济参考报",
-      "summary": "超大规模智算集群带动整机、高速互联、液冷、供电与先进封装全产业链扩张。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "广东鼓励算力中心优先使用国产芯片，2030 年全域智算规模力争 4000EFlops",
-      "url": "https://finance.cnr.cn/ycbd/20261129/t20261129_527886850.shtml",
-      "source": "央广财经",
-      "summary": "广东串联芯片、整机、液冷与国产软件生态，目标 2030 年全域智算规模达 4000EFlops。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "液冷展首次亮相高交会：从「小众黑科技」走向千亿刚需赛道",
-      "url": "https://news.qq.com/rain/a/20261130A05HF900",
-      "source": "腾讯新闻",
-      "summary": "亚洲 AI 算力产业与数据中心液冷技术展首次登陆高交会，集成式模块化算力柜成焦点。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "AI 算力与数据中心液冷升级，硅基冷却液市场迎来高速增长",
-      "url": "https://caifuhao.eastmoney.com/news/20261201171433391724420",
-      "source": "东方财富",
-      "summary": "AI 算力与储能热管理需求抬升，硅基冷却液应用空间扩大，竞争转向配方创新。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "AI Infra 下一场效率革命：AI Agent 连续工作 40 小时，把 GPU 算子性能提升至 1.55 倍",
-      "url": "https://www.163.com/dy/article/LD6AR7FB0511D3QS.html",
-      "source": "网易",
-      "summary": "AI Agent 连续运行 40 小时完成 GPU 算子优化，性能提升 1.55 倍，基础设施走向自我进化。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "从芯片思维到系统思维：内存墙在推理阶段杀伤力最集中",
-      "url": "https://www.siscmag.com/news/show-10101.html",
-      "source": "中国集成电路",
-      "summary": "Transformer 逐 Token 全量加载权重使计算访存比骤降，中国算力需转向系统级优化。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "香港推进沙岭数据园区，2030 年后提供 18 万 PFLOPS 算力、较现时增 36 倍",
-      "url": "https://inews.hket.com/article/4233429/",
-      "source": "香港经济日报",
-      "summary": "港府称沙岭数据园区明年开展首阶段运作，2030 年后算力达 18 万 PFLOPS，增 36 倍。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "ai-infra",
-      "title": "AI 推动 420 亿美元高密度供电市场，电力约束从超大规模厂商蔓延至企业",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/ai-is-squeezing-data-center-power-supply-and-enterprises-are-next",
-      "source": "Data Center Knowledge",
-      "summary": "AI 带动 420 亿美元高密度供电需求，数据中心供给趋紧，电力瓶颈开始向企业客户扩散。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "memory-pool",
-      "title": "三星 CXL 3.2 内存模块：单条 256GB、带宽 72GB/s，计划下半年量产",
-      "url": "https://www.chinastarmarket.cn/detail/2543882",
-      "source": "财联社星矿",
-      "summary": "三星 CXL 3.2 内存模块单条达 256GB、带宽 72GB/s，计划下半年量产，面向 AI 服务器内存池化。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "memory-pool",
-      "title": "311 Institute：CXL 内存池化预计 2032 年前后进入大规模普及",
-      "url": "https://www.311institute.com/starburst-centre/technology/cxl-memory-pooling/",
-      "source": "311 Institute",
-      "summary": "311 Institute 技术展望认为，CXL 内存池化预计在 2032 年前后进入大规模普及阶段。"
     }
   ]
 }
