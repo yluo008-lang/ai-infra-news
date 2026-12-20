@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-19T08:40:36+08:00",
+  "updatedAt": "2026-12-20T08:40:28+08:00",
   "items": [
+    {
+      "date": "2026-12-20",
+      "category": "memory-pool",
+      "title": "KV Cache 软件商 Tensormesh 融资 2000 万美元，三星催化基金加入",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/14/kv-cacher-tensormesh-raises-cash/5316392",
+      "source": "Blocks & Files",
+      "summary": "Tensormesh 获三星催化基金等 2000 万美元融资，基于 LMCache 的 KV Cache 软件可分层扩展至 CXL 内存与 SSD。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "memory-pool",
+      "title": "英特尔联手腾讯云做智能体沙箱底座：CXL 内存扩展补上单 vCPU 约 2GB 缺口",
+      "url": "https://news.qq.com/rain/a/20261217A0AUL100",
+      "source": "腾讯新闻",
+      "summary": "腾讯云 Cube Sandbox 与至强 6+ 支持约 350 个沙箱并发创建，并以 CXL 内存扩展填补智能体每 vCPU 约 2GB 内存缺口。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "storage",
+      "title": "美光投 250 亿美元在纽约州建美国首座 HBM 先进封装基地，2031 年投产",
+      "url": "https://tech.ifeng.com/c/8ywJ9rNCqxB",
+      "source": "凤凰科技",
+      "summary": "美光宣布投资 250 亿美元在纽约州马西建设美国本土首座 HBM 先进封装基地，预计 2031 年投产。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "storage",
+      "title": "苹果砸 85 亿美元采购美光美国产 LPDDR5X，三星与 SK 海力士警惕客户流失",
+      "url": "https://www.mk.co.kr/cn/business/12237015",
+      "source": "MK",
+      "summary": "苹果与美光达成协议，以 85 亿美元采购弗吉尼亚工厂生产的 LPDDR5X，2028 年起供货，推动内存本土制造。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "storage",
+      "title": "36氪：给 AI 服务器配普通内存，一度比供 HBM 还赚钱",
+      "url": "https://m.36kr.com/p/4118788751316871",
+      "source": "36氪",
+      "summary": "36氪称今年一季度给 AI 服务器 CPU 配的 DDR5 内存条一度比 HBM 更赚钱，服务器内存涨价重塑原厂利润结构。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "ai-infra",
+      "title": "追踪报道：单柜 192 卡、功耗超 1 兆瓦，超节点推动数据中心设计重构",
+      "url": "https://news.qq.com/rain/a/20261218A04JH700",
+      "source": "腾讯新闻",
+      "summary": "中科曙光 scaleX192 单柜 192 卡、功耗超 1 兆瓦，机房承重、供电与液冷按超节点重做设计。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "ai-infra",
+      "title": "消费电子供应链转向算力市场：液冷散热订单成新出口",
+      "url": "https://news.qq.com/rain/a/20261217A0CS3E00",
+      "source": "腾讯新闻",
+      "summary": "智动力、领益智造等手机零部件厂转向服务器液冷，集邦预计液冷在 AI 芯片渗透率今年 53%、明年近 60%。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "ai-infra",
+      "title": "年底集采密集落地：运营商投资重心从「连接」向「算网」加速重塑",
+      "url": "https://m.sohu.com/a/1114246629_128075",
+      "source": "搜狐",
+      "summary": "中国电信智算超节点集采含 5248 台服务器、110 台高性能存储与 374 台 RoCE 交换机，运营商投资重心转向算网。"
+    },
     {
       "date": "2026-12-19",
       "category": "memory-pool",
@@ -1536,70 +1600,6 @@
       "url": "https://cn.investing.com/analysis/article-200502806",
       "source": "英为财情",
       "summary": "Marvell 称 CXL 内存扩展、存储控制器与网卡需求扩至推理卸载，已在美四大云获设计订单。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "memory-pool",
-      "title": "HBM 现货价达长协四五倍，业界以内存池化与架构优化缓解显存缺口",
-      "url": "https://cj.sina.cn/articles/view/9094285936/21e0fca7007201i9pg",
-      "source": "新浪财经",
-      "summary": "HBM 现货价高出长协四至五倍，行业以内存池化共享与模型架构优化两条路径缓解缺口。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "三星、SK 海力士、美光密集释放信号，存储未来走向明显分化",
-      "url": "https://news.qq.com/rain/a/20261203A0D9RW00",
-      "source": "腾讯新闻",
-      "summary": "三家原厂信号分化：HBM 与企业级 SSD 走强，通用 DRAM 与 NAND 进入供需调整期。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "SK 海力士联合韩国 AI 芯片企业推进 HBF 实测，目标 2029–2030 年量产",
-      "url": "https://m.cnyes.com/news/id/6678200",
-      "source": "钜亨网",
-      "summary": "SK 海力士拟与韩国 AI 芯片设计企业合作验证高带宽闪存 HBF，目标 2029–2030 年量产。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "慧荣加入英伟达 MGX AI 工厂生态，为 Rubin 系统供应企业级 PCIe NVMe 启动盘",
-      "url": "https://finance.yahoo.com/technology/ai/articles/silicon-motion-joins-nvidia-mgx-000000189.html",
-      "source": "Yahoo Finance",
-      "summary": "慧荣以企业级 PCIe NVMe 启动盘方案加入英伟达 MGX 生态，配套下一代 Rubin 系统。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "SK 海力士筹备 2027 年量产 PCIe 6.0 企业级 SSD，追赶三星与美光",
-      "url": "https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html",
-      "source": "DIGITIMES",
-      "summary": "SK 海力士计划 2027 年生产 PCIe 6.0 企业级 SSD，与三星、美光争夺 AI 存储需求。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "Supermicro 推出 1U 全闪 DBox：32 个 E1.L 盘位、单机近 3PB，运行 VAST AI OS",
-      "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Launches-1U-All-Flash-DBox-Built-to-Run-the-VAST-AI-OS-Delivering-Nearly-3PB-of-High-Performance-Storage-for-Large-Scale-AI-and-Enterprise-Workloads/default.aspx",
-      "source": "Supermicro",
-      "summary": "Supermicro 1U 全闪 DBox 配 32 个 E1.L 盘位与双 AMD 计算仓，单机原始容量近 3PB。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "三季度全球 NAND 营收环比增 23%，位元出货仅增 6%、均价上涨 16%",
-      "url": "https://wccftech.com/nand-revenue-explodes-23-as-ai-demand-pushes-prices-higher/",
-      "source": "Wccftech",
-      "summary": "AI 需求推高价格，三季度 NAND 营收环比增 23%，但位元出货仅增 6%，消费端承压。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "storage",
-      "title": "德勤：AI 内存芯片紧缺将长期延续，高容量企业级 SSD 制造门槛显著抬升",
-      "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-memory-chip-crunch.html",
-      "source": "Deloitte",
-      "summary": "德勤预测 AI 内存紧缺短期难解，高容量企业级 SSD 对沉积与刻蚀工艺要求远高于传统 NAND。"
     }
   ]
 }
