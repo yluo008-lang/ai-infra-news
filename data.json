@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-21T08:39:36+08:00",
+  "updatedAt": "2026-12-25T08:38:58+08:00",
   "items": [
+    {
+      "date": "2026-12-25",
+      "category": "memory-pool",
+      "title": "Panmnesia 联手 AMD：PCIe 6.4-CXL 3.2 Fusion Switch 配 EPYC，跨机架共享内存池",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16729",
+      "source": "TheElec",
+      "summary": "Panmnesia 与 AMD 合作，把 PCIe 6.4-CXL 3.2 Fusion Switch 配第六代 EPYC，让多机架 CPU 共享单一内存池。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "memory-pool",
+      "title": "IEDM 2026：CXL 分层与池化硬件管理 Flat 模式，性能达原生 DDR5 的 97.3%、内存成本降约 24%",
+      "url": "https://locsic.com/thinking/iedm-2026-scaling-shifts/",
+      "source": "Locsic",
+      "summary": "IEDM 2026 综述指出 CXL 分层与池化的硬件管理 Flat 模式性能保持原生 DDR5 的 97.3%，内存成本降约 24%。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "storage",
+      "title": "TrendForce：12 月 DDR5 现货价较月初大跌 16%，NAND 跌势趋缓",
+      "url": "https://m.ithome.com/html/1046612.htm",
+      "source": "IT之家",
+      "summary": "TrendForce 称年末清库存压力下 DDR5 16Gb 现货较 12 月初跌 16%，NAND 512Gb 周跌幅收窄至 1.48%。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "storage",
+      "title": "铠侠收购东芝菲律宾 SSD 组装业务，扩企业级 SSD 产能应对 AI 需求",
+      "url": "https://hostingjournalist.com/news/kioxia-to-acquire-toshiba-ssd-assembly-unit-to-meet-ai-storage-demand",
+      "source": "Hosting Journalist",
+      "summary": "铠侠收购东芝信息技术菲律宾 SSD 组装业务，以扩企业级 SSD 产能、满足 AI 存储需求。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "storage",
+      "title": "花旗：NAND 紧缺延续至 2027 年，全年均价同比再涨 25%",
+      "url": "https://feng.ifeng.com/c/8z5kmunV1IB",
+      "source": "凤凰网",
+      "summary": "花旗预计 NAND 供应紧张延续至 2027 年，全年均价同比再涨 25%，供需到 2028 年才恢复平衡。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "storage",
+      "title": "报告：AI 服务器拉动采购，2027 年中国存储产业规模将迈向 6400 亿元",
+      "url": "http://jjckb.xinhuanet.com/20261219/5d502405c5a246cc89572791e883d11a/c.html",
+      "source": "经济参考网",
+      "summary": "报告预计 AI 服务器继续追加 HBM、服务器 DRAM 与企业级 SSD 采购，2027 年中国存储产业规模迈向 6400 亿元。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "storage",
+      "title": "TrendForce 1Q27 展望：企业级 SSD 价格持平，NAND 合约价环比跌 0–5%",
+      "url": "https://www.trendforce.com/research/download/RP261223FW",
+      "source": "TrendForce",
+      "summary": "TrendForce 预计一季度 NAND 合约价环比跌 0–5%，企业级 SSD 持平，客户端 SSD 与晶圆跌幅最大。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "ai-infra",
+      "title": "Trane 67.5 亿美元现金收购 Baltimore Aircoil，押注 AI 数据中心冷却",
+      "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx",
+      "source": "Trane Technologies",
+      "summary": "Trane 以 67.5 亿美元全现金收购 Baltimore Aircoil，预计 2027 年中完成，其数据中心业务占比将达 61%。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "ai-infra",
+      "title": "长江计算中标中国移动第二批 AI 超节点集采，金额约 31.78 亿元",
+      "url": "https://finance.ifeng.com/c/8z21wnD3kWY",
+      "source": "凤凰财经",
+      "summary": "烽火通信旗下长江计算中标中国移动第二批新一代 AI 超节点集采，金额约 31.78 亿元，本批共 52160 卡。"
+    },
     {
       "date": "2026-12-21",
       "category": "memory-pool",
@@ -1528,78 +1600,6 @@
       "url": "https://www.hqkjw.cn/index.php/kejichangjing/31430.html",
       "source": "环球科技网",
       "summary": "维谛 CoolChip CDU 通过英伟达 DSX Ready 认证，便于 AI 工厂按 DSX 要求选型液冷基础设施。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "memory-pool",
-      "title": "三星下一代 CXL 内存模块完成监管认证，支持多服务器共享内存池",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282986",
-      "source": "BusinessKorea",
-      "summary": "三星下一代 CXL 内存模块通过监管认证，多服务器可按需共享内存池，缓解 AI 内存容量瓶颈。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "memory-pool",
-      "title": "Penguin Solutions 推出面向智能体的内存设备，直指 GPU 显存上限",
-      "url": "https://finance.yahoo.com/technology/ai/articles/why-penguin-solutions-stock-focus-232037656.html",
-      "source": "Yahoo Finance",
-      "summary": "Penguin 新内存设备面向智能体负载，与 KV Cache 服务器、SMART CXL 扩展卡同属 MemoryAI 架构。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "memory-pool",
-      "title": "佰维 CXL 2.0 内存扩展模组获年度 AI 存储产品金奖",
-      "url": "https://news.zol.com.cn/1279/12797590.html",
-      "source": "ZOL",
-      "summary": "佰维 CXL 2.0 内存拓展模组兼容主流服务器分层内存架构，以池化共享扩展智能体推理内存容量。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "storage",
-      "title": "伯恩斯坦：DRAM 涨价延续至 2027 年，NAND 或率先见顶",
-      "url": "https://feng.ifeng.com/c/8yYwyvktcXH",
-      "source": "凤凰网",
-      "summary": "伯恩斯坦认为云厂商服务器 DRAM 需求仍未满足、涨价延续至 2027 年，NAND 合约价已先转跌。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "storage",
-      "title": "NAND 合约价 23 个月来首次下跌，11 月通用型环比降 8%",
-      "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarsvy2934216.shtml",
-      "source": "新浪财经",
-      "summary": "11 月通用型 NAND 合约价降至 28.2 美元、环比跌 8%，为 23 个月来首跌，超级周期见顶之争升温。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "storage",
-      "title": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，启动先进封装量产",
-      "url": "https://www.163.com/dy/article/LDAQRAAS0511B8LM.html",
-      "source": "网易",
-      "summary": "英特尔完成三家 HBM 供应商认证并启动先进封装生产，9 倍光罩尺寸封装已量产且良率超预期。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "storage",
-      "title": "HBM 大厂转向台积电代工 base die，竞争重心移向逻辑与封装",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5658240",
-      "source": "自由財經",
-      "summary": "三星、SK 海力士与美光在新一代 HBM 改用台积电代工 base die，竞争从堆叠转向逻辑与先进封装。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "storage",
-      "title": "企业级 SSD 路线图：245TB 已出货，512TB 定档 2027 年",
-      "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
-      "source": "Tom's Hardware",
-      "summary": "245TB 企业级 SSD 已量产出货、512TB 型号定档 2027 年，百万级 IOPS 目标寄望 PCIe 7.0。"
-    },
-    {
-      "date": "2026-12-05",
-      "category": "storage",
-      "title": "SK 海力士放弃 450 亿美元美国 NAND 建厂计划，股价单日跌 8%",
-      "url": "https://www.xtb.com/int/market-analysis/news-and-research/sk-hynix-drops-8-the-korean-ai-giant-is-abandoning-a-planned-45-billion-project-in-the-us",
-      "source": "XTB",
-      "summary": "SK 海力士取消原计划 450 亿美元的美国 NAND 制造项目，市场担忧存储资本开支节奏生变。"
     }
   ]
 }
