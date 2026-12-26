@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-25T08:38:58+08:00",
+  "updatedAt": "2026-12-26T08:39:12+08:00",
   "items": [
+    {
+      "date": "2026-12-26",
+      "category": "memory-pool",
+      "title": "新华三超节点三级缓存：GPU 显存、内存与 CXL 池化内存、高性能存储分层承载 KV Cache",
+      "url": "https://www.ithome.com/1/046/929.htm",
+      "source": "IT之家",
+      "summary": "新华三在超节点方案中构建 GPU 显存、内存与 CXL 池化内存、高性能存储三级缓存，分层承载 KV Cache。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "storage",
+      "title": "TrendForce：2027 年三星 HBM 营收份额 40% 反超 SK 海力士 32%",
+      "url": "https://www.cls.cn/detail/2572048",
+      "source": "财联社",
+      "summary": "TrendForce 称 2027 年三星 HBM 营收份额升至 40% 重夺第一，SK 海力士降至 32%，HBM4 放量是关键。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "storage",
+      "title": "集邦下调 2027 年 DRAM、NAND 位元需求预期：DRAM 或转为小幅供过于求",
+      "url": "https://news.qq.com/rain/a/20261222A07J0J00",
+      "source": "腾讯新闻",
+      "summary": "集邦咨询下调 2027 年 DRAM 与 NAND 位元需求预期，预计 DRAM 由供不应求转为小幅供过于求。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "storage",
+      "title": "2027 年存储市场转向宽松：NAND 价格逐季下行，消费级 DRAM 四季度才回落",
+      "url": "https://www.163.com/dy/article/LEUO53P405568W0A.html",
+      "source": "网易",
+      "summary": "机构预计 2027 年 NAND 合约价逐季走低、四季度较 2026 年同期跌 20%–25%，消费级 DRAM 到四季度才明显回落。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "storage",
+      "title": "存储周期见顶论站不住脚？三星、SK 海力士把长约延长至 7 年，客户抢供至 2033 年",
+      "url": "https://www.cls.cn/detail/2571836",
+      "source": "财联社",
+      "summary": "应大型科技客户要求，三星与 SK 海力士把部分存储长期供应协议从最长 5 年延长到 7 年，锁定至 2033 年。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "storage",
+      "title": "SK 海力士拟出资 100 亿美元设立 AI 与半导体投资基金",
+      "url": "https://es.tradingview.com/news/gelonghui:405aaa413e3f9:0/",
+      "source": "格隆汇",
+      "summary": "SK 海力士董事会通过 2027 年出资 13.4 万亿韩元（约 100 亿美元）设立 AI 与半导体基金，投资外部项目。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "storage",
+      "title": "铠侠研发太空用 SSD 自修复固件：借轨道温差做闪存热退火",
+      "url": "https://www.igorslab.de/zh/kioxia-self-healing-space-ssds-150c-temperatures-zh-cn/",
+      "source": "Igor's Lab",
+      "summary": "铠侠在 JAXA 宇宙战略基金资助下研发主控固件，利用轨道昼夜温差对老化 NAND 单元热退火自修复。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ai-infra",
+      "title": "冰轮环境战略投资提尔科技，以「一次侧冷源＋芯片级液冷」切入 AIDC",
+      "url": "https://www.stcn.com/article/detail/4395614.html",
+      "source": "证券时报",
+      "summary": "冰轮环境战略投资安徽提尔液冷科技，双方以一次侧冷源加芯片级液冷组合切入数据中心先进液冷赛道。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ai-infra",
+      "title": "AI 需求爆满：台积电产能利用率升至 97%，部分订单排到 2027 年",
+      "url": "https://www.163.com/dy/article/LF08DNMB0550B1DU.html",
+      "source": "网易",
+      "summary": "AI 数据中心扩张带动，台积电整体产能利用率升至 97%，2/3/5nm 几乎无余量，部分订单已排至 2027 年。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ai-infra",
+      "title": "路透：英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺",
+      "url": "https://finance.eastmoney.com/a/202612223961236767.html",
+      "source": "东方财富",
+      "summary": "路透称字节跳动、阿里与腾讯承诺采购超 200 万颗英特尔 Crescent Island 芯片，潜在金额 160–220 亿美元。"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ai-infra",
+      "title": "AIDC 储能红利受关注：固态变压器支持 10kV 交流与 800V 直流双向互联，效率 98.2%",
+      "url": "https://caifuhao.eastmoney.com/news/20261224143836763012180",
+      "source": "东方财富",
+      "summary": "业界展示支持 10kV 交流与 800V 直流双向互联的固态变压器，整机效率不低于 98.2%，已在东莞落地兆瓦级案例。"
+    },
     {
       "date": "2026-12-25",
       "category": "memory-pool",
@@ -1512,94 +1600,6 @@
       "url": "https://wallstreetcn.com/articles/3786178",
       "source": "华尔街见闻",
       "summary": "集邦预计 HBM4 每 Gb 涨至 3–5.5 美元、涨幅超 100%，DRAM 全年续涨，NAND 自二季度转为下跌。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "storage",
-      "title": "一边缺货、一边降价：存储芯片的分化已经开始",
-      "url": "https://www.huxiu.com/article/4909946.html",
-      "source": "虎嗅",
-      "summary": "11 月 512Gb TLC NAND 晶圆现货较 10 月高点跌约 26.8%，HBM 与企业级 SSD 仍缺货，两条曲线明显背离。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "storage",
-      "title": "机构：长江存储 NAND 产量 2027 年底有望超越 SK 海力士",
-      "url": "https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027",
-      "source": "TechPowerUp",
-      "summary": "韩媒数据称长江存储产能持续爬坡，预计 2027 年四季度 NAND 产量超过 SK 海力士，格局生变。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "storage",
-      "title": "五大 NAND 厂联手 imec，共同攻关千层级 3D NAND",
-      "url": "https://eu.36kr.com/en/p/4095815794639620",
-      "source": "36氪",
-      "summary": "铠侠、三星、SK 海力士、美光与闪迪联合 imec 开发千层级堆叠技术，为下一代高密度 NAND 铺路。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "storage",
-      "title": "TrendForce：三季度 DRAM 营收 1926 亿美元，环比增 24.5%",
-      "url": "https://www.igorslab.de/zh/dram-market-192-6-billion-data-centers-memory-prices-higher-zh-cn/",
-      "source": "Igor's Lab",
-      "summary": "数据中心需求推高合约价，三季度 DRAM 厂营收合计超 1926 亿美元、环比增 24.5%。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "storage",
-      "title": "东芯股份递表港交所：AI 算力扩张正在改写利基存储生意",
-      "url": "https://caifuhao.eastmoney.com/news/20261202171241837583560",
-      "source": "东方财富",
-      "summary": "东芯启动 H 股上市申请，HBM、高性能 DRAM 与企业级 SSD 吸走产能，利基存储供需格局随之重塑。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "ai-infra",
-      "title": "施耐德电气与威立雅联手，破解 AI 数据中心液冷难题",
-      "url": "https://www.contractormag.com/technology/news/55422692/schneider-electric-and-veolia-target-liquid-cooling-challenges-in-ai-data-centers",
-      "source": "Contractor Magazine",
-      "summary": "双方结合配电与水务能力，针对高密度 AI 机房的液冷部署、水质管理与余热利用展开合作。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "ai-infra",
-      "title": "商汤联合香港科技园建国产智算枢纽，Token 工厂明年投用",
-      "url": "https://news.qq.com/rain/a/20261204A03ZA400",
-      "source": "腾讯新闻",
-      "summary": "香港首个「算力+生态」国产智算枢纽启航，整合国产芯片与 AI Infra 伙伴，Token 工厂明年投入运营。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "ai-infra",
-      "title": "正泰发布双固态产品，固态断路器与固态变压器解 AI 用电焦虑",
-      "url": "https://tidenews.com.cn/news.html?id=3628020",
-      "source": "潮新闻",
-      "summary": "正泰以 SSCB 实现微秒级保护、以 SST 替代传统变压器，面向 AI 数据中心高压直流供电链路。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "ai-infra",
-      "title": "安森美与长城电源合作，共研 800V 高压直流 AI 数据中心电源",
-      "url": "https://www.itsdw.cn/news/54933.html",
-      "source": "IT时代网",
-      "summary": "双方聚焦 AI 服务器电源与 800V 高压直流系统，优化从电网到芯片的转换效率并签战略供应协议。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "ai-infra",
-      "title": "英伟达主导的 800VDC 标准化遇变数：ASIC 崛起叠加成本压力",
-      "url": "https://www.digitaltoday.co.kr/cn/view/134189/nvidia-led-ai-data-centre-power-standardisation-shaken-by-asic-rise-and-cost-pressures",
-      "source": "DigitalToday",
-      "summary": "OCP 推进 800V 与 LVDC 固态变压器标准，但 ASIC 阵营壮大与改造成本让统一路线出现分歧。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "ai-infra",
-      "title": "维谛 CoolChip CDU 获英伟达 DSX Ready 认证",
-      "url": "https://www.hqkjw.cn/index.php/kejichangjing/31430.html",
-      "source": "环球科技网",
-      "summary": "维谛 CoolChip CDU 通过英伟达 DSX Ready 认证，便于 AI 工厂按 DSX 要求选型液冷基础设施。"
     }
   ]
 }
