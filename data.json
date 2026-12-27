@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-26T08:39:12+08:00",
+  "updatedAt": "2026-12-27T08:38:41+08:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "category": "ai-infra",
+      "title": "大华股份：子公司华启智慧 36.94 亿元中标中国移动第二批 AI 超节点集采",
+      "url": "https://wap.eastmoney.com/a/202612213960562618.html",
+      "source": "东方财富",
+      "summary": "大华股份子公司华启智慧 36.94 亿元中标中国移动第二批 AI 超节点集采，份额 12.28%，本批共 5.216 万卡。"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ai-infra",
+      "title": "昇腾 950DT 千卡集群点亮，深圳龙岗区 AI 算力公共服务平台上线",
+      "url": "https://e.huawei.com/cn/news/2026/solutions/computing/longgang-district-urban-investment-group",
+      "source": "华为",
+      "summary": "深圳龙岗区 AI 算力公共服务平台上线，搭载 1024 卡昇腾 950DT 千卡集群，FP8 算力 1 EFLOPS，规划扩至 1.6 万卡。"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "storage",
+      "title": "Omdia 上调 2027 年 DRAM 均价涨幅至 40.9%，反驳存储见顶论",
+      "url": "https://feng.ifeng.com/c/8z2NFZFf1UD",
+      "source": "凤凰网",
+      "summary": "Omdia 将 2027 年 DRAM 均价上调至 2.36 美元/Gb，同比涨 40.9%，高于 9 月预测的 31.5%，反驳存储见顶论。"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "storage",
+      "title": "美光将冷板液冷引入数据中心 SSD，9650 约九成发热器件集中在单面",
+      "url": "https://www.electronicdesign.com/technologies/embedded/video/55427012/electronic-design-micron-brings-data-center-liquid-cooling-to-cold-plate-ssd",
+      "source": "Electronic Design",
+      "summary": "美光把冷板液冷直接做进数据中心 SSD，9650 约九成发热器件集中在单面，以应对 AI 服务器高温。"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "storage",
+      "title": "Counterpoint：企业级 SSD 已占 NAND 位元需求 48%，消费级 NAND 转弱",
+      "url": "https://www.nstechnology.com/insights/commodity-nand-weakens-essd-demand-ai-data-center/",
+      "source": "NS Technology",
+      "summary": "Counterpoint 称企业级 SSD 占 NAND 位元需求 48%、合约价坚挺，消费级 NAND 受长江存储扩产拖累走弱。"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ai-infra",
+      "title": "LS Electric 再获美国固态变压器专利，累计 6 项瞄准 800VDC 数据中心",
+      "url": "https://technews.tw/2026/12/21/ls-electric-solid-state-transformer-patents-ai-data-center-power/",
+      "source": "TechNews",
+      "summary": "LS Electric 宣布再获美国固态变压器核心专利、累计 6 项，加速切入 800VDC 数据中心配电市场。"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ai-infra",
+      "title": "东阳光子公司拟签 4.46 亿元液冷合同，供货庆阳秦淮数据等关联方",
+      "url": "https://m.sohu.com/a/1119437258_211762",
+      "source": "搜狐",
+      "summary": "东阳光全资子公司拟与庆阳秦淮数据等三家关联方签液冷设备供货安装合同，合计不超 4.46 亿元。"
+    },
     {
       "date": "2026-12-26",
       "category": "memory-pool",
@@ -1544,62 +1600,6 @@
       "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatmfe6933988.shtml",
       "source": "新浪财经",
       "summary": "国产固态变压器支持 10kV/13.8kV 中压交流直入、直出 800V 直流，容量 1.5MW 简化供电链路。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "北京大学与开文智冷共建高功率两相液冷联合实验室",
-      "url": "https://news.pku.edu.cn/info/7921/3345521.htm",
-      "source": "北京大学新闻网",
-      "summary": "双方签约共建两相液冷实验室，面向 AI 智算中心、光模块与功率器件的高功率热管理。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "算力基建投资密集加码，液冷从智算集群走向太空数据中心",
-      "url": "https://caifuhao.eastmoney.com/news/20261204144957490913740",
-      "source": "东方财富",
-      "summary": "液冷市场 2028 年有望破 470 亿元，中金测算 2026 年全球智算液冷规模约 1147 亿元。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "memory-pool",
-      "title": "三星、SK 海力士、美光相继放弃自研 CXL 控制器商业化",
-      "url": "https://www.eet-china.com/mp/a511348.html",
-      "source": "电子工程专辑",
-      "summary": "三家原厂退出 CXL 控制器自研，美光转用 Primemas 方案，SK 海力士团队转向 PIM，控制器环节让给第三方。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "memory-pool",
-      "title": "三星 CXL 内存系统 Pangea v2：数据传输能力较 RDMA 提升 10.2 倍",
-      "url": "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/261834967-samsung-sk-hynix-micron-hbm-cxl-pangea-v2-ai-data-center-tradingkey",
-      "source": "TradingKey",
-      "summary": "三星 Pangea v2 在 CXL 内存池场景把传输性能提升 10.2 倍、瓶颈改善 96%，被视为 CXL 落地标杆。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "memory-pool",
-      "title": "澜起为昇腾服务器供应 CXL 内存扩展控制器，已批量供货",
-      "url": "https://caifuhao.eastmoney.com/news/20261202132447796477960",
-      "source": "东方财富",
-      "summary": "澜起 DDR5 接口芯片在昇腾服务器渗透率约 65%–68%，PCIe Retimer 与 CXL 内存扩展控制器均已批量供货。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "memory-pool",
-      "title": "CXL 联盟详解 DCD 动态容量设备：从静态内存走向弹性池化",
-      "url": "https://computeexpresslink.org/event/cxl-dynamic-capacity-devices-in-action-from-static-memory-to-elastic-software-defined-infrastructure/",
-      "source": "CXL Consortium",
-      "summary": "CXL 联盟讲解 DCD、内存池化与共享如何减少搁浅内存，构建面向 AI 的可组合内存基础设施。"
-    },
-    {
-      "date": "2026-12-06",
-      "category": "storage",
-      "title": "TrendForce：HBM4 明年涨超 100%，NAND 二季度起转跌",
-      "url": "https://wallstreetcn.com/articles/3786178",
-      "source": "华尔街见闻",
-      "summary": "集邦预计 HBM4 每 Gb 涨至 3–5.5 美元、涨幅超 100%，DRAM 全年续涨，NAND 自二季度转为下跌。"
     }
   ]
 }
