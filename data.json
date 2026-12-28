@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-27T08:38:41+08:00",
+  "updatedAt": "2026-12-28T08:38:40+08:00",
   "items": [
+    {
+      "date": "2026-12-28",
+      "category": "memory-pool",
+      "title": "德明利携手宏祺芯推进 PCM 存储，拟借 CXL 内存扩展接入服务器内存体系",
+      "url": "https://finance.eastmoney.com/a/202612273965282946.html",
+      "source": "东方财富",
+      "summary": "德明利与宏祺芯合作推进 PCM 新型存储产业化，探索通过 CXL 内存扩展将 PCM 接入服务器内存体系，面向 KV Cache 持久化与内存池化。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "storage",
+      "title": "SK 海力士提前量产 HBM4E：8 层 32GB，引脚速率超 16Gbps",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "source": "Reuters",
+      "summary": "SK 海力士 12 月 27 日宣布完成 HBM4E 开发并提前启动 8 层 32GB 量产，引脚速率超 16Gbps、能效较 HBM4 提升约 20%。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "storage",
+      "title": "高盛：今年存储芯片价格上涨约 300%，预计 2028 年迎周期性下跌",
+      "url": "https://finance.eastmoney.com/a/202612273965169762.html",
+      "source": "东方财富",
+      "summary": "高盛报告称 AI 数据中心需求推动全球存储芯片价格今年涨约 300%，2028 年将出现周期性下跌，对通胀的推升作用随之逆转。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "storage",
+      "title": "存储超级周期将迎变局：手机闪存与企业级 SSD 价格预计 2027 年二季度率先回落",
+      "url": "https://finance.eastmoney.com/a/202612283965314081.html",
+      "source": "东方财富",
+      "summary": "新增产能释放叠加消费电子需求疲弱，手机闪存与企业级 SSD 价格料 2027 年二季度率先回落，DRAM 与 HBM 供需仍偏紧。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "ai-infra",
+      "title": "财新：境内外多个数据中心项目停建，AI 基建扩张面临多重约束",
+      "url": "https://companies.caixin.com/m/2026-12-27/102519401.html",
+      "source": "财新",
+      "summary": "财新报道境内外多个数据中心项目停建，云厂商从客户签约到算力交付仍受融资、电力供应与投资回报等约束。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "ai-infra",
+      "title": "北京移动千卡级「京芯」智算中心一期上线首月业务即饱和",
+      "url": "https://www.jiemian.com/article/15492882.html",
+      "source": "界面新闻",
+      "summary": "北京移动千卡级「京芯」智算中心一期自 11 月点亮后首月业务量即达饱和，底座为摩尔线程 MTT S5000 训推一体 GPU。"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "ai-infra",
+      "title": "川润股份募资不超 5.15 亿元扩建液冷产能，瞄准 AIDC 与储能需求",
+      "url": "http://www.chinabattery.org/content2/1311/1318/1057266.html",
+      "source": "中国电池工业协会",
+      "summary": "川润股份定增申请获深交所审核通过，拟募资不超 5.15 亿元扩建 AIDC 及储能液冷系统产能。"
+    },
     {
       "date": "2026-12-27",
       "category": "ai-infra",
@@ -1544,62 +1600,6 @@
       "url": "https://caifuhao.eastmoney.com/news/20261205084625369817350",
       "source": "东方财富",
       "summary": "集邦称 11 月 NAND 晶圆各产品线合约价齐跌、中容量 TLC 跌最重，2027 年供需格局或逆转。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "英伟达联合 SpaceX 推出 Vera Rubin NVL72 太空计算平台",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "source": "NVIDIA Newsroom",
-      "summary": "英伟达与 SpaceX 共建轨道数据中心，基于 Kyber Galaxy 系统以太阳能供电、辐射散热。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "西门子、英伟达与 STULZ 发布 100MW AI 数据中心参考设计",
-      "url": "https://www.engineering.com/siemens-nvidia-and-stulz-unveil-ai-data-center-blueprint/",
-      "source": "engineering.com",
-      "summary": "三方联合推出 100MW 超大规模 AI 数据中心蓝图，打通配电、液冷、自动化与 IT 的协同设计。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "字节跳动披露数据中心风液同源制冷方案，支撑高密度 AI 算力",
-      "url": "https://bao.hvacr.cn/202612_2121004.html",
-      "source": "暖通空调在线",
-      "summary": "字节跳动以风液同源共用冷源应对 AIDC 五大挑战，按机柜功率灵活调节风液配比。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "百度智能云：从百舸到词元所，把每一度电变成有效智能",
-      "url": "https://caifuhao.eastmoney.com/news/20261204173149897039610",
-      "source": "东方财富",
-      "summary": "百度称 AI 基建竞争已从投入多少算力转向产出多少有效智能，以词元所打通算力到 Token。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "DeepSeek、MiniMax 推进国产算力适配：稀疏架构与异构优化成突围方向",
-      "url": "https://www.nbd.com.cn/articles/2026-12-04/4668856.html",
-      "source": "每日经济新闻",
-      "summary": "算力受限背景下，DeepSeek 与 MiniMax 转向稀疏架构与异构适配，infra 稳定性成核心变量。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "伟创力：800V 电源柜 2027 年底出货，机房整体切换仍需时日",
-      "url": "https://news.cnyes.com/news/id/6678655",
-      "source": "钜亨网",
-      "summary": "伟创力称旗下已有 800V 直流转换设备，但整机房改用高压直流还受配电架构与安全设计制约。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "ai-infra",
-      "title": "中压直驱 800V：国产固态变压器省掉整流环节，单机 1.5MW",
-      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatmfe6933988.shtml",
-      "source": "新浪财经",
-      "summary": "国产固态变压器支持 10kV/13.8kV 中压交流直入、直出 800V 直流，容量 1.5MW 简化供电链路。"
     }
   ]
 }
