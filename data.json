@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-28T08:38:40+08:00",
+  "updatedAt": "2026-12-29T08:37:51+08:00",
   "items": [
+    {
+      "date": "2026-12-29",
+      "category": "memory-pool",
+      "title": "英特尔 IEDM 2026：CXL 内存分层保住 DDR5 97.3% 性能，内存成本最高降 39%",
+      "url": "https://tech.ifeng.com/c/8z95ZR77jGP",
+      "source": "凤凰科技",
+      "summary": "英特尔代工披露 CXL 内存分层方案可访问更大内存池，性能保持原生 DDR5 的 97.3%，内存成本降 24%–39%，并配合硬件压缩进一步省内存。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "memory-pool",
+      "title": "CXL 联盟 SC26 回顾：内存扩展、池化与动态容量管理成展示重点",
+      "url": "https://computeexpresslink.org/blog/highlights-from-the-cxl-consortium-at-sc26-4930/",
+      "source": "CXL Consortium",
+      "summary": "CXL 联盟在 SC26 展示内存扩展、内存池化与动态容量分配等特性，说明 CXL 正从单机扩容走向机架级共享内存资源。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "storage",
+      "title": "韩媒：SK 海力士明年拟推 3D 堆叠 DRAM，把 DRAM 直接堆在 GPU 上",
+      "url": "https://www.ithome.com/1/048/777.htm",
+      "source": "IT之家",
+      "summary": "继三星与美光之后，SK 海力士也瞄准 3D 堆叠 DRAM，计划明年推出将 DRAM 直接堆叠在 GPU 上的方案，竞争焦点从 HBM 转向 3D DRAM。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "storage",
+      "title": "财新国际：中国 AI 芯片厂商囤积 HBM，库存可撑到 2027 年",
+      "url": "https://www.caixinglobal.com/2026-12-23/in-depth-chinas-ai-chip-push-faces-a-looming-memory-bottleneck-102518394.html",
+      "source": "Caixin Global",
+      "summary": "在美国限制海外先进制造与 HBM 供应的背景下，中国 AI 芯片厂商大量囤货，HBM 库存预计可支撑到 2027 年，内存成为国产算力放量的关键瓶颈。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "storage",
+      "title": "NAND 现货再度暴跌：512Gb TLC 两周跌近 26% 至 9.4 美元，较年内峰值近腰斩",
+      "url": "https://feng.ifeng.com/c/8z9uYLNYZfK",
+      "source": "凤凰网",
+      "summary": "集邦数据显示 512Gb TLC NAND 晶圆现货均价从 11 月底 12.7 美元跌至 12 月中旬 9.4 美元，两周跌近 26%，较年内高点近乎腰斩。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "ai-infra",
+      "title": "领益智造 17 亿元跨界布局 AI 服务器液冷，消费电子供应链转向算力散热",
+      "url": "https://www.163.com/dy/article/LF8T73MV0550WHYR.html",
+      "source": "网易",
+      "summary": "领益智造拟投入 17 亿元切入 AI 服务器液冷赛道，AI 芯片功耗攀升使液冷由可选配置变为高密度机柜的必选项。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "ai-infra",
+      "title": "财新：中国移动约 530 亿元重整算力业务，5.2 万卡超节点已公示中标",
+      "url": "https://www.163.com/dy/article/LF5AOME8051183AL.html",
+      "source": "网易",
+      "summary": "财新报道中国移动以约 530 亿元规模重整算力业务，第二批 5.2 万卡智算超节点 12 月中旬公示中标，液冷、组网与调度软件要求大幅提高。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "ai-infra",
+      "title": "吉瓦级数据中心 DC 800V 报告：单柜功率从 30kW 升至 130kW，规划已达 600kW",
+      "url": "https://news.qq.com/rain/a/20261227A0F3T100",
+      "source": "腾讯新闻",
+      "summary": "全球计算联盟报告称 AI 机柜功率已从 30 多千瓦升至 130 多千瓦、规划达 600 千瓦，2027 年电力设备进入交付为王阶段。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "ai-infra",
+      "title": "单季近 20 起新订单：维谛与英飞凌签三年 SiC 协议，800VDC 电源链备货提速",
+      "url": "https://caifuhao.eastmoney.com/news/20261223160044554563480",
+      "source": "东方财富",
+      "summary": "800VDC 趋势下碳化硅功率器件订单密集落地，维谛技术锁定英飞凌三年 SiC 供货，SOLUM 等厂商同步跟进。"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "ai-infra",
+      "title": "模块化数据中心占 2027 年新增产能约 52%，800VDC 架构加速预制化",
+      "url": "https://www.vlsi.kr/en/modular-data-center-2027-share-en/",
+      "source": "VLSI",
+      "summary": "行业估算模块化建造将占 2027 年新增数据中心容量约 52%，较 2025 年约 25% 翻倍，800VDC 供电与液冷推动预制化交付。"
+    },
     {
       "date": "2026-12-28",
       "category": "memory-pool",
@@ -1520,86 +1600,6 @@
       "url": "https://businesstimescn.com/articles/634600.html",
       "source": "商业时报",
       "summary": "256 卡超节点功耗达 350 千瓦、楼板承重 3.5 吨每平方米，机房结构与供配电被迫重构。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "华为以系统工程对抗单点摩尔：昇腾 960 采用近封装光互连",
-      "url": "https://news.qq.com/rain/a/20261203A05TC100",
-      "source": "腾讯新闻",
-      "summary": "华为以灵衢加 Hi-ONE 做系统工程，昇腾 960 成为全球首个采用近封装光互连的超节点。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "台达 800V 电源与液冷双受益，首批 800V 产品下半年小批量",
-      "url": "https://www.cfi.net.cn/p20261207000383.html",
-      "source": "中财网",
-      "summary": "机构称台达是 800VDC 最明确受益者，400V 过渡方案已商用，首批 800V 产品下半年小批量生产。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "美国电力许可改革或缓解 AI 瓶颈，需求外溢至服务器与存储",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282779",
-      "source": "BusinessKorea",
-      "summary": "美国许可流程改革有望缓解 AI 供电瓶颈，AI 需求正从 GPU、HBM 外溢到服务器与存储基础设施。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "memory-pool",
-      "title": "HPE 推出 CXL 内存扩展卡：DDR5 服务器可复用旧 DDR4，2027 年 7 月供货",
-      "url": "https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930",
-      "source": "The Register",
-      "summary": "HPE 在 Discover 发布 CXL 内存扩展卡，ProLiant Gen12/13 可复用既有 DDR4，对冲 DDR5 涨价。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "storage",
-      "title": "亚马逊洽谈三星与 SK 海力士，为 Trainium4 采购 HBM4/HBM4E",
-      "url": "https://www.163.com/dy/article/LDB3CH9A0519QIKK.html",
-      "source": "网易",
-      "summary": "亚马逊为自研 Trainium4 向两家韩厂洽购 HBM4 与 HBM4E，分析师称存储业迎来台积电时刻。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "storage",
-      "title": "SK 海力士押注 AI NAND：HBF 容量瞄准 HBM 十倍、速度超 SSD 十倍",
-      "url": "https://www.mk.co.kr/cn/business/12224226",
-      "source": "每日经济",
-      "summary": "SK 海力士开发垂直堆叠 NAND 的 HBF 高带宽闪存，容量目标为 HBM 十倍、速度超 SSD 十倍。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "storage",
-      "title": "华为两倍引脚密度自研 HBM4 将登 ISSCC，铠侠以 SSD 替代动摇韩国优势",
-      "url": "https://finance.biggo.com.tw/news/df937155-712e-4797-ab10-05ff08e64119",
-      "source": "BigGo 財經",
-      "summary": "华为明年 2 月在 ISSCC 公开两倍引脚密度 HBM 设计，铠侠则以 SSD 扩容挑战 HBM 垄断。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "storage",
-      "title": "存储超级周期 2027 年分化：NAND 率先回调，DRAM 靠 HBM 续强",
-      "url": "https://eu.36kr.com/en/p/4100463706281601",
-      "source": "36氪",
-      "summary": "机构判断 2027 年存储周期明显分化：NAND 因消费疲软与扩产先跌，DRAM 受服务器与 HBM 支撑。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "storage",
-      "title": "端侧 AI 新解法：SSD 开始分担显存，卡位 HBM 与容量层之间",
-      "url": "https://caifuhao.eastmoney.com/news/20261203180645224317590",
-      "source": "东方财富",
-      "summary": "显存缺口与端侧推理需求下，SSD 承担部分显存职责，成为 HBM 与普通大容量存储之间的新层级。"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "storage",
-      "title": "集邦：11 月 NAND 晶圆合约价全线下跌，中容量 TLC 跌幅最大",
-      "url": "https://caifuhao.eastmoney.com/news/20261205084625369817350",
-      "source": "东方财富",
-      "summary": "集邦称 11 月 NAND 晶圆各产品线合约价齐跌、中容量 TLC 跌最重，2027 年供需格局或逆转。"
     }
   ]
 }
