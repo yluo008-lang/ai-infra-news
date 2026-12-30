@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-29T08:37:51+08:00",
+  "updatedAt": "2026-12-30T08:38:24+08:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "category": "storage",
+      "title": "TrendForce：1Q27 DRAM 合约价涨幅收窄至 3%–8%，NAND 转跌 3%–8%",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "source": "TrendForce",
+      "summary": "集邦预估 1Q27 传统 DRAM 合约价环比涨 3%–8%，NAND 因供过于求转跌 3%–8%，出口管制与消费需求疲弱是主因。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "storage",
+      "title": "长鑫存储被美国防部移出 1260H 清单，美光与 SK 海力士股价承压",
+      "url": "https://news.mydrivers.com/1/1176/1176851.htm",
+      "source": "快科技",
+      "summary": "美国防部将长鑫存储移出 1260H 中国军事企业清单，DRAM 供给预期受压，美光与 SK 海力士股价同步下挫。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "storage",
+      "title": "Counterpoint：2028 年 AI 服务器 ASIC 的 HBM 需求将达 2024 年约 35 倍",
+      "url": "https://news.qq.com/rain/a/20261229A09BIT00",
+      "source": "腾讯新闻",
+      "summary": "Counterpoint 预计 2028 年 AI 服务器 ASIC 的 HBM 需求约为 2024 年 35 倍，单颗 ASIC 载量增近 5 倍。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "storage",
+      "title": "集邦：存储占 AI 服务器成本超 50%，2027 年三大原厂 DRAM 资本开支增 40%–67%",
+      "url": "https://www.semiwebs.com/12668.html",
+      "source": "semiwebs",
+      "summary": "集邦许家源称 HBM、内存条与 SSD 合计已占 AI 服务器成本逾 50%，2027 年 NAND 位元供给增幅约 25%–30%。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ai-infra",
+      "title": "海外 AIDC 储能订单井喷，国内电芯与电源企业加速出海卡位",
+      "url": "https://finance.eastmoney.com/a/202612303967261114.html",
+      "source": "东方财富",
+      "summary": "AIDC 密集投建使储能从配套设施升级为算力核心基建，海外长单密集落地，国内电芯与电源企业加速卡位。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ai-infra",
+      "title": "阿波罗：美国 AI 算力两年增逾 5 倍，2028 年达 5800 万 H100 等效",
+      "url": "https://m.cls.cn/detail/2575660",
+      "source": "财联社",
+      "summary": "阿波罗测算美国 AI 装机算力 2028 年达约 5800 万 H100 等效、两年增 3.4 倍；大摩预计 2027 年 AI 资本开支 1.508 万亿美元。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ai-infra",
+      "title": "海尔数据中心深圳研究院揭牌，青岛＋深圳双引擎格局成型",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfurpk5643458.shtml",
+      "source": "新浪财经",
+      "summary": "海尔数据中心深圳研究院揭牌、与青岛形成双引擎，主打风液同源与算力、电力、冷量一体化协同。"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ai-infra",
+      "title": "AI 数据中心缺电，燃气轮机订单与航空发动机争抢涡轮叶片产能",
+      "url": "https://www.163.com/dy/article/LFACE3CL05383R6Y.html",
+      "source": "网易",
+      "summary": "AIDC 自建电站带动燃机订单，与航空发动机及在役维修争抢涡轮叶片铸造产能，主要厂商排产已到 2030 年后。"
+    },
     {
       "date": "2026-12-29",
       "category": "memory-pool",
@@ -1536,70 +1600,6 @@
       "url": "https://news.cnyes.com/news/id/6682738",
       "source": "钜亨网",
       "summary": "伯恩斯坦把美光从跑赢大盘下调至中性、目标价由 1300 降至 760 美元，称超额现金红利已耗尽。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "storage",
-      "title": "美银：存储景气可延续至 2030 年，把 SK 海力士列为首选",
-      "url": "https://m.sohu.com/a/1111531885_222256",
-      "source": "搜狐",
-      "summary": "美银称存储景气延续至 2030 年并首选 SK 海力士，现货价或腰斩但六七成销售额由长约锁定。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "storage",
-      "title": "国产 PCIe 6.0 SSD 从性能领先走向生态领先，卡位 HBM 与容量层之间",
-      "url": "https://www.dostor.com/p/101826.html",
-      "source": "存储在线",
-      "summary": "国产 PCIe 6.0 SSD 转向生态建设，在 HBM、DRAM 与 SSD 分层推理架构中卡位高吞吐中间层。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "storage",
-      "title": "一季度存储合约价展望：传统 DRAM 涨 3%–8%，NAND 转跌 0%–5%",
-      "url": "https://www.seungjun.co.kr/en/insights/market/2026-12/",
-      "source": "Seungjun Research",
-      "summary": "12 月市场简报预计一季度传统 DRAM 合约价涨 3%–8%，NAND 下跌 0%–5%，涨势明显收窄。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "中国电信坚持「国芯训国模」，AIDC 引入 800V 高压直流与一体化冷源",
-      "url": "https://caifuhao.eastmoney.com/news/20261207150022567542550",
-      "source": "东方财富",
-      "summary": "中国电信称将适度超前建设算力，算力中心向多元异构、超大集群与 800V 高压直流、液冷演进。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "银河证券：AI 芯片与机柜功率升级推动 800VDC，2027–2028 年加速落地",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3701920",
-      "source": "英为财情",
-      "summary": "银河证券认为 AI 芯片迭代与单柜功率抬升倒逼 800VDC 供电，2027–2028 年有望加速推进。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "机构：AI 算力投资降温，新兴云厂商 2027–2030 年支出预期下修",
-      "url": "https://news.china.com/socialgd/10000169/20261208/50014308.html",
-      "source": "中华网",
-      "summary": "12 月 7 日机构报告显示，为微软、Meta、Anthropic 供算力的新兴云厂商支出预期被下调。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "牛津 Smith 学院：35%–50% 规划中的 AI 数据中心进度落后",
-      "url": "https://www.smithschool.ox.ac.uk/news/35-50-planned-ai-data-centres-are-behind-schedule",
-      "source": "Oxford Smith School",
-      "summary": "牛津 Smith 学院与 Marex 白皮书指出 AI 数据中心存在显著交付缺口，最多五成项目进度落后。"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "ai-infra",
-      "title": "256 卡超节点每平方米承重 3.5 吨，数据中心正在被重新设计",
-      "url": "https://businesstimescn.com/articles/634600.html",
-      "source": "商业时报",
-      "summary": "256 卡超节点功耗达 350 千瓦、楼板承重 3.5 吨每平方米，机房结构与供配电被迫重构。"
     }
   ]
 }
