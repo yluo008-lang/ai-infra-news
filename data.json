@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-31T08:38:14+08:00",
+  "updatedAt": "2027-01-01T08:38:50+08:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "category": "memory-pool",
+      "title": "Panmnesia 扩建工程团队，推进 CXL 3.2 交换设备与机架级内存池商业化",
+      "url": "https://panmnesia.com/news/en/2026-12-30-panmnesia-new-campus-eng/",
+      "source": "Panmnesia",
+      "summary": "Panmnesia 扩容工程团队，推进 PCIe 6.4-CXL 3.2 设备与机架级内存池商用。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "memory-pool",
+      "title": "韩国 KISED 携 MX1 计算型内存亮相 CES 2027：CXL 扩展叠加近存计算",
+      "url": "https://www.fidelity.com/news/article/technology/202612301100PR_NEWS_USPR_____CN27737",
+      "source": "PR Newswire",
+      "summary": "MX1 把 CXL 内存扩展与近存计算结合，缓解 AI 推理的内存容量与带宽瓶颈。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "memory-pool",
+      "title": "Tom's Hardware：LastKV 称把 KV Cache 内存砍至十分之一，CXL 池化仍受软件开销拖累",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "source": "Tom's Hardware",
+      "summary": "该方案特定条件下可省约 10 倍 KV Cache 内存，但跨机 CXL 池的软件开销仍制约扩展。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "storage",
+      "title": "三星要求苹果移动 DRAM 涨价约三成，苹果已接受",
+      "url": "https://finance.eastmoney.com/a/202612313969142812.html",
+      "source": "东方财富",
+      "summary": "三星对苹果移动 DRAM 提价约 30% 获接受，一季度 LPDDR5X 合约价预计再涨 13%。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "storage",
+      "title": "三星 HBM4E 有望亮相 CES 2027，Counterpoint 预计其 HBM 份额反超 SK 海力士",
+      "url": "https://feng.ifeng.com/c/8zHmW8c0DOM",
+      "source": "凤凰财经",
+      "summary": "三星 HBM4E 或亮相 CES 2027，预计其 HBM 份额升至 40%、反超 SK 海力士。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "storage",
+      "title": "36氪年终盘点：存储走过史诗般一年，2027 年涨价动能转向分化",
+      "url": "https://www.36kr.com/p/4135981000009476",
+      "source": "36氪",
+      "summary": "2026 年存储合约价大涨，预计 2027 年一季度 DRAM 涨幅收窄、NAND 转跌。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "storage",
+      "title": "36氪：DRAM 时代翻页、NAND 时代开场，推理内存开始向闪存要容量",
+      "url": "https://www.36kr.com/p/4131703402440200",
+      "source": "36氪",
+      "summary": "内存已占 AI 数据中心成本约三分之一，业界探索用更低价的 NAND 替代 DRAM 承载推理数据。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai-infra",
+      "title": "家电巨头挤进数据中心供应链，格力、美的中标中国移动冷水机组集采",
+      "url": "https://m.21jingji.com/article/20261231/herald/bf06b440ae79662c9515bdb64416a1b5.html",
+      "source": "21世纪经济报道",
+      "summary": "格力、美的分别位列中国移动 2026–2027 高压离心式冷水机组集采两个标包第一中标候选人。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai-infra",
+      "title": "实探 AI 智算中心液冷供应链展：散热从芯片延伸到交换机与光模块",
+      "url": "https://emwap.eastmoney.com/a/202612303968425393.html",
+      "source": "中国证券报",
+      "summary": "IDC 称上半年中国液冷服务器收入同比增 153.1%，102.4T 交换芯片功耗达 700W。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai-infra",
+      "title": "液冷窗口期已开：AI 服务器散热市场 2030 年冲 425 亿美元",
+      "url": "https://www.163.com/dy/article/LFGILLDU0518WMF4.html",
+      "source": "网易",
+      "summary": "报告称 AI 服务器散热由风冷转向冷板与全液冷，2030 年散热市场将达 425 亿美元。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai-infra",
+      "title": "金海高科子公司签 31.61 亿元算力服务合同，涉及约 17000P 算力",
+      "url": "https://www.nbd.com.cn/articles/2026-12-30/4691872.html",
+      "source": "每日经济新闻",
+      "summary": "合同期限 60 个月、分阶段交付，涉及约 17000P 算力，公司提示授信与验收风险。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai-infra",
+      "title": "Data Center Frontier：2027 年数据中心大分化，供电、并网与融资决定成败",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55427678/the-great-data-center-divergence-8-trends-that-will-determine-which-ai-infrastructure-projects-succeed-in-2027",
+      "source": "Data Center Frontier",
+      "summary": "同规模项目年内或一个投产、一个待售，2027 年取决于供电、许可、并网与融资能力。"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "ai-infra",
+      "title": "VanEck 2027 展望：美国新增 20–30GW 算力容量，电力与资金成本成主线",
+      "url": "https://www.vaneck.com/us/en/blogs/digital-assets/ai-infrastructure-outlook-2027-power-and-cost-of-capital/",
+      "source": "VanEck",
+      "summary": "VanEck 预计 2027 年美国新增 20–30GW 数据中心容量，电力与资本成本成核心变量。"
+    },
     {
       "date": "2026-12-31",
       "category": "memory-pool",
@@ -1496,110 +1600,6 @@
       "url": "https://news.qq.com/rain/a/20261203A0CTHE00",
       "source": "腾讯新闻",
       "summary": "闪迪 CEO 称大客户不走现货市场，数据中心需求占 NAND 总需求约 50% 且明年继续抬升。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "ai-infra",
-      "title": "中国电信 257.88 亿元智算超节点集采落地，六家厂商入围",
-      "url": "https://www.stcn.com/article/detail/4374454.html",
-      "source": "证券时报",
-      "summary": "中国电信 2026 年智算超节点集群设备完成评审，宝德、昆仑等六家入围，规模约 5248 台服务器。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "ai-infra",
-      "title": "CDCE2026 现场：液冷从「可选项」变为智算中心「必选项」",
-      "url": "https://m.sohu.com/a/1110011588_120988533",
-      "source": "中国证券报",
-      "summary": "展会呈现算、电、冷、管全链条，液冷与高密度供配电成为智算底座标配，约束扩散至现场能源。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "ai-infra",
-      "title": "联想问天 AI 服务器天津新产线投产，覆盖训练与高并发推理",
-      "url": "https://news.mydrivers.com/1/1172/1172068.htm",
-      "source": "快科技",
-      "summary": "联想问天 WA5685 G5 与 WA70165 G5 基于 AMD EPYC 平台，天津新产线投产扩充国内 AI 服务器供给。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "ai-infra",
-      "title": "2026 AI+ 大会：国产算力「易得而软件生态欠缺」，AI Infra 软硬协同成关键",
-      "url": "https://news.qq.com/rain/a/20261207A0BZRA00",
-      "source": "腾讯新闻",
-      "summary": "算力基础设施论坛指出国产芯片供给已相对充足，软件栈与软硬协同能力才是释放算力效能的瓶颈。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "memory-pool",
-      "title": "Penguin 推出 DDR4 CXL 扩展卡：单卡最多 8 条 DDR4 RDIMM 接入新服务器",
-      "url": "https://www.businesswire.com/news/home/20261207467540/zh-CN",
-      "source": "Business Wire",
-      "summary": "Penguin 发布 SMART CXL-8F2W-D4，以 Marvell 控制器把最多 8 条 DDR4 复用到新平台，对冲内存涨价。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "memory-pool",
-      "title": "三星 MD310 通过韩国认证：CXL 3.2 单模块 256GB、带宽 72GB/s",
-      "url": "https://ai.zol.com.cn/1281/12816550.html",
-      "source": "ZOL",
-      "summary": "三星 MD310 属 CMM-D 模块，支持 CXL 3.2 与 PCIe 6.0，单条 256GB、72GB/s，计划 2027 年量产。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "storage",
-      "title": "MiniMax 称 SSD 承接 KV Cache 可砍 99% 内存成本，直指 HBM 依赖",
-      "url": "https://www.ctee.com.tw/news/20261208701026-430804",
-      "source": "工商時報",
-      "summary": "MiniMax 让 SSD 分担智能体推理的 KV Cache，称内存成本可降 99%，绕开 HBM 容量与价格瓶颈。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "storage",
-      "title": "美光关停 Crucial 消费级内存与 SSD 业务，产能全面转向数据中心",
-      "url": "https://gadgetsnow.indiatimes.com/tech-news/micron-ends-crucial-ram-and-ssd-business-why-ai-data-centres-are-getting-priority-over-consumers/articleshow/136530093.cms",
-      "source": "Gadgets Now",
-      "summary": "美光终止 Crucial 消费品牌，把资源集中于 HBM、服务器内存与企业级 SSD，优先保障数据中心客户。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "storage",
-      "title": "AI 智能体带动企业级 SSD 超景气，三星与 SK 海力士双寡头加固",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305497",
-      "source": "Financial Post",
-      "summary": "AI 代理服务推高存储需求，三星与 SK 海力士在企业级 SSD 与 NAND 市场稳居全球前二。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "storage",
-      "title": "CES 2027 前瞻：三家存储厂较量，AI 内存战线延伸到 HBM 之外",
-      "url": "https://finance.biggo.com.tw/news/91036d4c-af02-4005-aeab-bd06ec36028d",
-      "source": "BigGo 財經",
-      "summary": "三星以 512GB DDR5、SOCAMM2 与 UFS 5.0 拿下创新奖，SK 海力士与美光同场比拼 HBM4 之后。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "storage",
-      "title": "韩国 HBM 与企业级 SSD 出口连续 11 个月三位数增长",
-      "url": "https://mktv.co.kr/news/view?news_no=MM1005977593",
-      "source": "MKT&V",
-      "summary": "对华追赶加剧，但 HBM 与企业级 SSD 仍是韩国半导体出口的支柱，连续 11 个月三位数增长。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "ai-infra",
-      "title": "Dell'Oro：数据中心液冷市场 2030 年近 300 亿美元，2026 年破 120 亿",
-      "url": "https://www.prnewswire.com/news-releases/data-center-liquid-cooling-market-to-approach-30-billion-by-2030-as-ai-infrastructure-scales-according-to-delloro-group-302958341.html",
-      "source": "PR Newswire",
-      "summary": "Dell'Oro 称液冷已成 AI 数据中心默认配置，2026 年收入超 120 亿美元、2030 年逼近 300 亿美元。"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "ai-infra",
-      "title": "嘉实多：约九成存量数据中心未做好准备承接高密度液冷",
-      "url": "https://capacityglobal.com/news/castrol-peter-huang-interview/",
-      "source": "Capacity Global",
-      "summary": "嘉实多全球总裁称约 90% 现有数据中心未经改造无法承载更高密度液冷，改造成本被低估。"
     }
   ]
 }
