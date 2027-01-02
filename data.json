@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2027-01-01T08:38:50+08:00",
+  "updatedAt": "2027-01-02T08:38:24+08:00",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "memory-pool",
+      "title": "北大研讨会：灵衢 UB 内存池化落地，KV Cache 卸载让 128K 序列 batch 提 4 倍",
+      "url": "https://cs.pku.edu.cn/info/1263/7160.htm",
+      "source": "北京大学计算机学院",
+      "summary": "鲲鹏灵衢超节点以 UB 统一编址实现内存与设备池化；昇腾侧外扩鲲鹏内存池后，128K 序列 batch 由 4 升至 16、TPOT 控制在 20ms 内。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "storage",
+      "title": "内存条贵过黄金：存储告别普涨，全球拐点将至",
+      "url": "https://wap.eastmoney.com/a/202701023969903815.html",
+      "source": "东方财富",
+      "summary": "DDR5 服务器内存现货较峰值回落约四成，NAND 合约价终结 23 个月连涨，存储由普涨转入结构性分化。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "storage",
+      "title": "消费级 SSD 2027 年初降价，NAND 转向供过于求",
+      "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+      "source": "Tom's Hardware",
+      "summary": "集邦预估 1Q27 NAND 合约价跌 3%–8%，PC 厂下调出货目标并压缩容量，消费级 SSD 率先降价。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "storage",
+      "title": "闪德周评：带着低库存与高价迈入 2027，三星、SK 收紧 NAND 扩产",
+      "url": "https://m.sohu.com/a/1122440196_120111001",
+      "source": "闪德资讯",
+      "summary": "三星与 SK 海力士收紧 2027 年 NAND 扩产、转向制程升级；Sigmaintell 预计 1Q27 LPDDR4X 4GB 环比涨 21%。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "storage",
+      "title": "TrendForce：2027 年 AI 服务器出货增 28%–29%，存储涨价拖累消费电子",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mu-skhy-sndk-focus-trendforce-033932992.html",
+      "source": "Yahoo Finance",
+      "summary": "集邦估 2027 年 AI 服务器出货同比增 28%–29%，但存储涨价迫使 PC 厂下调出货目标并削减容量。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "storage",
+      "title": "内存危机或被长约拉长：三大厂 2027 年新厂投产，过剩担忧浮现",
+      "url": "https://www.heise.de/en/news/Memory-crisis-could-last-longer-under-extended-supply-contracts-11571918.html",
+      "source": "heise",
+      "summary": "长约锁住产能让缺货延续，三星、SK 海力士与美光 2027 年新厂陆续投产，业界已现产能过剩担忧。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "ai-infra",
+      "title": "88 亿元订单背后：中国移动超节点集采进入「产能排队」时代",
+      "url": "https://news.qq.com/rain/a/20261228A08QUV00",
+      "source": "腾讯新闻",
+      "summary": "华鲲振宇以 17.54% 份额、46.76 亿元再中移动第二批超节点，两批合计约 88 亿元，7 家均为昇腾整机伙伴。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "ai-infra",
+      "title": "金运科技：美国 AIDC 缺的是变压器，2500kW CDU 明年 1 月出货",
+      "url": "https://www.storm.mg/article/11193092",
+      "source": "风传媒",
+      "summary": "金运科技称美国瓶颈在变压器与配电设备；2,500kW 列间 CDU 2027 年 1 月出货，4,200kW 以上机型 2027 年设计。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "ai-infra",
+      "title": "SB Energy IPO 无限期暂停，软银俄亥俄 8GW 园区融资链受触发",
+      "url": "https://m.sohu.com/a/1120216459_128075",
+      "source": "搜狐",
+      "summary": "IPO 停摆使英伟达剩余 15 亿美元投资与 30 亿美元授信受限，8GW 园区首期仍瞄准 2028 年投运。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "ai-infra",
+      "title": "开源证券：超节点放量，交换网络到光、液冷、电源全面升级",
+      "url": "https://www.163.com/dy/article/LFDBK8K40550WHYR.html",
+      "source": "网易",
+      "summary": "机构称 2026 年为国内超节点出货元年、2027 年渗透率大升，带动交换芯片、光模块、液冷与服务器电源升级。"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "ai-infra",
+      "title": "大綜：AI 伺服器订单能见度到 2027 年底，已洽谈 2028 年需求",
+      "url": "https://today.line.me/tw/v3/article/peMJk0a",
+      "source": "經濟日報",
+      "summary": "大綜称記憶體涨价使伺服器单价升至 300–400 万元，AI 伺服器交期 5–6 个月，订单能见度已达 2027 年底。"
+    },
     {
       "date": "2027-01-01",
       "category": "memory-pool",
@@ -1512,94 +1600,6 @@
       "url": "https://stcn.com/article/detail/4375994.html",
       "source": "证券时报",
       "summary": "亚利桑那州规划委员会 7 比 2 通过 SpaceX 全球最大 AI 算力园区首道审批，装机规模达 6 吉瓦。"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "ai-infra",
-      "title": "中国电信首个境外自建大型智算中心在香港揭幕",
-      "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcnsew5694260.shtml",
-      "source": "新浪财经",
-      "summary": "中国电信同步发布香港 AI 智算中心、舂坎角海缆登陆站与星辰 TokenHub 国际版，完善算力出海布局。"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "ai-infra",
-      "title": "全直流供电协同创新实验室成立，围绕 800V HVDC 与 SST 建测试验证平台",
-      "url": "https://www.odcc.org.cn/news/p-2130193126564663298.html",
-      "source": "ODCC",
-      "summary": "中国信通院牵头联合产业链组建实验室，面向 AIDC 全直流供配电全链路开展测试并形成技术规范。"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "ai-infra",
-      "title": "VEIR 超导 800VDC 母线：单套可承载 10.4MW，替代两条 6500A 铜排",
-      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
-      "source": "Data Center Frontier",
-      "summary": "VEIR 以超导馈线做 800V 直流配电，减少变换级数并降低同等功率下的配电电流与占地。"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "ai-infra",
-      "title": "海外扰动加剧，国产算力走出独立行情：中国移动两批超节点累计超 7.26 万卡",
-      "url": "https://news.qq.com/rain/a/20261207A08KNE00",
-      "source": "腾讯新闻",
-      "summary": "移动首批 20480 卡、第二批 52160 卡超节点集采落地，机构看好国产芯片与超节点互联环节。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "memory-pool",
-      "title": "澜起 CXL 3.2 MXC 控制器完成第六代 AMD EPYC 互操作验证",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpici6399828.shtml",
-      "source": "新浪财经",
-      "summary": "澜起多款互连芯片在 AMD 第六代 EPYC 上通过互操作测试，CXL 3.2 内存扩展控制器加速落地。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "memory-pool",
-      "title": "从千卡集群到超节点：统一编址大内存池支撑长上下文智能体推理",
-      "url": "https://caifuhao.eastmoney.com/news/20261205231116096304320",
-      "source": "东方财富",
-      "summary": "智能体推理需长上下文与海量 KV Cache，统一编址内存池与高速互联域可减少跨节点数据搬运。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "storage",
-      "title": "天数智芯发布 ixfile：NVMe SSD 直连显存，推理最高提速 21 倍",
-      "url": "https://businesstimescn.com/articles/634697.html",
-      "source": "商业时报",
-      "summary": "天数智芯以 ixfile 技术栈让 SSD 与 GPU 显存直接传输、绕过主机内存，缓解 HBM 容量约束。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "storage",
-      "title": "SK 海力士拟在 HBM 基底裸片内嵌简易推理计算，2030 年前降功耗与发热",
-      "url": "https://wccftech.com/sk-hynix-handle-ai-inference-math-inside-hbm-base-die-by-2030/",
-      "source": "Wccftech",
-      "summary": "SK 海力士评估在 HBM base die 内直接完成简单推理运算，减少数据往返 GPU 带来的功耗与热量。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "storage",
-      "title": "摩根士丹利：10 月企业级 SSD 出货维持高位，订单与预测未见放缓",
-      "url": "https://feng.ifeng.com/c/8yfA8CYcdY4",
-      "source": "格隆汇",
-      "summary": "大摩称数据中心企业级 SSD 出货量与近线 HDD 产量仍处高位，并上调企业级 SSD 出货容量预测。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "storage",
-      "title": "摩根大通上调 2027 年 HBM 均价增速假设，从 54% 提至 96%",
-      "url": "https://es.tradingview.com/news/gelonghui:fad60ca45e3f9:0/",
-      "source": "格隆汇",
-      "summary": "小摩称 HBM4 已开始出货、定价动能延续，服务器需求挤压消费端产能，上调明年均价涨幅预期。"
-    },
-    {
-      "date": "2026-12-10",
-      "category": "storage",
-      "title": "闪迪 CEO：数据中心已占 NAND 需求一半，现货跌价参考意义下降",
-      "url": "https://news.qq.com/rain/a/20261203A0CTHE00",
-      "source": "腾讯新闻",
-      "summary": "闪迪 CEO 称大客户不走现货市场，数据中心需求占 NAND 总需求约 50% 且明年继续抬升。"
     }
   ]
 }
